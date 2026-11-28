@@ -1,0 +1,3 @@
+- Each entry is a self-contained Markdown document titled with a natural-language phrase rather than a kebab-slug filename.
+- Notes use emoji flourishes and recurring metaphors (e.g. 🦥🤝🐉🍋, 'no party concedes altitude') as thematic markers at the top and bottom of the piece.
+- Resolution or status sections are written as short Q&A checklists using ✅ for affirmation rather than structured YAML/JSON front matter.

@@ -1,0 +1,1 @@
+`pnpm dev/build` both run `node scripts/sync-archive.mjs` first to pull Hugo-generated archive content into place; type checking runs independently via `pnpm typecheck`. The preview command serves the built site without rebuilding.

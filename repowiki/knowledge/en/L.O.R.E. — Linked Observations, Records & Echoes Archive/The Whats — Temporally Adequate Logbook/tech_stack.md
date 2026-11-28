@@ -1,0 +1,1 @@
+Plain Markdown files served as the sole storage format; no configuration, build, or runtime artifacts accompany the logbook.

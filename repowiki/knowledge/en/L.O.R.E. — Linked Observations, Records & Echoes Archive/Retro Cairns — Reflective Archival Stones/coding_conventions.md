@@ -1,0 +1,4 @@
+- Entries are titled using a `Retro Cairn Nth — Title` convention where ordinal suffixes use textual ordinals (1st, 2nd, 3d, 4th) rather than numerals only.
+- Narrative entries are written as observational prose in the first-person voice of 'Captain C', frequently punctuated by rock 🪨 and compass 🧭 emoji to mark reflective beats.
+- Archived items follow an `Archive Observation NNN` numbering scheme (001, 002, …), often paired with a separate `Captain's Review of Observation NNN` section containing checklist-approved status markers.
+- Fictional organizational roles (Captain C, Minotaur-Sloth, Continuum Review Board) frame each document as an in-universe artifact rather than ordinary documentation.

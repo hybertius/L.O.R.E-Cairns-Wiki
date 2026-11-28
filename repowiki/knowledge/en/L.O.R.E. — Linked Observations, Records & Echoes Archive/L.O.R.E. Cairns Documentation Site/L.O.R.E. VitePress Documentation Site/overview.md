@@ -1,0 +1,1 @@
+VitePress-based static site for the L.O.R.E. personal notes collection, serving as a public landing and archive reader under the /lore-cairns/ path.

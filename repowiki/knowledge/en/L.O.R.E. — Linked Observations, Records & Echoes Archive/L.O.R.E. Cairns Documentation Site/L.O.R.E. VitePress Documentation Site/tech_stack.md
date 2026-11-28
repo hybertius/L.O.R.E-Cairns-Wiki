@@ -1,0 +1,1 @@
+VitePress 1.6 with Vue 3, typed via vue-tsc and TypeScript 6 configured with `moduleResolution: "Bundler"`, `verbatimModuleSyntax`, and `allowImportingTsExtensions`; overrides pin Vite 6.4.5.

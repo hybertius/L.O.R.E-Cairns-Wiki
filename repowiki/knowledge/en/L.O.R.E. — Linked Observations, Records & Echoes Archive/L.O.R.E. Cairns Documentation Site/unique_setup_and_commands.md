@@ -1,0 +1,1 @@
+Run `npm run build` only after running the prebuild script (or concurrently): `node scripts/sync-archive.mjs` copies every Markdown file from the repository root into `docs/archive/`, stripping fragment/hash characters from paths; without it, the archive portion of the site is empty.

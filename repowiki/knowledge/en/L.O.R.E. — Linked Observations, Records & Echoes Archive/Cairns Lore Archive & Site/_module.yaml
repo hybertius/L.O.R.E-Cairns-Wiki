@@ -1,0 +1,29 @@
+schema_version: 1
+module_path: root_cairns
+title: Cairns Lore Archive & Site
+scope: []
+source_files: []
+depends_on: []
+related_to:
+    - path: site
+      reason: sync-archive.mjs reads repo-root .md and writes docs/archive, so site publishes the root_cairns archive as static pages.
+    - path: site/vitepress_build_and_theme
+      reason: VitePress base `/lore-cairns/` serves synced archive (Start Here / index) built from repo-root Markdown by sync-archive.mjs.
+kk_module_id: 990ffa86-bd22-4bf7-a185-526af247cf18
+kk_ordinal: 6
+kk_cards:
+    architecture_design:
+        id: 0022c11f-bb69-429e-bbf3-977233427489
+        title: Cairns Lore Archive & Site
+    coding_conventions:
+        id: 6e4b705d-9e9a-44e2-bf7c-5b2c02d85f6c
+        title: Cairns Lore Archive & Site
+    overview:
+        id: d06a545e-ad51-402c-a527-ad801e223d3b
+        title: Cairns Lore Archive & Site
+    tech_stack:
+        id: 759ee428-1589-40e7-9915-f9b6ac7c4a3c
+        title: Cairns Lore Archive & Site
+    unique_setup_and_commands:
+        id: 5e8579ac-94b7-4eeb-b153-b801bc274026
+        title: Cairns Lore Archive & Site

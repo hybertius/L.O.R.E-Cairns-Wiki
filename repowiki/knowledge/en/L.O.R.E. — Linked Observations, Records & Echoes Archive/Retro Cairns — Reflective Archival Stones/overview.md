@@ -1,0 +1,1 @@
+A curated, narrative-style archive of 'retro cairn' observations documenting lessons learned from a game-engine development journey, organized into thematic collection folders and written in the voice of Captain C.

@@ -1,0 +1,3 @@
+- Lore pieces live as individual Markdown files at the repo root or within thematic subfolders, referenced via relative links rather than shared templates.
+- Narrative documents use playful, in-lore titles and headings (e.g. 'Retro Cairn Nth — ...', 'Sloth Express Note N') instead of technical naming.
+- Cross-file navigation relies on relative Markdown links between the flat root collection rather than external tooling.

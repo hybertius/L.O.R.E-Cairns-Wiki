@@ -1,0 +1,3 @@
+- Each entry is authored as a self-contained narrative using the second-person or observational voice rather than conventional documentation headings.
+- Temporal classifications use a `What Nµn` micro-versioning convention for supplemental annotations inside documents.
+- Entries that extend the central taxonomy begin with an `Inception Of What`-style preamble establishing classification criteria before recording specific observations.

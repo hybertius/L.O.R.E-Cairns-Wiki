@@ -1,0 +1,3 @@
+- Fictional documents are authored as first-person or institutional-memo style prose with an absurdist bureaucratic tone (escalation reports, diagnosis letters, award notices).
+- Sub-divisions of the Shuckology department are represented as sibling directories under the main folder, each containing its own memo set rather than hierarchical page routing.
+- Narrative entries close with an emoji sign-off or thematic glyph (e.g. 🍋, 🦥🐉🤝, 🌙) as a writer's mark at the end of pieces.

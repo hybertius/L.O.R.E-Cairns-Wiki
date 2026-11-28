@@ -1,0 +1,1 @@
+VitePress + Node.js (fs/promises) for the docsite; TypeScript config with `.vitepress/config.ts` and a TS project in `tsconfig.json`.

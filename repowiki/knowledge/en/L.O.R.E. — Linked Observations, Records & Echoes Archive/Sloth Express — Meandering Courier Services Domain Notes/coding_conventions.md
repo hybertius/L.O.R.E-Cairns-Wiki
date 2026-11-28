@@ -1,0 +1,2 @@
+- File names use CamelCase or descriptive phrases separated by spaces and em dashes rather than kebab-case or underscores.
+- Notes are segmented into numbered chapters (e.g. 1A / 1B / 2) to indicate sequential reading order.

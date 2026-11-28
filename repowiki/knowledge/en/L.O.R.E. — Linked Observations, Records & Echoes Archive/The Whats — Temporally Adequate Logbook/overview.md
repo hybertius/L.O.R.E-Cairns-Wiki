@@ -1,0 +1,1 @@
+A collection of whimsical, self-referential "What" classified logs documenting the Cairns project's eccentric phenomena, departments, and emergent documentation taxonomy.

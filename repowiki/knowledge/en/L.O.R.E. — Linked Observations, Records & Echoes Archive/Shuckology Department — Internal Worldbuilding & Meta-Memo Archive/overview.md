@@ -1,0 +1,1 @@
+A repository of in-world memos, diagnoses, reports and narrative side-notes that flesh out the project's lore about a fictional 'Shuckology' department and its assorted departments.

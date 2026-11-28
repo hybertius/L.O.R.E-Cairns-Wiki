@@ -1,0 +1,1 @@
+Plain Markdown documents authored in UTF-8; no framework, package manifest, or rendering pipeline is configured within this scope.

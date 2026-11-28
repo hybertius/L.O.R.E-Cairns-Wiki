@@ -1,0 +1,2 @@
+- TypeScript entries inside `.vitepress/` are included via a single `tsconfig.json` with `include` restricted to `.vitepress/**/*.ts`, `.vitepress/**/*.vue`, and `env.d.ts`.
+- Custom theme augmentation is done by placing components and styles directly under `.vitepress/theme/` and exporting them through a dedicated `index.ts` entry rather than configuring per-file imports in `config.ts`.

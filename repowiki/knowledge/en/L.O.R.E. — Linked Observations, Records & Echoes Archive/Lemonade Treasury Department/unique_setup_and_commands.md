@@ -1,0 +1,1 @@
+No setup or commands required — this module exists solely as in-universe reference docs.

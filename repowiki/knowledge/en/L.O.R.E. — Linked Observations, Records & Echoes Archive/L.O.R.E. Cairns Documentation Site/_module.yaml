@@ -1,0 +1,23 @@
+schema_version: 1
+module_path: site
+title: L.O.R.E. Cairns Documentation Site
+scope:
+    - site/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: b9daa10b-11ff-4d68-ba64-62f2b8c01710
+kk_ordinal: 7
+kk_cards:
+    architecture_design:
+        id: 43893d26-afb1-4698-84ef-266600ca8b6e
+        title: L.O.R.E. Cairns Documentation Site
+    overview:
+        id: b6824096-fc0f-4a42-b66f-8dccf47b2b47
+        title: L.O.R.E. Cairns Documentation Site
+    tech_stack:
+        id: 4a6be5a7-ff00-47c0-8a3d-755750e39b27
+        title: L.O.R.E. Cairns Documentation Site
+    unique_setup_and_commands:
+        id: 8f371c48-ac6c-4423-9d60-9a390eb670b4
+        title: L.O.R.E. Cairns Documentation Site

@@ -1,0 +1,27 @@
+schema_version: 1
+module_path: retro_cairns
+title: Retro Cairns — Reflective Archival Stones
+scope:
+    - Retro Cairns - Layered Like An Onion/
+source_files: []
+depends_on: []
+related_to:
+    - path: sloth_express
+      reason: Retro Cairns contains the minotaur/Sloth letter and visits Sloth in its narratives, sharing the courier character with sloth_express.
+kk_module_id: 5e758630-b5c0-4752-8214-be1618ea1643
+kk_cards:
+    architecture_design:
+        id: 76d0dbf1-8982-49bb-83c2-570fd69cea2b
+        title: Retro Cairns — Reflective Archival Stones
+    coding_conventions:
+        id: 2172ff5c-4d9a-4907-8082-caf5dff4c030
+        title: Retro Cairns — Reflective Archival Stones
+    overview:
+        id: ac14535e-3196-4269-a0f3-25670498d519
+        title: Retro Cairns — Reflective Archival Stones
+    tech_stack:
+        id: d5a773f0-19cf-4157-ae7c-9eddd184f6d5
+        title: Retro Cairns — Reflective Archival Stones
+    unique_setup_and_commands:
+        id: 829b9b06-16b1-4dac-ac55-2d80e17bceec
+        title: Retro Cairns — Reflective Archival Stones

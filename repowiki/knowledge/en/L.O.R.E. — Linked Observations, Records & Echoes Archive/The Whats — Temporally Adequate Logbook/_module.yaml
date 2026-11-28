@@ -1,0 +1,25 @@
+schema_version: 1
+module_path: the_whats
+title: The Whats — Temporally Adequate Logbook
+scope:
+    - The Whats - Temporally Adequate/
+source_files: []
+depends_on: []
+related_to:
+    - path: shuckology_department
+      reason: The Whats logs document Shuckology departments (e.g. Dept of Expansion) that Shuckology memos treat as real, forming a diary-to-memo counterpart pair.
+kk_module_id: 29c3664c-fb99-4654-a19d-cbca1ee82680
+kk_ordinal: 2
+kk_cards:
+    architecture_design:
+        id: f1a2edd0-e641-40d0-8ad3-8300fb932660
+        title: The Whats — Temporally Adequate Logbook
+    coding_conventions:
+        id: 643eee38-e9df-408f-b5aa-48cd9c7257da
+        title: The Whats — Temporally Adequate Logbook
+    overview:
+        id: 82306b7e-cec9-476c-84dd-8ee3c1988017
+        title: The Whats — Temporally Adequate Logbook
+    tech_stack:
+        id: 8d4f45a0-6a0e-492b-93a7-8a47b746b6a3
+        title: The Whats — Temporally Adequate Logbook

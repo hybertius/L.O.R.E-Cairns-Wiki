@@ -1,0 +1,1 @@
+Markdown documentation rendered by VitePress (layout frontmatter, hero/config); a single embedded Vue 3 component imported via relative path from the shared `.vitepress/theme` directory.

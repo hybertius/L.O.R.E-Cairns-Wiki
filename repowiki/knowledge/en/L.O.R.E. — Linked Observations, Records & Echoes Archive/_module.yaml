@@ -1,0 +1,41 @@
+schema_version: 1
+module_path: root
+title: L.O.R.E. — Linked Observations, Records & Echoes Archive
+scope:
+    - README.md
+    - INDEX.md
+    - .github/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: a25f1c2c-8bcc-4425-880f-55a422089de2
+kk_cards:
+    architecture_design:
+        id: 0fd38350-b37d-489b-b617-80e7b1b39d02
+        title: L.O.R.E. — Linked Observations, Records & Echoes Archive
+    overview:
+        id: 50008aa4-bcaf-45a1-b5ec-1eead73fec3e
+        title: L.O.R.E. — Linked Observations, Records & Echoes Archive
+    tech_stack:
+        id: 9a240386-f621-4803-b9a4-254a2c721356
+        title: L.O.R.E. — Linked Observations, Records & Echoes Archive
+    unique_setup_and_commands:
+        id: 3cd693e0-17e0-4d53-b2c0-1a5fd8578ef0
+        title: L.O.R.E. — Linked Observations, Records & Echoes Archive
+    build_system:
+        id: 8cea0750-3ed7-4c4a-8a44-8ae15ae2a57b
+        title: VitePress Static Site Build & GitHub Pages Deploy
+    configuration_system:
+        id: 5ed352dd-8e16-47cf-a8e7-9d99ac1f37d6
+        title: VitePress Site Configuration for the L.O.R.E. Archive
+    dependency_management:
+        id: e999b205-2683-47e5-9d5a-2ef9845134df
+        title: VitePress Site via Node.js / npm
+    frontend_style:
+        id: 80067412-f0cc-459b-a14e-c2ee86ab5fc0
+        title: VitePress Default Theme with Custom Earth-Tone CSS Variables
+kk_repo_cards:
+    - build_system
+    - configuration_system
+    - dependency_management
+    - frontend_style

@@ -1,0 +1,23 @@
+schema_version: 1
+module_path: accidently_wiser
+title: Accidentally Wiser Than Intended – Personal Journal Notes
+scope:
+    - Accidentally Wiser Than Intended/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: 76fb6347-4609-4e13-b405-108da8d59d0b
+kk_ordinal: 5
+kk_cards:
+    architecture_design:
+        id: 31cae3e1-5017-49e3-9c56-c5027dbe4de9
+        title: Accidentally Wiser Than Intended – Personal Journal Notes
+    coding_conventions:
+        id: 1453a4b8-055c-485c-900b-710c9a5ea2b7
+        title: Accidentally Wiser Than Intended – Personal Journal Notes
+    overview:
+        id: 7153ce7f-9c7f-4acb-90ac-7621ef0c7084
+        title: Accidentally Wiser Than Intended – Personal Journal Notes
+    tech_stack:
+        id: 7b4352a7-997a-4e86-af9f-fa656b23a079
+        title: Accidentally Wiser Than Intended – Personal Journal Notes

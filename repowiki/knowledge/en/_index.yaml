@@ -1,0 +1,133 @@
+# Knowledge Card Export Index File
+schema_version: 1
+locale: en
+commit: f352fbcbc45a6bfd021e484727c52206131c0c8a
+branch: main
+exported_at: "2026-11-28T14:02:55Z"
+modules:
+    accidently_wiser:
+        dir_name: Accidentally Wiser Than Intended – Personal Journal Notes
+        title: Accidentally Wiser Than Intended – Personal Journal Notes
+        scope:
+            - Accidentally Wiser Than Intended/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    lemonade_treasury:
+        dir_name: Lemonade Treasury Department
+        title: Lemonade Treasury Department
+        scope:
+            - The Lemonade Treasury Department/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: sloth_express
+              reason: Lemonade Treasury's Clasp Compliance standard is referenced in Sloth Express note receipts; both are in-character policy documents of the same world.
+    retro_cairns:
+        dir_name: Retro Cairns — Reflective Archival Stones
+        title: Retro Cairns — Reflective Archival Stones
+        scope:
+            - Retro Cairns - Layered Like An Onion/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: sloth_express
+              reason: Retro Cairns contains the minotaur/Sloth letter and visits Sloth in its narratives, sharing the courier character with sloth_express.
+    root:
+        dir_name: L.O.R.E. — Linked Observations, Records & Echoes Archive
+        title: L.O.R.E. — Linked Observations, Records & Echoes Archive
+        scope:
+            - README.md
+            - INDEX.md
+            - .github/
+        source_files: []
+        children:
+            - accidently_wiser
+            - lemonade_treasury
+            - retro_cairns
+            - root_cairns
+            - shuckology_department
+            - site
+            - sloth_express
+            - the_whats
+        depends_on: []
+        related_to: []
+    root_cairns:
+        dir_name: Cairns Lore Archive & Site
+        title: Cairns Lore Archive & Site
+        scope: []
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: site
+              reason: sync-archive.mjs reads repo-root .md and writes docs/archive, so site publishes the root_cairns archive as static pages.
+            - path: site/vitepress_build_and_theme
+              reason: VitePress base `/lore-cairns/` serves synced archive (Start Here / index) built from repo-root Markdown by sync-archive.mjs.
+    shuckology_department:
+        dir_name: Shuckology Department — Internal Worldbuilding & Meta-Memo Archive
+        title: Shuckology Department — Internal Worldbuilding & Meta-Memo Archive
+        scope:
+            - Shuckology Department - Elevated Shuck Density Inside/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: sloth_express
+              reason: Shuckology docs repeatedly cite Sloth Express's 'Clasp' deliveries as subject matter; Sloth notes reference Shuckology diagnosis frameworks.
+    site:
+        dir_name: L.O.R.E. Cairns Documentation Site
+        title: L.O.R.E. Cairns Documentation Site
+        scope:
+            - site/
+        source_files: []
+        children:
+            - site/docs_index
+            - site/vitepress_build_and_theme
+        depends_on: []
+        related_to: []
+    site/docs_index:
+        dir_name: Cairns Archive Documentation
+        title: Cairns Archive Documentation
+        scope:
+            - site/docs/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: root_cairns
+              reason: docs/index.md is L.O.R.E. landing pointing to /archive/Start%20Here.html — the rendered root_cairns 'Start Here' cairn.
+    site/vitepress_build_and_theme:
+        dir_name: L.O.R.E. VitePress Documentation Site
+        title: L.O.R.E. VitePress Documentation Site
+        scope:
+            - site/.vitepress/
+            - site/package.json
+            - site/tsconfig.json
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    sloth_express:
+        dir_name: Sloth Express — Meandering Courier Services Domain Notes
+        title: Sloth Express — Meandering Courier Services Domain Notes
+        scope:
+            - Meandering Courier Services — Sloth Express/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    the_whats:
+        dir_name: The Whats — Temporally Adequate Logbook
+        title: The Whats — Temporally Adequate Logbook
+        scope:
+            - The Whats - Temporally Adequate/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: shuckology_department
+              reason: The Whats logs document Shuckology departments (e.g. Dept of Expansion) that Shuckology memos treat as real, forming a diary-to-memo counterpart pair.

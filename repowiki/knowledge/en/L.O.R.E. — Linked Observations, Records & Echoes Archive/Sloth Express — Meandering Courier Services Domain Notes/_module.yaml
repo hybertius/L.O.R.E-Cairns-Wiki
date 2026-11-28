@@ -1,0 +1,20 @@
+schema_version: 1
+module_path: sloth_express
+title: Sloth Express — Meandering Courier Services Domain Notes
+scope:
+    - Meandering Courier Services — Sloth Express/
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: f2a0829f-0615-4afe-9da4-d2bd4d5b9d85
+kk_ordinal: 3
+kk_cards:
+    architecture_design:
+        id: 021acb77-6381-4de4-8a12-bdeab2d707bd
+        title: Sloth Express — Meandering Courier Services Domain Notes
+    coding_conventions:
+        id: 494287f0-56b7-4783-8010-a01f55c38d41
+        title: Sloth Express — Meandering Courier Services Domain Notes
+    overview:
+        id: 9ca71b89-0096-420b-8316-dd80d5f0531c
+        title: Sloth Express — Meandering Courier Services Domain Notes

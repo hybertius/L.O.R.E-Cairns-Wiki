@@ -1,0 +1,25 @@
+schema_version: 1
+module_path: site/docs_index
+title: Cairns Archive Documentation
+scope:
+    - site/docs/
+source_files: []
+depends_on: []
+related_to:
+    - path: root_cairns
+      reason: docs/index.md is L.O.R.E. landing pointing to /archive/Start%20Here.html — the rendered root_cairns 'Start Here' cairn.
+kk_module_id: 625f603b-b9f8-4cbc-99e8-995218ec58b1
+kk_ordinal: 1
+kk_cards:
+    architecture_design:
+        id: 328acc5b-65b4-41f2-8a6f-07ce9dcf5c95
+        title: Cairns Archive Documentation
+    coding_conventions:
+        id: fae4b574-bca2-4d5e-82d8-d74cf23c6af8
+        title: Cairns Archive Documentation
+    overview:
+        id: 1d6227c9-5566-4fdd-bf8c-32ec4927baa6
+        title: Cairns Archive Documentation
+    tech_stack:
+        id: 4916763d-5a8e-4856-9380-36bba048a171
+        title: Cairns Archive Documentation

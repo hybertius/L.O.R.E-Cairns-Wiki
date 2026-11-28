@@ -1,0 +1,25 @@
+schema_version: 1
+module_path: lemonade_treasury
+title: Lemonade Treasury Department
+scope:
+    - The Lemonade Treasury Department/
+source_files: []
+depends_on: []
+related_to:
+    - path: sloth_express
+      reason: Lemonade Treasury's Clasp Compliance standard is referenced in Sloth Express note receipts; both are in-character policy documents of the same world.
+kk_module_id: 3bfd49ed-b7b2-4326-9a55-dc8996970652
+kk_ordinal: 4
+kk_cards:
+    architecture_design:
+        id: 21fd876c-3a44-42e0-ab89-1cf3b2a1e320
+        title: Lemonade Treasury Department
+    overview:
+        id: 80462112-29e3-4a8e-b76d-f14696f1eb5c
+        title: Lemonade Treasury Department
+    tech_stack:
+        id: 6076729a-1c21-499f-9d05-45fa43e699fb
+        title: Lemonade Treasury Department
+    unique_setup_and_commands:
+        id: c6be5516-5686-454d-a6ae-fa89982fc5e9
+        title: Lemonade Treasury Department

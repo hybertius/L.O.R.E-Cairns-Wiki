@@ -1,0 +1,27 @@
+schema_version: 1
+module_path: site/vitepress_build_and_theme
+title: L.O.R.E. VitePress Documentation Site
+scope:
+    - site/.vitepress/
+    - site/package.json
+    - site/tsconfig.json
+source_files: []
+depends_on: []
+related_to: []
+kk_module_id: e909e78d-3ebf-420c-9896-df5e2fa57271
+kk_cards:
+    architecture_design:
+        id: c59a83a5-8a10-4823-a886-5cbf21896bdd
+        title: L.O.R.E. VitePress Documentation Site
+    coding_conventions:
+        id: ae8350a1-e3da-4404-9a82-886ee7006f80
+        title: L.O.R.E. VitePress Documentation Site
+    overview:
+        id: b76db648-9d30-42aa-9eb4-47d2674b4f46
+        title: L.O.R.E. VitePress Documentation Site
+    tech_stack:
+        id: ca577e94-c668-4e4d-a26e-f8b4375bc389
+        title: L.O.R.E. VitePress Documentation Site
+    unique_setup_and_commands:
+        id: 922aba7a-026a-42a5-ab6a-505c2fdc1093
+        title: L.O.R.E. VitePress Documentation Site

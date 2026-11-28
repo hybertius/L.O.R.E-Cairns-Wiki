@@ -1,0 +1,1 @@
+Markdown + relative linking as the inter-archive protocol; VitePress consumed via `site/` to produce the static documentation site hosted at `hybertius.github.io/lore-cairns/`.

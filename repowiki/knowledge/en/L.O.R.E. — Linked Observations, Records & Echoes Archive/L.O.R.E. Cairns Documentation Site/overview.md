@@ -1,0 +1,1 @@
+VitePress documentation site that ships the L.O.R.E. archive as a navigable static site under /lore-cairns/, with a prebuild step copying Markdown from the repo root.

@@ -1,0 +1,25 @@
+schema_version: 1
+module_path: shuckology_department
+title: Shuckology Department — Internal Worldbuilding & Meta-Memo Archive
+scope:
+    - Shuckology Department - Elevated Shuck Density Inside/
+source_files: []
+depends_on: []
+related_to:
+    - path: sloth_express
+      reason: Shuckology docs repeatedly cite Sloth Express's 'Clasp' deliveries as subject matter; Sloth notes reference Shuckology diagnosis frameworks.
+kk_module_id: 58de342d-e7f1-4b4c-acb2-eb6dce04f21a
+kk_ordinal: 1
+kk_cards:
+    architecture_design:
+        id: eb7ed8c3-3460-4e41-bb93-78e1bbbeb315
+        title: Shuckology Department — Internal Worldbuilding & Meta-Memo Archive
+    coding_conventions:
+        id: 418ec83d-a538-43e7-8eb6-1159fdfd8b0d
+        title: Shuckology Department — Internal Worldbuilding & Meta-Memo Archive
+    overview:
+        id: 16f619cc-86f5-4db2-afd0-21523fb57fc4
+        title: Shuckology Department — Internal Worldbuilding & Meta-Memo Archive
+    tech_stack:
+        id: dd72dafc-f0bc-4fc0-9b1d-bfafc0f911ed
+        title: Shuckology Department — Internal Worldbuilding & Meta-Memo Archive

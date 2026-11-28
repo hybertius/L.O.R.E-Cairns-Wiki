@@ -1,0 +1,1 @@
+A curated Markdown archive of worldbuilding, reflections and lore about the Cairns project, published through a VitePress site that re-indexes each thematic sub-archive under a shared narrative taxonomy.

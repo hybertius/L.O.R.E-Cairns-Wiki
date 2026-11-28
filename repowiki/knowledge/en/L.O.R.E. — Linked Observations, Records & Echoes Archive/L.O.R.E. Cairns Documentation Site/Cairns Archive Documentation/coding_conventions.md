@@ -1,0 +1,2 @@
+- Archive entries live directly under thematic folder names using human-readable titles with em-dashes and spaces rather than kebab-case slugs; filenames contain Unicode punctuation preserved verbatim.
+- Pages use YAML frontmatter for VitePress metadata such as `title` and `description`, while non-landing pages declare `layout: default` implicitly via absence of a custom `layout` key.

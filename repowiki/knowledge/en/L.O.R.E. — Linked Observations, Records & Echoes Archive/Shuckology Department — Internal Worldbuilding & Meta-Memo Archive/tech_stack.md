@@ -1,0 +1,1 @@
+Pure Markdown prose; no runtime dependencies, scripts, or configuration files.

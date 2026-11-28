@@ -1,0 +1,1 @@
+Run `pnpm dev` / `npm run dev` or `npm run build` inside `site/`; both pre-executed `node scripts/sync-archive.mjs` to rebuild `site/docs/archive/` from the repo root before VitePress starts. Do not edit files under `site/docs/archive/` directly — they are overwritten on every build.

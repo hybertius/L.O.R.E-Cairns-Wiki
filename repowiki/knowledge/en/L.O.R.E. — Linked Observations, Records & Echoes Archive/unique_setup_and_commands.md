@@ -1,0 +1,1 @@
+Contributing new material means adding a Markdown file into the appropriate child folder and updating the relevant `Index.md` section; rendering happens automatically through the CI workflow in `.github/workflows/` which builds the `site/` VitePress application and publishes the result.

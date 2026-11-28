@@ -1,0 +1,1 @@
+Pure Markdown documents authored inside Obsidian (evidenced by backtick-style filenames with Unicode dashes and the obsidian-vault-style vault name used as a Git repository).

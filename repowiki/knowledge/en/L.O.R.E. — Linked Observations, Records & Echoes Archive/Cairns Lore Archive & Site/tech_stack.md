@@ -1,0 +1,1 @@
+VitePress 1.x (Vue 3-based static site generator) for the published site, TypeScript + vue-tsc for type-checking, and a Node.js ESM script (`sync-archive.mjs`) that mirrors Markdown during dev/build via `node:fs/promises`.
