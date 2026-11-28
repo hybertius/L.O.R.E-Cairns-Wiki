@@ -30,6 +30,8 @@ The design emphasizes approachability: optional title and byline fields, a promi
 ## Project Structure
 At runtime, visitors interact with VitePress-generated pages. `StoneForm.vue` is imported by the dedicated “Leave a Stone” page and styled through a custom VitePress theme entry point that loads global CSS.
 
+Visitors can open the archive, home, or Leave a Stone page. The Leave a Stone page loads StoneForm, which uses the theme styling and configured submission endpoint.
+
 ```mermaid
 graph TB
   Visitor["Visitor Browser"] --> ArchivePage["Archive Entry Page<br/>docs/archive/*"]
@@ -73,6 +75,8 @@ The visitor interface has three interaction tiers:
 1. **Discovery and orientation** on home and archive pages.
 2. **Invitation to contribute** via the dedicated “Leave a Stone” page.
 3. **Submission lifecycle** managed entirely in `StoneForm`, including validation, posting, success messaging, error handling, and inbox-disabled fallback.
+
+Visitors choose Wandering, Browsing, or Contributing; the contribution path checks readiness and consent, then reports submission success or failure.
 
 ```mermaid
 flowchart TD
@@ -122,6 +126,8 @@ The component uses a narrow four-state model:
 | `sent` | Successful receipt | Success message is shown; fields are cleared after receiving an OK response. |
 | `failed` | Network or server error | Error message is shown; the form remains available for retry. |
 
+The form moves from idle to sending, then to sent or failed. Failure can return to idle for a retry; incomplete submissions remain idle.
+
 ```mermaid
 stateDiagram-v2
   [*] --> Idle
@@ -153,6 +159,8 @@ The external endpoint is read at component load time from `VITE_STONE_SUBMISSION
 - [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
 
 #### Validation and Readiness Logic
+The flow checks endpoint readiness and field validation, sends a POST request, then follows either the success or failure response path.
+
 ```mermaid
 flowchart TD
   CheckReady["Read endpoint and compute inboxReady"] --> CanSubmit["Compute canSubmit"]
@@ -239,6 +247,8 @@ The visitor journey supports both passive and active participation:
 | “Leave a Stone” page | Active contribution | Presents the conversational invitation and `StoneForm`. |
 
 The home page explicitly offers three actions, framing the cairns as something to explore rather than complete. The archive entry level reinforces that reading is the default, while the “Leave a Stone” page lowers the barrier for first-time contributors by removing performance expectations and account requirements.
+
+The visitor moves from the home page to the archive or contribution path, through the form and endpoint, and receives the result.
 
 ```mermaid
 sequenceDiagram

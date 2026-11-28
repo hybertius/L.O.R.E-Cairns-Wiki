@@ -77,6 +77,8 @@ If you have never encountered the archive before, here is the recommended first 
 
 This route is intentionally light. There is no test, no required completion, and no expectation that you must explain yourself. If stopping feels natural, that is allowed. If wandering elsewhere feels better, the Index and theme sections support that choice.
 
+The suggested route moves from Start Here through the main narrative to “The Archive Reveals Its Shape.” From there, readers can continue, visit the visitor note or Index, or pause.
+
 ```mermaid
 flowchart TD
     StartHere["Start Here"] --> MainNarrative["Main cairn narrative"]
@@ -131,6 +133,8 @@ Some groups signal a different kind of content:
 - **Meandering Courier Services — Sloth Express**: Narrative fragments resembling dispatches, receipts, and reports.
 
 The folder names and titles are part of the archive’s shared language. They should not be treated as strict metadata fields unless a file itself defines them. Their main job is to make references easier to follow and to help readers locate similar material.
+
+The Cairns Archive branches into thematic groups: Retro cairns, Sloth Express, Shuckology, The Whats, and visitor notes, with the Index and trailheads helping readers choose a path.
 
 ```mermaid
 graph TB

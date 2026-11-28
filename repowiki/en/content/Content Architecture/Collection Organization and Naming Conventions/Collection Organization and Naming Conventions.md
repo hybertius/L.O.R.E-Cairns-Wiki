@@ -36,6 +36,8 @@ The cairns metaphor makes this explicit: each note is a small marker left along 
 ## Project Structure
 The repository root contains the curated Markdown archive. Major collection folders live at the same level as root-level cairns, visitor notes, and index files. A mirrored copy is produced under `site/docs/archive/` by a build script, which flattens hash fragments from filenames so VitePress routing remains reliable.
 
+Root files and collection folders provide the archive; the site docs and guide lead readers into it, while the sync script generates a mirrored archive for the site.
+
 ```mermaid
 graph TB
     Root["Repository root<br/>curated archive"] --> Index["INDEX.md"]
@@ -93,6 +95,8 @@ These collections are not rigid categories. The naming style prefers long, descr
 
 ## Architecture Overview
 The collection model is best understood as a map with multiple overlapping trails rather than a file-system hierarchy used to classify items strictly.
+
+Readers may enter through any cairn, use INDEX.md or Start Here to choose a route, and follow collections to related notes through shared themes and relative paths; a route can loop back to earlier or adjacent notes.
 
 ```mermaid
 flowchart TD
@@ -249,6 +253,8 @@ Collection dependencies are primarily literary and conceptual rather than execut
 - Relative file paths.
 - Repeated motifs, terms, and characters across cairns.
 - Cross-collection mentions triggered by incidents, reflections, or decisions.
+
+Start Here connects readers to trails, which lead to Retro Cairns, The Whats, and Shuckology. Sloth Express links to The Whats and Shuckology; Observations connect across collections; the Archive adds historical depth; Lemonade links to governance.
 
 ```mermaid
 graph LR

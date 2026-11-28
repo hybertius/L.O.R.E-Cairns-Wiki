@@ -32,6 +32,8 @@ The central workflow has three parts:
 - VitePress reads `site/docs` for routes and the generated archive.
 - A form component can submit stones privately when an endpoint is configured.
 
+Repository content is synchronized into the archive; docs and archive feed VitePress pages and builds. GitHub Actions and the local server use the build, while the form sends submissions to an external endpoint.
+
 ```mermaid
 flowchart TD
     Root["Repository Root"] --> SyncScript["Sync Script<br/>site/scripts/sync-archive.mjs"]
@@ -93,6 +95,8 @@ The sync script deletes the entire `site/docs/archive` directory and rebuilds it
 - The file is not Markdown (does not end with `.md`).
 - Directory traversal failed due to symlink rules, locked files, or insufficient permissions.
 - A previous build produced partial output that interfered with re-initialization.
+
+The sync flow reads root entries, skips filtered files, normalizes valid Markdown paths, writes them to the archive, and repeats until synchronization is complete.
 
 ```mermaid
 flowchart TD
@@ -210,6 +214,8 @@ Stale Vite cache, type-checker artifacts, or archived Markdown can produce incon
 3. Reinstall dependencies using the repository lockfile.
 4. Run the full build script again: `npm run build`.
 
+A full build is followed by verification. Success resolves the issue; failure leads to inspecting generated files and logs.
+
 ```mermaid
 flowchart TD
     Start(["Detected stale or corrupt build"]) --> Stop["Stop local dev server"]
@@ -276,6 +282,8 @@ The form uses `fetch` with JSON headers and submits directly from the browser. I
 3. Verify whether the server responds to OPTIONS preflight requests, if applicable.
 4. Try accessing the endpoint directly in a command-line tool first to rule out network issues.
 5. If CORS cannot be resolved immediately, keep the form in graceful degradation mode until the endpoint configuration is fixed.
+
+The user submits the form, which reads its endpoint setting and sends a request. The response leads either to success confirmation or a logged and reported failure.
 
 ```mermaid
 sequenceDiagram

@@ -39,6 +39,8 @@ This folder contains two distinct but complementary items:
 | [C Observes And Notes.md](file://Observations Of Observations - And Visitors/C Observes And Notes.md) | A compact visitor-observation sketch that frames invitation, arrival, markers, routes, and archive maintenance through brief observational statements. |
 | [Temporally Adequate Observation — Assorted Collection.md](file://Observations Of Observations - And Visitors/Temporally Adequate Observation — Assorted Collection.md) | A collected conversation around observation, atmosphere, recognition, and the archival gesture; speaker labels are added for clarity. |
 
+The Index points to this folder, which contains the visitor sketch, conversation collection, and related archival voice.
+
 ```mermaid
 flowchart LR
     Index["Index"] --> MetaFolder["Observations Of Observations - And Visitors"]
@@ -70,6 +72,8 @@ This section maps the conceptual components that emerge from reading the folder 
 | Trace | A stone, marker, remark, acknowledgement, or archival entry. | Ask whether it documents something, invites further reading, or simply marks presence. |
 | Temporal adequacy | A record’s suitability for its intended future reader across time. | Judge whether enough context remains for later interpretation without forcing rigid chronology. |
 | Capturing vs. remembering | Capturing emphasizes documentation; remembering emphasizes preserved meaning. | Capturing can be practical; remembering often becomes clearer later. |
+
+Observer produces an Observation; Interpretation turns it into a record, and the Archive preserves it for future readers.
 
 ```mermaid
 classDiagram
@@ -110,6 +114,8 @@ classDiagram
 
 ## Architecture Overview
 The folder functions as a reflective layer around the rest of the archive. It does not replace primary observations; it supplements them by examining how meaning accumulates.
+
+Primary observations feed a meta layer, while archived voices shape the reflections recorded there.
 
 ```mermaid
 graph TB
@@ -177,6 +183,8 @@ This file uses short observational statements to frame how visitors enter, navig
 
 This is primarily meta-commentary disguised as simple narrative. It describes behavior (walking, welcoming, leaving stones) so that readers can reflect on how observation happens inside an open archive.
 
+A visitor arrives, receives an invitation, and chooses whether to leave a mark; each decision leads to a different response.
+
 ```mermaid
 flowchart TD
     Start["Visitor arrives"] --> Invite["Invitation extended"]
@@ -210,6 +218,8 @@ Key patterns include:
 | Temporal sufficiency | A record may be adequate if it preserves enough for later readers to find bearings. |
 | Compliance as tone | The citrus compliance gesture operates as a playful archival sign-off rather than strict technical validation. |
 
+The conversation moves from framing through gesture and recurring patterns to reader response, sign-off, and future use.
+
 ```mermaid
 flowchart TD
     Entry["Conversation starts"] --> Frame["Distinction between proving a thing<br/>and navigating a thing"]
@@ -239,6 +249,8 @@ Captain C’s archive material establishes several cross-collection principles:
 | Experience arriving twice as understanding | Supports reading these files multiple times. |
 | Evidence over map | Reinforces that this folder is archival evidence, not a strict instructional manual. |
 | Stone placement as archival act | Connects physical or textual traces to archival responsibility. |
+
+The reader exchanges observations with visitor files and Captain C's Archive, receives guidance, and returns their reflections to the Archive.
 
 ```mermaid
 sequenceDiagram
@@ -299,6 +311,8 @@ Temporal adequacy means a record retains enough context for future readers to ma
 - Some records document administrative processes; others document atmosphere or recognition.
 - A note may remain temporarily incomplete yet still function as meaningful evidence.
 
+A record moves through context and time; usable context leads to the Archive, while missing context leads to clarification and revision.
+
 ```mermaid
 flowchart TD
     Record["Record created"] --> Context["Available context"]
@@ -340,6 +354,8 @@ The main dependency here is inter-document reading, not software import relation
 - Cross-collection archival voices such as Captain C’s archive observations.
 - Other methodological texts such as shuckology and temporal adjacency materials listed in the index.
 - Visitor-facing materials that explain how guests may contribute stones or observations.
+
+Visitor contributions, primary observations, and Captain C's Archive feed meta-reflection, archive entries, and future readers.
 
 ```mermaid
 graph LR

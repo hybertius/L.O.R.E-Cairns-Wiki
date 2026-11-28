@@ -40,6 +40,8 @@ At its core, shuckology treats observation itself as a recurring process. A phen
 ## Project Structure
 The Shuckology Department collection is organized by role, diagnosis branch, report genre, and thematic focus rather than by conventional programming modules.
 
+The collection branches into reports, diagnostics, awards, and other departments; the diagnostic branch contains five child topics.
+
 ```mermaid
 graph TB
     root["Shuckology Department"]
@@ -113,6 +115,8 @@ These are not merely whimsical labels. They form a lightweight taxonomy for trac
 ## Architecture Overview
 The Shuckology Department collection works conceptually like an observatory combined with an internal government office. Observation, diagnosis, escalation, narration, and awarding are separate activities, even if they often appear in the same document.
 
+An observation is filed and classified as actionable or not, then both paths continue through the shared reporting steps.
+
 ```mermaid
 flowchart TD
     Observe["Observe a recurring phenomenon<br/>Temporal proximity, prompt behavior,<br/>feature adjacency, loom formatting"] --> Name["Name it<br/>Assign a diagnosis, department,<br/>or forecast category"]
@@ -141,6 +145,8 @@ This branch is the most tightly structured part of the collection. It models a d
 - Symptoms include omitting command prefixes, assuming reality understands context, and treating prior interactions as emotional rapport.
 - The recommended treatment is explicit intention.
 - The prognosis notes recurrence rather than cure, reinforcing that shuckology tracks habits more than permanent fixes.
+
+ChronicIntentionalityDrift inherits from Diagnostic, carrying its diagnostic fields plus additional behavior attributes.
 
 ```mermaid
 classDiagram
@@ -218,6 +224,8 @@ Key interpretation points:
 - The “finding” structure is deliberately minimal because shuckology trusts the existence of the pattern over exhaustive justification.
 - Reality’s participation acts as a narrative auditor arriving with interruptions rather than plans.
 
+The process moves from observation through naming, framing, department placement, audit, and continuation.
+
 ```mermaid
 flowchart TD
     Notice["Phenomenon observed"] --> Delay["Delay before naming"]
@@ -265,6 +273,8 @@ Reading tips:
 - Understand them as honoring recurring behaviors rather than measuring output volume.
 - Use them to identify which qualities the archive values: observation, clarity, endurance, distribution, acknowledgment, and companionship.
 
+Medal is the base class for five displayed medal types.
+
 ```mermaid
 classDiagram
     class Medal {
@@ -308,6 +318,8 @@ These sections connect the diagnostic and bureaucratic layers to practical navig
 
 ## Dependency Analysis
 The Shuckology Department collection depends more on narrative cohesion than on compiled modules. Still, several conceptual dependencies exist between sections.
+
+The graph links concepts, diagnostics, forecasts, culture, escalation, retroactive intent, awards, and moonlight follow-up.
 
 ```mermaid
 graph LR

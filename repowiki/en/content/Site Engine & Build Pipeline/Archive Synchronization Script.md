@@ -43,6 +43,8 @@ The script lives inside the `site` subproject and uses sibling directories as in
 
 Conceptually, the repository structure looks like this before synchronization:
 
+The script reads Markdown from the repository root and writes a generated copy to site/docs/archive; the site then presents that archive to readers.
+
 ```mermaid
 graph TB
     RepoRoot["Repository Root<br/>Markdown and folder hierarchy"] --> ArchiveDir["Generated Archive Directory<br/>site/docs/archive"]

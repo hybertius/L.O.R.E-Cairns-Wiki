@@ -42,6 +42,8 @@ At a high level, the build toolchain lives under `site/`:
 | `.github/workflows/deploy-site.yml` | Builds the site on the `main` branch using Node.js 22 and publishes the generated VitePress output to GitHub Pages. |
 | `.github/copilot-instructions.md` | Provides maintainability guidance, command summaries, deployment behavior, and safety rules for contributors and AI assistants. |
 
+Root Markdown flows through synchronization into the archive. Site pages and configuration feed VitePress, and CI publishes the resulting output.
+
 ```mermaid
 graph TB
     RootArchive["Repository-root Markdown<br/>Canonical archive"] --> SyncScript["scripts/sync-archive.mjs<br/>Generates docs/archive"]
@@ -93,6 +95,8 @@ The toolchain has four core pieces:
 ## Architecture Overview
 The complete processing model integrates content synchronization, type checking, documentation building, and CI-based publishing.
 
+The command sequence synchronizes the archive, runs type checks, builds or previews the site, and deploys it through CI.
+
 ```mermaid
 sequenceDiagram
     participant Author as "Author"
@@ -140,6 +144,8 @@ The scripts form a consistent pipeline:
 
 A typical author flow adds root Markdown and runs either `dev` or `typecheck`; a maintainer preparing for release should run the full `build` because it validates both generated content and VitePress/Vue types before creating the deployment artifact.
 
+The dev, typecheck, preview, and full-build paths run different combinations of synchronization, type checking, and VitePress tasks.
+
 ```mermaid
 flowchart TD
     Start([npm script]) --> DevOrBuild{"Script is dev?"}
@@ -164,6 +170,8 @@ flowchart TD
 
 ### Archive Synchronization Algorithm
 `snap-archive.mjs` follows this logic:
+
+The synchronizer creates the archive, walks repository files while skipping excluded directories, filters Markdown, normalizes paths, and writes the output.
 
 ```mermaid
 flowchart TD
@@ -258,6 +266,8 @@ The project declares its toolchain through npm metadata. All documented build pa
 
 The presence of `package-lock.json` means installs and CI builds should use lockfile-based operations rather than ad hoc updates, preserving deterministic dependency resolution.
 
+package.json declares TypeScript, vue-tsc, VitePress, Node types, and a Vite override as the project's build dependencies.
+
 ```mermaid
 graph LR
     PackageJson["site/package.json"] --> TS["typescript"]
@@ -299,6 +309,8 @@ Important rule: do not make lasting edits under `site/docs/archive`. Those files
 
 ### Route and Base Path Awareness
 The VitePress configuration uses a non-clean URL style and sets a project-scoped base path. Existing navigation therefore uses explicit `.html` routes under the configured base. When adding new archived content, treat source-relative links as authoritative; after synchronization, the resulting routes depend on the normalized archive layout and the configured base.
+
+Editing root Markdown leads to archive synchronization and VitePress development; preview displays the built site.
 
 ```mermaid
 sequenceDiagram
@@ -451,6 +463,8 @@ Site submission behavior is controlled by an external endpoint value exposed to 
 GitHub Actions performs automated site deployment on pushes to `main` and supports manual trigger execution.
 
 ### Deployment Flow
+A push or manual trigger checks out the repo, configures Pages and Node, installs dependencies, builds the site, uploads the artifact, and deploys it.
+
 ```mermaid
 flowchart TD
     Push["Push to main or manual workflow"] --> Checkout["Checkout repository"]

@@ -135,6 +135,8 @@ Example anchor files:
 [How To Handle A Clasp.md](file://Meandering Courier Services — Sloth Express/How To Handle A Clasp.md)  
 [The Parcel Can Be Redirected.md](file://Meandering Courier Services — Sloth Express/The Parcel Can Be Redirected.md)
 
+Planner asks Sloth to assemble observations; Sloth presents them to Dragon and seeks Luna's confirmation, then asks Dragon to proceed. Dragon questions whether they were consulted or certified.
+
 ```mermaid
 sequenceDiagram
     participant Planner as "Planner"
@@ -217,6 +219,8 @@ Example anchor files:
 [The Prompt System Has Opinions.md](file://Shuckology Department - Elevated Shuck Density Inside/The Prompt System Has Opinions.md)  
 [Initial Diagnosis - Terminal Illness.md](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Initial Diagnosis - Terminal Illness.md)  
 [Bean Forecast Of The Day.md](file://Shuckology Department - Elevated Shuck Density Inside/Java Related Reports — Forecasts and such/Bean Forecast Of The Day.md)
+
+A correct but mistimed answer leads to adjusting delivery timing and scope; a wrong answer leads to investigating the error, with the diagnosis model guiding each path.
 
 ```mermaid
 flowchart TD

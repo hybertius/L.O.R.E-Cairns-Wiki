@@ -54,6 +54,8 @@ At the root of the repository, The Cairns Archive - For Those Who Dare is organi
 | [Shucks And Cairns - A comparison.md](file://The Cairns Archive - For Those Who Dare/Shucks And Cairns - A comparison.md) | Clarifies vocabulary and structure using a lens-based layout; compares foundational ideas and their possible interpretations. | Read selectively; treat each level as a perspective rather than a sequence. |
 | [A Day for Prototypes.md](file://The Cairns Archive - For Those Who Dare/A Day for Prototypes.md) | Records one collaborative design exercise, including how research, feedback, assistance, ownership, and prototype evaluation interact. | Dip into sections that match current curiosity or questions. |
 
+The repository archive contains the welcome route, index, collections, and visitor notes; these components lead readers into the Cairns Archive and its documents.
+
 ```mermaid
 graph TB
     Root["Repository Roots"]
@@ -146,6 +148,8 @@ These contrasts mirror the archive’s larger habit of treating concepts as cont
 - Is it being used narratively, structurally, or reflectively?
 - Does it represent a stone, a shelf, a lens, or a moment of recognition?
 
+Choose a level as a lens, read paired contrasts, ask which layer applies, connect it to another collection, interpret without treating it as a rule, then return openly to narrative, Shuckology, or The Whats.
+
 ```mermaid
 flowchart TD
     Start(["Begin Reading"]) --> ChooseLevel["Choose a Level as a Lens"]
@@ -178,6 +182,8 @@ Key practical takeaways:
 - Assistance is not the same as ownership unless participants can still explain and revise the work.
 - Prototypes pass validation when they connect investigation to manageable next steps.
 - Shared collaboration emerges organically when people share skills across roles such as writer, reviewer, assistant, and researcher.
+
+The exercise proposes staged work; reviewer feedback first sounds like removal, the participant clarifies it is staging rather than rejection, uses assistance while explaining choices, and records lessons for the archive to share with future readers.
 
 ```mermaid
 sequenceDiagram

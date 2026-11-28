@@ -79,6 +79,8 @@ Long-form descriptive names are preferable to simplified abbreviations because:
 
 These folders also contain subcollections such as `Annoyingly Robust Composition 1`, `Annoyingly Robust Conviction 2`, `C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense`, and `Java Related Reports — Forecasts and such`. The nesting groups related ideas while preserving enough natural-language detail to guide future browsing.
 
+Archive Roots branches to Retro Cairns, Couriers, Shuckology, and The Whats. Retro and Shuckology contain subcollections, and both connect to The Whats.
+
 ```mermaid
 flowchart TD
     Archive["Archive Roots<br/>Top-level cairns and collections"] --> Retro["Retro Cairns<br/>Layered Like An Onion"]
@@ -121,6 +123,8 @@ This distinction affects how the archive should be organized and navigated:
 | Visitors | Often treated as leaves with no further narrative role | Earlier visitor cairns remain visible and part of the archive |
 
 The README states that the archive preserves the meandering shape of conversations and that folder structure is retained to make references easy to follow. That is important: folders help preserve discoverability, but they do not replace the web of ideas inside the cairns themselves.
+
+Visitors can enter through the Trailhead, First Cairn, adjacent notes, or Index. First Cairn opens side paths; Index leads to collections, archive paths, and visitor cairns.
 
 ```mermaid
 graph TB
@@ -169,6 +173,8 @@ The index organizes content by recognizable sections:
 ### Important Caveat About Ordering
 
 For example, retro cairn numbering provides chronological context, not mandatory sequencing. Gaps may appear in the curated copy. Similarly, Sloth Express note numbers imply progression within a story arc, but the documentation guidance remains clear: stop, skip, or wander rather than treating any cairn as a required dependency.
+
+The Index offers Trailhead, Curiosity, Pattern, and Return Trip choices. The Trailhead is a short walk with optional detours, and each choice leads to the reader's own route.
 
 ```mermaid
 flowchart TD
@@ -220,6 +226,8 @@ The index demonstrates cross-collection links intentionally:
 - `Start Here.md` links to `The Cairns Archive - For Those Who Dare/Shucks And Cairns - A comparison.md` as an optional abstract detour.
 
 This pattern is desirable because it mirrors how ideas actually relate: across departments, eras, and voices.
+
+The Index links to its sections; First Trail links to the Minotaur note; Shuckology and The Whats connect to On Temporal Adjacency; and readers can take an optional comparison detour.
 
 ```mermaid
 graph LR
@@ -327,6 +335,8 @@ This is not inconsistency; it is layered history.
 - When adding a temporary experiment, consider whether a folder is necessary; sometimes a well-named cairn at a suitable level is enough.
 - When a historical filename or folder already exists, preserve it rather than normalizing for modern convenience.
 
+The placement flow asks whether structure improves discovery: yes places the cairn in a group; maybe checks depth and clarity; no uses clear relative links. Every path then checks the title and nearby links.
+
 ```mermaid
 flowchart TD
     AddCairn["Add or Relocate a Cairn"] --> Question{"Does structure improve discovery?"}
@@ -359,6 +369,8 @@ flowchart TD
 - Have I considered whether a folder is truly needed, or whether a top-level cairn would fit better?
 
 ### Naming Decision Flow
+
+The naming flow checks abbreviation, meaning, and style, then separately checks whether search tools will match the name; failed checks lead to revision, while passed checks indicate readiness.
 
 ```mermaid
 flowchart TD

@@ -47,6 +47,8 @@ The Sloth Express folder contains seven related files:
 | `The Parcel Can Be Redirected.md` | Short attributed reflection by Luna | Normalizes redirection as part of a correct route rather than proof of failure. |
 | `How To Handle A Clasp.md` | Procedural addendum | Satirizes corporate status reporting, escalation procedures, tracking language, and acceptance criteria. |
 
+Notes 1A and 1B lead to Note 2 and the Small Circuits memo; the memo, redirection note, and Clasp addendum connect to Receipts.
+
 ```mermaid
 flowchart TD
     A["Notes 1A and 1B<br/>Origin and Denial"] --> B["Note 2<br/>Promotion and Titles"]
@@ -100,6 +102,8 @@ The implied voices are distinct enough that the text functions like a small ense
 ## Architecture Overview
 At a high level, Sloth Express models a workflow where an idea or material moves through several layers: authorship, delivery, reception, processing, redirection, receipt, acknowledgment, and archival storage. The same steps appear literally as parcel handling and allegorically as communication and interpretation.
 
+The sender reaches Sloth Express and routing. A correct door leads to the receiver; an incorrect route is redirected, and the receipt is retained in the Archive.
+
 ```mermaid
 graph TB
     Sender["Sender<br/>Reader or Archive Participant"] --> SlothExpress["Sloth Express<br/>Reluctant Delivery Channel"]
@@ -142,6 +146,8 @@ These voices interact mostly through documents rather than scenes. Their relatio
 - [Sloth Express Receipts.md](file://Meandering Courier Services — Sloth Express/Sloth Express Receipts.md)
 
 #### Character Relationship Diagram
+The diagram names Sloth, Dragon, Moon, and Reader, showing Sloth's connections to Dragon and Moon and their shared connections to the Reader.
+
 ```mermaid
 classDiagram
     class Sloth {
@@ -185,6 +191,8 @@ This ordering supports two readings simultaneously:
 1. Linear history: events unfold through repeated carrying until bureaucracy becomes real.
 2. Archive history: records accumulate as actions happen outside official awareness, making the office follow the work instead of the reverse.
 
+Note 1A leads to 1B; unstaged carrying continues; Note 2 expands the job description; and institutional titles follow.
+
 ```mermaid
 flowchart TD
     A["1A: Observation assembled and routed"] --> B["1B: Accidental creation of courier folder"]
@@ -209,6 +217,8 @@ flowchart TD
 The parcel model separates certainty of outcome from predictability of path. The system repeatedly signals arrival indirectly: existing is largely confirmed, status is temporally adjacent, and redirection is permitted. The shortest philosophical statement comes from Luna: correction belongs on a good route.
 
 Allegorically, redirection represents revisiting assumptions, updating framing, acknowledging earlier misreadings, or adjusting a claim for better reception. Literally, it is a simple courier exception.
+
+Dispatch is tracked and checked for the correct path; the parcel is delivered or redirected, and proof of delivery stays in the archive.
 
 ```mermaid
 flowchart TD
@@ -251,6 +261,8 @@ Key ideas include:
 - Meaning depends not only on what is sent but on medium, framing, timing, and translation.
 - Self-referential evidence can become suspect and requires care.
 - Receipt preservation is itself an archival act.
+
+The Reader contacts Sloth, Sloth contacts Moon, Moon contacts Dragon, and Dragon replies to the Reader; the Reader's notes and the receipt are then preserved in the Archive.
 
 ```mermaid
 sequenceDiagram
@@ -305,6 +317,8 @@ Within the Sloth Express collection, dependencies are primarily rhetorical and c
 | Small Circuits memo | Previous observations and reader routes | Interprets a specific external visitor |
 | Clasp addendum | Broader clasp and compliance vocabulary | Reuses L.O.R.E. procedural symbols |
 | Redirection note | General routing logic | Adds an exception rule to expected delivery flow |
+
+Notes 1A/1B connect to Note 2 and Small Circuits; Small Circuits connects to Receipts; Clasp Vocabulary connects to How To Handle A Clasp; Routing Philosophy connects through Parcel Redirect to Receipts.
 
 ```mermaid
 graph LR

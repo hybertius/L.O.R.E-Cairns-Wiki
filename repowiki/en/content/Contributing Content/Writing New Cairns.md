@@ -126,6 +126,8 @@ At a high level, cairns exist in two places simultaneously:
 - In the **repository**, as authored Markdown files under theme folders or the root.
 - In the **deployed site**, under `site/docs/archive`, after a synchronization script copies them over.
 
+The sync script copies Markdown cairns from the repository into the site archive, where VitePress presents them as a browsable collection.
+
 ```mermaid
 graph TB
     Author["Author<br/>Write cairn in repo"] --> Repo["Repository<br/>Root + Theme Folders"]
@@ -158,6 +160,8 @@ In practice, this means a cairn should:
 - Use stories, metaphors, encounters, or personal insight instead of prescribing steps.
 - Connect indirectly to other cairns through shared vocabulary (cairn, shuck, lemon, dragoon, moss, sloth, fire, horizon, plupp) rather than dense documentation-style cross-reference tables.
 - Preserve ambiguity when appropriate. Not every observation needs resolution.
+
+An encounter becomes a clear observation and story, then a standalone cairn that can connect to a neighboring note or themed collection.
 
 ```mermaid
 flowchart TD
@@ -276,6 +280,8 @@ Example link forms in English prose:
 - To another cairn in the current folder: `[related note](<Related Note.md>)`
 - Into a sibling folder: `[a note in another collection](<Other Collection/Some Cairn.md>)`
 
+Use a local filename for a same-level target, a folder/filename for a nested target, and ../folder/filename to go up and into another folder; synchronization preserves those relative paths.
+
 ```mermaid
 flowchart TD
     Writer["Author writing a cairn"] --> Decide["Is the target at the same level?"]
@@ -378,6 +384,8 @@ The synchronization script depends on Node.js filesystem and path utilities to:
 5. Filter for Markdown.
 6. Copy contents while preserving paths.
 
+The script resolves paths, clears existing output, walks repository files, keeps Markdown, and copies files while preserving their paths.
+
 ```mermaid
 flowchart TD
     Entry["sync-archive.mjs entry"] --> Paths["Resolve directories"]
@@ -403,6 +411,8 @@ Conceptually, cairns depend on:
 - The archive’s structural metaphor (stones, trails, fire, borders, horizons).
 
 They do not have hard compilation dependencies, but bad relative links create broken traversal in both the repository and the synchronized archive.
+
+A new cairn connects to shared vocabulary, existing notes, navigation resources, the repository path map, and archive synchronization.
 
 ```mermaid
 graph TB

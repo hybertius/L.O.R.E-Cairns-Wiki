@@ -36,6 +36,8 @@ L.O.R.E. — The Cairns is a curated collection of notes, reflections, jokes, an
 
 The repository root contains the source cairns. `site/` holds the VitePress site, configuration, the “Leave a Stone” form, and instructions for maintainers. It does not contain the authoritative cairns themselves except as a generated copy.
 
+The repository archive feeds the synchronization script and index. Site pages and configuration connect to the visitor form and generated site.
+
 ```mermaid
 graph TB
     Archive["Repository Root<br/>Archive Source Cairns"] --> Sync["sync-archive.mjs<br/>Generates site/docs/archive"]
@@ -176,6 +178,8 @@ Avoid absolute URLs pointing to external sites for ordinary cairn references. Re
 
 The sync script also normalizes special cases: `INDEX.md` is copied as `index.md`, and certain characters such as `#` are converted to hyphens in output paths. This makes route stability easier when referencing archive locations.
 
+Same-collection links use a local filename or `./`; links to a parent folder use `../`, and deeper paths add segments. The sync process preserves these relative links.
+
 ```mermaid
 flowchart TD
     A["Author edits cairn in repository root"] --> B["Write relative links<br/>between cairns"]
@@ -199,6 +203,8 @@ flowchart TD
 
 ## Visitor Contributions: Leave a Stone Workflow
 The “Leave a Stone” page invites people to submit a thought, observation, question, or small encounter. It does not require prior familiarity with the archive, nor does it expect polished prose.
+
+A visitor opens the form and sends a stone to a private endpoint. The visitor sees a status response; maintainers review it privately and manually add accepted submissions to the archive.
 
 ```mermaid
 sequenceDiagram
@@ -256,6 +262,8 @@ When submitting a stone, remember:
 - There is no promise of publication or a response
 - Absence of an email address means contact may not be possible
 
+Submissions enter review and may be published or rejected. If permission is needed, maintainers request it before publishing; rejected items can be archived with an explanatory note.
+
 ```mermaid
 stateDiagram-v2
     [*] --> Submitted : "Visitor completes form"
@@ -280,6 +288,8 @@ stateDiagram-v2
 
 ## When to Create or Reuse a Collection
 Use the following decision path:
+
+Contributors check for an existing theme, consult the index and README if unsure, choose an existing or new collection, update the index, and submit changes for review.
 
 ```mermaid
 flowchart TD
@@ -333,6 +343,8 @@ The index demonstrates several useful patterns:
 - Cross-references across collections when topics overlap
 - Explicit separation between visitor cairns, retro cairns, shuckology, “the Whats,” and other themes
 
+A cairn can link to directly related content, optional background, or a playful parallel; related links connect shared concepts across collections.
+
 ```mermaid
 graph LR
     A["Current Cairn"] --> B["Directly Related Cairn"]
@@ -368,6 +380,8 @@ For a visitor submitting a stone, the main expectation is honesty and clarity ra
 
 ## Review and Publishing Pipeline
 Maintainers should treat the root archive as the single source of truth. The build process runs a sync script that copies Markdown from the repository root into `site/docs/archive/`.
+
+The publishing pipeline commits archive changes, runs GitHub Actions and the sync script, generates the archive, builds the VitePress site, and deploys it to GitHub Pages.
 
 ```mermaid
 flowchart TD

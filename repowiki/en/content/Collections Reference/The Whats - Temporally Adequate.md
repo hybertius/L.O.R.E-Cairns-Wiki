@@ -42,6 +42,8 @@ This folder frequently reuses concepts such as shucks, plupps, columns, lemons, 
 ## Project Structure
 The folder contains individual concept notes rather than nested subsystems. Each file typically takes one loose theme, follows its own internal logic, and expects readers to navigate by concept links rather than strict directory depth.
 
+Inception connects to Mediums, Plupps, Scalability, and Governance, which branch into related concepts across the collection.
+
 ```mermaid
 graph TB
   Inception["Inception document<br/>Classifies entries as What"] --> Mediums["Mediums and Usefulness"]
@@ -100,6 +102,8 @@ Conceptually, this folder behaves like a small museum of ideas whose walls keep 
 - Concepts: shucks, plupps, departments, databases, reviews, scaling tropes.
 - Timing concerns: arrival, adjustment, temporality, and adequacy.
 - Tone: bureaucratic parody grounded in real software and archival instincts.
+
+Readers move from the catalog through tone, motif, and timing checks to a reading strategy and relevant cross-referenced collections.
 
 ```mermaid
 graph TB
@@ -183,6 +187,8 @@ Connections:
 - To Shuckology Department, where observational classifications shape meaning.
 - To broader system metaphors, where small artifacts acquire complex histories.
 
+The diagram defines Plupp, RequirementsDocument, and Documentation, showing their properties and the relationships between them.
+
 ```mermaid
 classDiagram
     class Plupp {
@@ -228,6 +234,8 @@ Common targets:
 - Asynchronous execution.
 - Validation requiring proof rather than claims.
 - Humility, console logs, and smaller debugging steps.
+
+Developer, Product, Reality, and Review Mechanism exchange questions and responses, leading to review outcomes.
 
 ```mermaid
 sequenceDiagram
@@ -281,6 +289,8 @@ stateDiagram-v2
 
 [Dragoneering](file://The%20Whats%20-%20Temporally%20Adequate/Dragoneering.md) defines dragon deployment as retroactively decided by reality’s objection level. Small dragons suit asynchronous environments, and runtime soap is framed as reality’s preferred voting mechanism. Together, these files blend whimsy with recognizable problems in testing, validation, and deployment scale.
 
+The process flows from input through routing, redundancy, coordination, documentation, and deployment, then uses feedback from reality to adjust.
+
 ```mermaid
 flowchart TD
   Input["Plain text or packet"] --> Labyrinth["Glass labyrinth routing"]
@@ -302,6 +312,8 @@ flowchart TD
 
 ## Dependency Analysis
 Rather than import graphs, this folder builds conceptual dependencies between recurring terms and recurring tones. The following diagram maps how repeated concepts connect files within The Whats and neighboring collections.
+
+The graph connects The Whats with related collections and motifs, including the Scalability links to SaaS and SOAP.
 
 ```mermaid
 graph LR

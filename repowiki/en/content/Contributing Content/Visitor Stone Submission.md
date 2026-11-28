@@ -43,6 +43,8 @@ The visitor submission flow lives inside the VitePress site under `site`. Two fi
 
 The site’s configuration adds “Leave a Stone” to the navigation menu so visitors can find it. The theme index file loads custom styles but does not redefine the application shell for this feature; the page delegates rendering to the embedded form component.
 
+Site configuration exposes the page; the page loads the form, and the form runs in the visitor's browser and sends submissions to the external endpoint.
+
 ```mermaid
 graph TB
   Config["Site config<br/>Navigation entry"] --> Page["VitePress page<br/>\"Leave a Stone\""]
@@ -83,6 +85,8 @@ A visitor begins at the page, fills out the form, confirms they understand the p
 ## Architecture Overview
 The submission architecture is intentionally lightweight. There is no backend service running in this repository; instead, the VitePress site acts as a controlled client interface that sends structured submission data to an external endpoint. That endpoint may be operated directly by maintainers or implemented through a third-party collection service such as Formspree.
 
+The visitor opens the page, completes and submits the form, then receives either a success message with reset fields or a failure message with entries retained.
+
 ```mermaid
 sequenceDiagram
   participant Visitor as "Visitor"
@@ -119,6 +123,8 @@ The form component is a single-page Vue component using `<script setup>` with Ty
 - Sending a JSON-formatted stone to the configured endpoint.
 - Reporting success or failure to the visitor through live status text.
 
+StoneForm stores the visitor's content and consent, tracks submission status and feedback, checks canSubmit, and exposes submitStone.
+
 ```mermaid
 classDiagram
   class StoneForm {
@@ -144,6 +150,8 @@ classDiagram
 
 ### Data Flow from Visitor Input to Endpoint
 The data flow follows a simple linear pipeline:
+
+The flow checks endpoint availability, form completion, and permission before sending the submission, then follows a success or failure path.
 
 ```mermaid
 flowchart TD
@@ -224,6 +232,8 @@ The enabled state of the submit button requires that all of the following are tr
 - The private-review consent checkbox is checked.
 - The form is not currently sending a submission.
 
+Endpoint availability, non-empty text, consent, and not already sending are all required to enable Submit; any failed check keeps it disabled.
+
 ```mermaid
 flowchart TD
   Init(["Validation check"]) --> EndpointCheck["Has working endpoint?"]
@@ -262,6 +272,8 @@ The form tracks its submission lifecycle with four states:
 - During send: a status message indicates the stone is being sent privately for review.
 - After success: the message explains that receipt means private review, not immediate publication.
 - After failure: the message says delivery did not succeed and suggests trying again later.
+
+The form moves from idle to sending, then sent or failed. Failure allows a retry; success resets the fields and returns to idle.
 
 ```mermaid
 stateDiagram-v2

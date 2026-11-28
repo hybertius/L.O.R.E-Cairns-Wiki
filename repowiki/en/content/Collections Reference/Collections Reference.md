@@ -82,6 +82,8 @@ This reference document focuses on the major thematic collections in the archive
 ## Project Structure and Collection Map
 At the top level, the archive contains visitor cairns and several themed collection folders. Most collections are organized by folder and entry titles. The Index acts as a browsing map, while Start Here offers a short introductory walk for new visitors.
 
+The archive root branches to Site Configuration, visitor cairns, and collections, including the eight named collections.
+
 ```mermaid
 graph TB
     Root["Repository Root"]
@@ -203,6 +205,8 @@ Narrative voice:
 Architectural shape:
 - Notes function as dispatch updates, policy reminders, and plot developments.
 - Permissions and handoffs form a simple responsibility graph.
+
+A proposal leads to assembled observations and external review; approval delivers the result, while non-approval redirects the proposal, preserving a receipt either way.
 
 ```mermaid
 flowchart TD
@@ -432,6 +436,8 @@ Narrative voice:
 ## Conceptual Cross-Crossing Between Collections
 Several concepts repeatedly appear across collections. Understanding them helps a reader navigate freely rather than getting stuck on incomplete definitions.
 
+The diagram maps the collection concepts and their directional relationships across the archive.
+
 ```mermaid
 graph TB
     Shucks["Shucks<br/>Units of accumulated meaning or observation"]
@@ -497,6 +503,8 @@ Recommended starting points by reader interest:
 | Warm entry with minimal commitment | Accidentally Wiser Than Intended | Short, friendly, checklist-like entries without heavy prerequisites. |
 | Broad orientation | Start Here and INDEX | Provide a welcome route, trails, visitor examples, and full collection map. |
 | Real-world collaboration model | The Cairns Archive – A Day for Prototypes | Shows feedback, scope, ownership, and team dynamics in a prototype exercise. |
+
+A new visitor begins with Start Here and the README, then chooses among the collection routes shown.
 
 ```mermaid
 flowchart TD
@@ -566,6 +574,8 @@ Common reading difficulties and remedies:
 | Contribution uncertainty | Visitors may wonder whether to leave a response. | The site’s Leave a Stone feature accepts thoughts, observations, or questions for private review without requiring expertise. |
 
 Recommended reading loop:
+
+The recommended loop is arrive, orient, read, wander, pause, reflect, choose another entry, and return to reading.
 
 ```mermaid
 flowchart TD

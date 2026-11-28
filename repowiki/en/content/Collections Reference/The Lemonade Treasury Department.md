@@ -40,6 +40,8 @@ The core Lemonade Treasury collection consists of three focused files:
 - **Clasp Compliance.md:** Defines “clasp compliance” as relational conduct rather than strict legal compliance, explains the Emblem of Clasp Compliance, and lists acceptable behaviors and escalation paths.
 - **Emblems.md:** Catalogues formal-sounding mottos and titles such as “Relational Throughout,” “The Write Was Accepted,” “Clasp Carefully,” and the Runtime Soap variant, blending pseudo-Latin with archive humor.
 
+The archive has three main documents: CSAA (fictional valuation), Clasp Compliance (relational conduct), and Emblems (mottos and status). They form a loop: CSAA informs compliance, compliance informs emblems, and emblems return to CSAA.
+
 ```mermaid
 graph TB
     subgraph "Lemonade Treasury Department"
@@ -107,6 +109,8 @@ Emblems serve as identity markers, permission descriptors, and archival humor at
 ## Architecture Overview
 Lemonade Treasury operations can be understood as a simple bureaucracy-without-burdens workflow. Requests, interactions, writes, and assignments move through shared norms, optional emblems, and lightweight verification phrases.
 
+An interaction is classified, its clasp is handled, and the result is validated. Accepted items receive an emblem; pending items are escalated and returned for another acceptance decision.
+
 ```mermaid
 flowchart TD
     Start["Interaction Begins"] --> Classify["Classify Under Relational Governance"]
@@ -129,6 +133,8 @@ flowchart TD
 
 ### Clasp Processing Logic
 Clasp processing is best visualized as a flow from care to compliance to optional status marking. The flow does not require heavy tools; it relies on shared vocabulary: clasp, compliance, handshake, soap, bubbling, assignment, rubric, dragon, owl, and meandering.
+
+Read the requirements and split confusing scope into smaller tasks (or smaller dragons, administratively speaking). Check Runtime Soap levels; excessive foam is escalated. Otherwise, complete the handshake and verify integrity. Compliant work gets a status; drift is corrected and retried.
 
 ```mermaid
 flowchart TD
@@ -180,6 +186,8 @@ sequenceDiagram
 
 ### CSAA as Satirical Accounting Flow
 CSAA deliberately avoids real accounting mechanics. Its flow is essentially an admission that verification has been strategically deferred. This is useful as meta-documentation about how some archival processes prefer narrative acceptance over rigid auditing.
+
+If an audit is requested, the CSAA discourages it; otherwise, the books are declared balanced because no one asked. It then values assets in Lemon Claspsicle Credit, backs each valuation by about one clasp, marks hydration as pending, and produces a fictional statement.
 
 ```mermaid
 flowchart TD

@@ -39,6 +39,8 @@ This document explains:
 ## Project Structure
 The site lives under the `site` directory and follows a conventional layout:
 
+Repository Markdown is synchronized into the archive; the docs, theme, and configuration feed VitePress, whose build produces the published site.
+
 ```mermaid
 graph TB
   Repo["Repository Root<br/>Markdown source cairns"] --> Script["scripts/sync-archive.mjs"]
@@ -247,6 +249,8 @@ The synchronous script uses only standard Node.js APIs available in the current 
 
 ## Dependency Analysis
 The site has three primary dependency layers:
+
+npm scripts run synchronization, type checking, and VitePress. Synchronization uses Node filesystem and path APIs; docs, theme, and configuration feed VitePress, which produces the output.
 
 ```mermaid
 graph TB

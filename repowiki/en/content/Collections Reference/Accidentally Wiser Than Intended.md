@@ -34,6 +34,8 @@ The broader L.O.R.E. (Linked Observations, Records & Echoes) framework encourage
 ## Project Structure
 At the top level, this project is organized into themed archival folders. The *Accidentally Wiser Than Intended* folder sits among other reflection-driven spaces, including departmental observatories, temporally adequate What entries, retro cairn layers, courier narratives, and visitor contributions. Within the folder itself, each markdown file is roughly its own cairn, carrying a loose structure rather than a rigid schema.
 
+The archive includes the Accidentally Wiser Than Intended collection, Shuckology Department, The Whats, Retro Cairns, and site/docs; the first collection contains six named documents.
+
 ```mermaid
 graph TB
     Archive["L.O.R.E. Archive<br/>Themed Observation Collections"] --> AWTI["Accidentally Wiser Than Intended"]
@@ -89,6 +91,8 @@ The collection can be understood through five core cairns, plus a conceptual ind
 ## Architecture Overview
 Conceptually, the collection operates as a reflective observability layer over process and learning. Rather than measuring only success or correctness, it also records what emerged without intent, what remained untripped, what was structurally preserved, and what simply mattered because it happened.
 
+Work, conversations, and logs lead to insight, reflection, recurring patterns, and a conceptual anchor for related collections, which feed back into the context.
+
 ```mermaid
 graph TB
     Context["Work Process,<br/>Conversations,<br/>Administrative Log"] --> Insight["Accidental Insight"]
@@ -114,6 +118,8 @@ Key recurring elements include:
 - Conversational escalation from practical items to broader narrative.
 - Humor as a way of documenting real process and constraints.
 - The emergence of accidental historical reconstruction from ordinary fragments.
+
+Daily work fragments become a public infrastructure report, then notices, conversation, storytelling, incidental history, and a recognizable daily archive.
 
 ```mermaid
 flowchart TD
@@ -142,6 +148,8 @@ Important characteristics:
 - Accidents and unintended outcomes are acknowledged rather than hidden.
 - Continuation decisions are presented as simple yes/no guards.
 
+The process labels system conditions and runs continuity checks; passing checks allow work to continue, while failing checks lead to investigation.
+
 ```mermaid
 flowchart TD
     Observe["Observe System Conditions"] --> Label["Assign States:<br/>Endurance, Awareness, Governance"]
@@ -168,6 +176,8 @@ Core themes:
 - Space and patience as infrastructure.
 - Governance satire revealing real needs.
 - Retroactive clarity after lived experience.
+
+Complexity and optimization pressure lead to pausing, making room, offering a chair, and reaching understanding that is acknowledged retroactively.
 
 ```mermaid
 flowchart TD
@@ -196,6 +206,8 @@ Key ideas:
 - Boxes, frameworks, categories, and validation tools have their own existence and needs.
 - Empty outputs can carry important semantics.
 
+Even an event with low immediate return can matter; different approaches to systems and boxes can lead to wanting to be remembered and validated regardless of output.
+
 ```mermaid
 flowchart TD
     Event["An Event Happens"] --> LowReturn["Low Immediate Return"]
@@ -221,6 +233,8 @@ Practical takeaways:
 - Preserve continuity as a success condition.
 - Track warning signs alongside positive indicators.
 - Keep records that reflect actual stress points.
+
+Informal resilience markers inform a health check; readers may proceed or monitor gently, and monitoring returns to the proceed path.
 
 ```mermaid
 flowchart TD
@@ -250,6 +264,8 @@ The safest rule is to treat each cairn as optional but valuable. If a piece feel
 
 ## Dependency Analysis
 The collection depends less on code and more on narrative continuity, repeated vocabulary, and shared conceptual space. Connections form through terminology and recurring motifs rather than explicit imports.
+
+Acta Diurna connects to C-State; C-State and Participation Matters connect to Resilience Metrics; Origami By Nature connects to Participation Matters; the collection also links to three related collections.
 
 ```mermaid
 graph LR
