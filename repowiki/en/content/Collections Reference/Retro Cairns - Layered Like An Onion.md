@@ -49,6 +49,9 @@ The numbers do not form a rigid sequence requirement. Instead, they offer a prop
 ## Project Structure
 The collection lives inside the repository folder `Retro Cairns - Layered Like An Onion`. It contains four conceptual groupings plus several top-level entries.
 
+### Overview Diagram
+The collection root branches into Composition 1, Conviction 2, Captain 3, Collection 4, and Top-Level Notes.
+
 ```mermaid
 graph TB
     Root["Retro Cairns - Layered Like An Onion"] --> Comp["Annoyingly Robust<br/>Composition 1"]
@@ -57,6 +60,14 @@ graph TB
     Root --> Coll4["Annoyingly Robust<br/>Collection 4"]
     Root --> Notes["Top-Level Notes"]
     
+```
+
+### Annoyingly Robust Composition 1
+This diagram lists the seven Composition 1 entries, from Retro Cairn 1st through Retro Cairn 7th.
+
+```mermaid
+graph TB
+    Comp["Annoyingly Robust<br/>Composition 1"]
     Comp --> C1["Retro Cairn 1st"]
     Comp --> C2["Retro Cairn 2nd"]
     Comp --> C3["Retro Cairn 3d"]
@@ -64,20 +75,41 @@ graph TB
     Comp --> C5["Retro Cairn 5th"]
     Comp --> C6["Retro Cairn 6th"]
     Comp --> C7["Retro Cairn 7th"]
-    
+```
+
+### Annoyingly Robust Conviction 2
+This diagram lists the six Conviction 2 entries, from Retro Cairn 8th through Retro Cairn 13th.
+
+```mermaid
+graph TB
+    Conv["Annoyingly Robust<br/>Conviction 2"]
     Conv --> C8["Retro Cairn 8th"]
     Conv --> C9["Retro Cairn 9th"]
     Conv --> C10["Retro Cairn 10th"]
     Conv --> C11["Retro Cairn 11th"]
     Conv --> C12["Retro Cairn 12th"]
     Conv --> C13["Retro Cairn 13th"]
-    
+```
+
+### Annoyingly Robust Captain 3
+This diagram lists the five Captain 3 entries, from Retro Cairn 14th through Retro Cairn 18th.
+
+```mermaid
+graph TB
+    Cap["Annoyingly Robust<br/>Captain 3"]
     Cap --> C14["Retro Cairn 14th"]
     Cap --> C15["Retro Cairn 15th"]
     Cap --> C16["Retro Cairn 16th"]
     Cap --> C17["Retro Cairn 17th"]
     Cap --> C18["Retro Cairn 18th"]
-    
+```
+
+### Annoyingly Robust Collection 4
+This diagram shows the Collection 4 placeholder, “Nothing Here... Yet,” and Retro Cairn 19th.
+
+```mermaid
+graph TB
+    Coll4["Annoyingly Robust<br/>Collection 4"]
     Coll4 --> Placeholder["Nothing Here... Yet"]
     Coll4 --> C19["Retro Cairn 19th"]
 ```
