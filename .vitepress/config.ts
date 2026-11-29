@@ -1,6 +1,4 @@
-import { withMermaid } from 'vitepress-plugin-mermaid'
-
-export default withMermaid({
+export default {
   title: 'L.O.R.E. Cairns',
   description: 'A visitor-friendly guide to the Cairns archive and its collections.',
   srcDir: 'repowiki/en/content',
@@ -171,8 +169,5 @@ export default withMermaid({
     search: {
       provider: 'local'
     }
-  },
-  mermaid: {
-    securityLevel: 'strict'
   }
-})
+}
