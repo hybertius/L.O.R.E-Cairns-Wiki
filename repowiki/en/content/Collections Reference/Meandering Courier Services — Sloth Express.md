@@ -1,18 +1,16 @@
 # Meandering Courier Services — Sloth Express
 
-<cite>
 **Referenced Files in This Document**  
-- [README.md](file://README.md)
-- [Sloth Express Note 1A.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1A.md)
-- [Sloth Express Note 1B.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1B.md)
-- [Sloth Express Note 2.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 2.md)
-- [Sloth Express Note — On Small Circuits.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note — On Small Circuits.md)
-- [Sloth Express Receipts.md](file://Meandering Courier Services — Sloth Express/Sloth Express Receipts.md)
-- [The Parcel Can Be Redirected.md](file://Meandering Courier Services — Sloth Express/The Parcel Can Be Redirected.md)
-- [How To Handle A Clasp.md](file://Meandering Courier Services — Sloth Express/How To Handle A Clasp.md)
-- [Clasp Compliance.md](file://The Lemonade Treasury Department/Clasp Compliance.md)
-- [Brief Note From A Minotaur - Sloth.md](file://Retro Cairns - Layered Like An Onion/Brief Note From A Minotaur - Sloth.md)
-</cite>
+- README.md
+- Sloth Express Note 1A.md
+- Sloth Express Note 1B.md
+- Sloth Express Note 2.md
+- Sloth Express Note — On Small Circuits.md
+- Sloth Express Receipts.md
+- The Parcel Can Be Redirected.md
+- How To Handle A Clasp.md
+- Clasp Compliance.md
+- Brief Note From A Minotaur - Sloth.md
 
 ## Table of Contents
 1. [Introduction](#introduction)

@@ -1,14 +1,12 @@
 # The Cairns Archive - For Those Who Dare
 
-<cite>
 **Referenced Files in This Document**   
-- [Start Here.md](file://Start Here.md)
-- [INDEX.md](file://INDEX.md)
-- [README.md](file://README.md)
-- [site/README.md](file://site/README.md)
-- [Shucks And Cairns - A comparison.md](file://The Cairns Archive - For Those Who Dare/Shucks And Cairns - A comparison.md)
-- [A Day for Prototypes.md](file://The Cairns Archive - For Those Who Dare/A Day for Prototypes.md)
-</cite>
+- Start Here.md
+- INDEX.md
+- README.md
+- site/README.md
+- Shucks And Cairns - A comparison.md
+- A Day for Prototypes.md
 
 ## Table of Contents
 1. [Introduction](#introduction)

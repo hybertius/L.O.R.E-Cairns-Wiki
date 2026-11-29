@@ -1,14 +1,12 @@
 # Visitor Interface Components
 
-<cite>
 **Referenced Files in This Document **
-- [StoneForm.vue](file://site/.vitepress/theme/StoneForm.vue)
-- [custom.css](file://site/.vitepress/theme/custom.css)
-- [index.ts](file://site/.vitepress/theme/index.ts)
-- [leave-a-stone.md](file://site/docs/leave-a-stone.md)
-- [index.md](file://site/docs/index.md)
-- [package.json](file://site/package.json)
-</cite>
+- StoneForm.vue
+- custom.css
+- index.ts
+- leave-a-stone.md
+- index.md
+- package.json
 
 ## Table of Contents
 1. [Introduction](#introduction)

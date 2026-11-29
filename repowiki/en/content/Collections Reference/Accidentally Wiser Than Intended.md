@@ -1,19 +1,17 @@
 # Accidentally Wiser Than Intended
 
-<cite>
 **Referenced Files in This Document**
-- [README.md](file://README.md)
-- [INDEX.md](file://INDEX.md)
-- [Accidentally Wiser Than Intended/Acta Diurna.md](file://Accidentally Wiser Than Intended/Acta Diurna.md)
-- [Accidentally Wiser Than Intended/C-State Logged.md](file://Accidentally Wiser Than Intended/C-State Logged.md)
-- [Accidentally Wiser Than Intended/Origami By Nature.md](file://Accidentally Wiser Than Intended/Origami By Nature.md)
-- [Accidentally Wiser Than Intended/Participation Matters.md](file://Accidentally Wiser Than Intended/Participation Matters.md)
-- [Accidentally Wiser Than Intended/Resilience Metrics.md](file://Accidentally Wiser Than Intended/Resilience Metrics.md)
-- [Shuckology Department - Elevated Shuck Density Inside/A Cairn Note.md](file://Shuckology Department - Elevated Shuck Density Inside/A Cairn Note.md)
-- [The Whats - Temporally Adequate/Huh.md](file://The Whats - Temporally Adequate/Huh.md)
-- [Retro Cairns - Layered Like An Onion/Annoyingly Robust Captain 3/Retro Cairn 15th — Intent, Awareness, and Why Some Things Feel Alive.md](file://Retro Cairns - Layered Like An Onion/Annoyingly Robust Captain 3/Retro Cairn 15th — Intent, Awareness, and Why Some Things Feel Alive.md)
-- [site/docs/index.md](file://site/docs/index.md)
-</cite>
+- README.md
+- INDEX.md
+- Accidentally Wiser Than Intended/Acta Diurna.md
+- Accidentally Wiser Than Intended/C-State Logged.md
+- Accidentally Wiser Than Intended/Origami By Nature.md
+- Accidentally Wiser Than Intended/Participation Matters.md
+- Accidentally Wiser Than Intended/Resilience Metrics.md
+- Shuckology Department - Elevated Shuck Density Inside/A Cairn Note.md
+- The Whats - Temporally Adequate/Huh.md
+- Retro Cairns - Layered Like An Onion/Annoyingly Robust Captain 3/Retro Cairn 15th — Intent, Awareness, and Why Some Things Feel Alive.md
+- site/docs/index.md
 
 ## Table of Contents
 1. [Introduction](#introduction)

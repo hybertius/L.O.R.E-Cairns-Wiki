@@ -1,12 +1,10 @@
 # Visitor Stone Submission
 
-<cite>
 **Referenced Files in This Document **
-- [leave-a-stone.md](file://site/docs/leave-a-stone.md)
-- [StoneForm.vue](file://site/.vitepress/theme/StoneForm.vue)
-- [config.ts](file://site/.vitepress/config.ts)
-- [index.ts](file://site/.vitepress/theme/index.ts)
-</cite>
+- leave-a-stone.md
+- StoneForm.vue
+- config.ts
+- index.ts
 
 ## Table of Contents
 1. [Introduction](#introduction)

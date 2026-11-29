@@ -1,17 +1,15 @@
 # Collection Organization and Naming Conventions
 
-<cite>
 **Referenced Files in This Document**  
-- [INDEX.md](file://INDEX.md)
-- [README.md](file://README.md)
-- [Start Here.md](file://Start Here.md)
-- [site/docs/index.md](file://site/docs/index.md)
-- [site/CARING-FOR-THE-CAIRNS.md](file://site/CARING-FOR-THE-CAIRNS.md)
-- [site/scripts/sync-archive.mjs](file://site/scripts/sync-archive.mjs)
-- [Meandering Courier Services — Sloth Express/Sloth Express Note 1A.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1A.md)
-- [Retro Cairns - Layered Like An Onion/Annoyingly Robust Captain 3/Retro Cairn 15th — Intent, Awareness, and Why Some Things Feel Alive.md](file://Retro Cairns - Layered Like An Onion/Annoyingly Robust Captain 3/Retro Cairn 15th — Intent, Awareness, and Why Some Things Feel Alive.md)
-- [Shuckology Department - Elevated Shuck Density Inside/Applied Shuckology - On The Importance Of Whats.md](file://Shuckology Department - Elevated Shuck Density Inside/Applied Shuckology - On The Importance Of Whats.md)
-</cite>
+- INDEX.md
+- README.md
+- Start Here.md
+- site/docs/index.md
+- site/CARING-FOR-THE-CAIRNS.md
+- site/scripts/sync-archive.mjs
+- Meandering Courier Services — Sloth Express/Sloth Express Note 1A.md
+- Retro Cairns - Layered Like An Onion/Annoyingly Robust Captain 3/Retro Cairn 15th — Intent, Awareness, and Why Some Things Feel Alive.md
+- Shuckology Department - Elevated Shuck Density Inside/Applied Shuckology - On The Importance Of Whats.md
 
 ## Table of Contents
 1. [Introduction](#introduction)

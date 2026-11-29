@@ -1,21 +1,19 @@
 # The Whats - Temporally Adequate
 
-<cite>
 **Referenced Files in This Document**
-- [Inception Of What — Starts with Vision, this is another What.md](file://The%20Whats%20-%20Temporally%20Adequate/Inception%20Of%20What%20%E2%80%94%20Starts%20with%20Vision%2C%20this%20is%20another%20What.md)
-- [Mediums and Usefulness.md](file://The%20Whats%20-%20Temporally%20Adequate/Mediums%20and%20Usefulness.md)
-- [Scoped Plupps.md](file://The%20Whats%20-%20Temporally%20Adequate/Scoped%20Plupps.md)
-- [The Pluppolution - Pluppulsional Engines.md](file://The%20Whats%20-%20Temporally%20Adequate/The%20Pluppolution%20-%20Pluppulsional%20Engines.md)
-- [Saas Sass — What.md](file://The%20Whats%20-%20Temporally%20Adequate/Saas%20Sass%20%E2%80%94%20What.md)
-- [Runtime Soap Marketing Bubbles.md](file://The%20Whats%20-%20Temporally%20Adequate/Runtime%20Soap%20Marketing%20Bubbles.md)
-- [Glass Labyrinths.md](file://The%20Whats%20-%20Temporally%20Adequate/Glass%20Labyrinths.md)
-- [Dragoneering.md](file://The%20Whats%20-%20Temporally%20Adequate/Dragoneering.md)
-- [The Case of Dragon & Missing Column.md](file://The%20Whats%20-%20Temporally%20Adequate/The%20Case%20of%20Dragon%20%26%20Missing%20Column.md)
-- [It's Worth a Shuck or Two.md](file://The%20Whats%20-%20Temporally%20Adequate/It's%20Worth%20a%20Shuck%20or%20Two.md)
-- [The Lemon Database.md](file://The%20Whats%20-%20Temporally%20Adequate/The%20Lemon%20Database.md)
-- [The Citrus Monopoly Situation.md](file://The%20Whats%20-%20Temporally%20Adequate/The%20Citrus%20Monopoly%20Situation.md)
-- [What Incident - The Tenured Chokladboll.md](file://The%20Whats%20-%20Temporally%20Adequate/What%20Incident%20-%20The%20Tenured%20Chokladboll.md)
-</cite>
+- Inception Of What — Starts with Vision, this is another What.md
+- Mediums and Usefulness.md
+- Scoped Plupps.md
+- The Pluppolution - Pluppulsional Engines.md
+- Saas Sass — What.md
+- Runtime Soap Marketing Bubbles.md
+- Glass Labyrinths.md
+- Dragoneering.md
+- The Case of Dragon & Missing Column.md
+- It's Worth a Shuck or Two.md
+- The Lemon Database.md
+- The Citrus Monopoly Situation.md
+- What Incident - The Tenured Chokladboll.md
 
 ## Table of Contents
 1. [Introduction](#introduction)

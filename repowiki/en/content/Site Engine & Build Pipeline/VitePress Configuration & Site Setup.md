@@ -1,16 +1,14 @@
 # VitePress Configuration & Site Setup
 
-<cite>
 **Referenced Files in This Document**
-- [site/.vitepress/config.ts](file://site/.vitepress/config.ts)
-- [site/.vitepress/theme/index.ts](file://site/.vitepress/theme/index.ts)
-- [site/.vitepress/theme/custom.css](file://site/.vitepress/theme/custom.css)
-- [site/.vitepress/theme/StoneForm.vue](file://site/.vitepress/theme/StoneForm.vue)
-- [site/docs/index.md](file://site/docs/index.md)
-- [site/docs/leave-a-stone.md](file://site/docs/leave-a-stone.md)
-- [site/package.json](file://site/package.json)
-- [site/scripts/sync-archive.mjs](file://site/scripts/sync-archive.mjs)
-</cite>
+- site/.vitepress/config.ts
+- site/.vitepress/theme/index.ts
+- site/.vitepress/theme/custom.css
+- site/.vitepress/theme/StoneForm.vue
+- site/docs/index.md
+- site/docs/leave-a-stone.md
+- site/package.json
+- site/scripts/sync-archive.mjs
 
 ## Table of Contents
 1. [Introduction](#introduction)

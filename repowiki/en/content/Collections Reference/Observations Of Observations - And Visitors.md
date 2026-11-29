@@ -1,16 +1,14 @@
 # Observations Of Observations - And Visitors
 
-<cite>
 **Referenced Files in This Document**   
-- [C Observes And Notes.md](file://Observations Of Observations - And Visitors/C Observes And Notes.md)
-- [Temporally Adequate Observation — Assorted Collection.md](file://Observations Of Observations - And Visitors/Temporally Adequate Observation — Assorted Collection.md)
-- [Archive Observations From Captain C.md](file://Retro Cairns - Layered Like An Onion/Archive Observations From Captain C.md)
-- [INDEX.md](file://INDEX.md)
-- [leave-a-stone.md](file://site/docs/leave-a-stone.md)
-- [A Visitor.md](file://A Visitor.md)
-- [Start Here.md](file://Start Here.md)
-- [Continuum Observations - Titular Observations.md](file://Retro Cairns - Layered Like An Onion/Continuum Observations - Titular Observations.md)
-</cite>
+- C Observes And Notes.md
+- Temporally Adequate Observation — Assorted Collection.md
+- Archive Observations From Captain C.md
+- INDEX.md
+- leave-a-stone.md
+- A Visitor.md
+- Start Here.md
+- Continuum Observations - Titular Observations.md
 
 ## Table of Contents
 1. [Introduction](#introduction)

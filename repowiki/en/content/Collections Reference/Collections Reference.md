@@ -1,55 +1,53 @@
 # Collections Reference
 
-<cite>
 **Referenced Files in This Document**
-- [README.md](file://README.md)
-- [INDEX.md](file://INDEX.md)
-- [Start Here.md](file://Start Here.md)
-- [site/docs/index.md](file://site/docs/index.md)
-- [site/docs/leave-a-stone.md](file://site/docs/leave-a-stone.md)
-- [Things Accidentally Wiser Than Intended.md](file://Accidentally Wiser Than Intended/Things Accidentally Wiser Than Intended.md)
-- [C-State Logged.md](file://Accidentally Wiser Than Intended/C-State Logged.md)
-- [Participation Matters.md](file://Accidentally Wiser Than Intended/Participation Matters.md)
-- [Resilience Metrics.md](file://Accidentally Wiser Than Intended/Resilience Metrics.md)
-- [Origami By Nature.md](file://Accidentally Wiser Than Intended/Origami By Nature.md)
-- [Acta Diurna.md](file://Accidentally Wiser Than Intended/Acta Diurna.md)
-- [Sloth Express Note 1A.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1A.md)
-- [Sloth Express Note 1B.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1B.md)
-- [Sloth Express Note 2.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 2.md)
-- [How To Handle A Clasp.md](file://Meandering Courier Services — Sloth Express/How To Handle A Clasp.md)
-- [The Parcel Can Be Redirected.md](file://MeanderingCourierServices — Sloth Express/The Parcel Can Be Redirected.md)
-- [SlothExpressReceipts.md](file://Meandering Courier Services — Sloth Express/Sloth Express Receipts.md)
-- [Sloth Express Note — On Small Circuits.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note — On Small Circuits.md)
-- [C Observes And Notes.md](file://Observations Of Observations - And Visitors/C Observes And Notes.md)
-- [Temporally Adequate Observation — Assorted Collection.md](file://Observations Of Observations - And Visitors/Temporally Adequate Observation — Assorted Collection.md)
-- [Annoyingly Robust Composition 1: Retro Cairn 1st.md](file://Retro Cairns - Layered Like An Onion/Annoyingly Robust Composition 1/Retro Cairn 1st - Setting An Example.md)
-- [Annoyingly Robust Conviction 2: Retro Cairn 8th.md](file://Retro Cairns - Layered Like An Onion/Annoyingly Robust Conviction 2/Retro Cairn 8th — Captain C's Plupp and Assignment.md)
-- [Annoyingly Robust Captain 3: Retro Cairn 15th.md](file://Retro Cairns - Layered Like An Onion/Annoyingly Robust Captain 3/Retro Cairn 15th — Intent, Awareness, and Why Some Things Feel Alive.md)
-- [Archive Observations From Captain C.md](file://Retro Cairns - Layered Like An Onion/Archive Observations From Captain C.md)
-- [Continuum Review Board Considerations.md](file://Retro Cairns - Layered Like An Onion/Continuum Review Board Considerations.md)
-- [Applied Shuckology - On The Importance Of Whats.md](file://Shuckology Department - Elevated Shuck Density Inside/Applied Shuckology - On The Importance Of Whats.md)
-- [The Prompt System Has Opinions.md](file://Shuckology Department - Elevated Shuck Density Inside/The Prompt System Has Opinions.md)
-- [Reality Observations - Esteemed Junior Shuckologists Views.md](file://Shuckology Department - Elevated Shuck Density Inside/Reality Observations - Esteemed Junior Shuckologists Views.md)
-- [On Temporal Adjacency.md](file://Shuckology Department - Elevated Shuck Density Inside/On Temporal Adjacency.md)
-- [Moonlight Reportings.md](file://Shuckology Department - Elevated Shuck Density Inside/Moonlight Reportings.md)
-- [Door Access APIv2.md](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Door Access APIv2.md)
-- [Initial Diagnosis - Terminal Illness.md](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Initial Diagnosis - Terminal Illness.md)
-- [CSAA.md](file://The Lemonade Treasury Department/CSAA.md)
-- [Clasp Compliance.md](file://The Lemonade Treasury Department/Clasp Compliance.md)
-- [Emblems.md](file://The Lemonade Treasury Department/Emblems.md)
-- [Inception Of What — Starts with Vision, this is another What.md](file://The Whats - Temporally Adequate/Inception Of What — Starts with Vision, this is another What.md)
-- [What Incident - The Tenured Chokladboll.md](file://The Whats - Temporally Adequate/What Incident - The Tenured Chokladboll.md)
-- [Agenda Item 7a&b.md](file://The Whats - Temporally Adequate/Agenda Item 7a&b.md)
-- [Department of Departmental Expansion.md](file://The Whats - Temporally Adequate/Department of Departmental Expansion.md)
-- [The Department Review Board Review Board.md](file://The Whats - Temporally Adequate/The Department Review Board Review Board.md)
-- [Diplomacy.md](file://The Whats - Temporally Adequate/Diplomacy.md)
-- [Medals.md](file://The Whats - Temporally Adequate/Medals.md)
-- [Saas Sass — What.md](file://The Whats - Temporally Adequate/Saas Sass — What.md)
-- [What 4.2.md](file://The Whats - Temporally Adequate/What 4.2.md)
-- [Mediums and Usefulness.md](file://The Whats - Temporally Adequate/Mediums and Usefulness.md)
-- [A Day for Prototypes.md](file://The Cairns Archive - For Those Who Dare/A Day for Prototypes.md)
-- [Shucks And Cairns - A comparison.md](file://The Cairns Archive - For Those Who Dare/Shucks And Cairns - A comparison.md)
-</cite>
+- README.md
+- INDEX.md
+- Start Here.md
+- site/docs/index.md
+- site/docs/leave-a-stone.md
+- Things Accidentally Wiser Than Intended.md
+- C-State Logged.md
+- Participation Matters.md
+- Resilience Metrics.md
+- Origami By Nature.md
+- Acta Diurna.md
+- Sloth Express Note 1A.md
+- Sloth Express Note 1B.md
+- Sloth Express Note 2.md
+- How To Handle A Clasp.md
+- The Parcel Can Be Redirected.md
+- SlothExpressReceipts.md
+- Sloth Express Note — On Small Circuits.md
+- C Observes And Notes.md
+- Temporally Adequate Observation — Assorted Collection.md
+- Annoyingly Robust Composition 1: Retro Cairn 1st.md
+- Annoyingly Robust Conviction 2: Retro Cairn 8th.md
+- Annoyingly Robust Captain 3: Retro Cairn 15th.md
+- Archive Observations From Captain C.md
+- Continuum Review Board Considerations.md
+- Applied Shuckology - On The Importance Of Whats.md
+- The Prompt System Has Opinions.md
+- Reality Observations - Esteemed Junior Shuckologists Views.md
+- On Temporal Adjacency.md
+- Moonlight Reportings.md
+- Door Access APIv2.md
+- Initial Diagnosis - Terminal Illness.md
+- CSAA.md
+- Clasp Compliance.md
+- Emblems.md
+- Inception Of What — Starts with Vision, this is another What.md
+- What Incident - The Tenured Chokladboll.md
+- Agenda Item 7a&b.md
+- Department of Departmental Expansion.md
+- The Department Review Board Review Board.md
+- Diplomacy.md
+- Medals.md
+- Saas Sass — What.md
+- What 4.2.md
+- Mediums and Usefulness.md
+- A Day for Prototypes.md
+- Shucks And Cairns - A comparison.md
 
 ## Table of Contents
 1. [Introduction](#introduction)

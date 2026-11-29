@@ -1,32 +1,30 @@
 # Collection Types and Purposes
 
-<cite>
 **Referenced Files in This Document**
-- [README.md](file://README.md)
-- [INDEX.md](file://INDEX.md)
-- [Things Accidentally Wiser Than Intended.md](file://Accidentally Wiser Than Intended/Things Accidentally Wiser Than Intended.md)
-- [Sloth Express Note 1A.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1A.md)
-- [How To Handle A Clasp.md](file://Meandering Courier Services — Sloth Express/How To Handle A Clasp.md)
-- [The Parcel Can Be Redirected.md](file://Meandering Courier Services — Sloth Express/The Parcel Can Be Redirected.md)
-- [C Observes And Notes.md](file://Observations Of Observations - And Visitors/C Observes And Notes.md)
-- [Temporally Adequate Observation — Assorted Collection.md](file://Observations Of Observations - And Visitors/Temporally Adequate Observation — Assorted Collection.md)
-- [Retro Cairn 1st - Setting An Example.md](file://Retro Cairns - Layered Like An Onion/Annoyingly Robust Composition 1/Retro Cairn 1st - Setting An Example.md)
-- [Retro Cairn 8th — Captain C's Plupp and Assignment.md](file://Retro Cairns - Layered Like An Onion/Annoyingly Robust Conviction 2/Retro Cairn 8th — Captain C's Plupp and Assignment.md)
-- [Retro Cairn 14th - The Cairn Remained.md](file://Retro Cairns - Layered Like An Onion/Annoyingly Robust Captain 3/Retro Cairn 14th - The Cairn Remained.md)
-- [Archive Observations From Captain C.md](file://Retro Cairns - Layered Like An Onion/Archive Observations From Captain C.md)
-- [On Temporal Adjacency.md](file://Shuckology Department - Elevated Shuck Density Inside/On Temporal Adjacency.md)
-- [Applied Shuckology - On The Importance Of Whats.md](file://Shuckology Department - Elevated Shuck Density Inside/Applied Shuckology - On The Importance Of Whats.md)
-- [The Prompt System Has Opinions.md](file://Shuckology Department - Elevated Shuck Density Inside/The Prompt System Has Opinions.md)
-- [Initial Diagnosis - Terminal Illness.md](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Initial Diagnosis - Terminal Illness.md)
-- [Bean Forecast Of The Day.md](file://Shuckology Department - Elevated Shuck Density Inside/Java Related Reports — Forecasts and such/Bean Forecast Of The Day.md)
-- [Shucks And Cairns - A comparison.md](file://The Cairns Archive - For Those Who Dare/Shucks And Cairns - A comparison.md)
-- [CSAA.md](file://The Lemonade Treasury Department/CSAA.md)
-- [Clasp Compliance.md](file://The Lemonade Treasury Department/Clasp Compliance.md)
-- [Emblems.md](file://The Lemonade Treasury Department/Emblems.md)
-- [What 4.2.md](file://The Whats - Temporally Adequate/What 4.2.md)
-- [Inception Of What — Starts with Vision, this is another What.md](file://The Whats - Temporally Adequate/Inception Of What — Starts with Vision, this is another What.md)
-- [The Case of Dragon & Missing Column.md](file://The Whats - Temporally Adequate/The Case of Dragon & Missing Column.md)
-</cite>
+- README.md
+- INDEX.md
+- Things Accidentally Wiser Than Intended.md
+- Sloth Express Note 1A.md
+- How To Handle A Clasp.md
+- The Parcel Can Be Redirected.md
+- C Observes And Notes.md
+- Temporally Adequate Observation — Assorted Collection.md
+- Retro Cairn 1st - Setting An Example.md
+- Retro Cairn 8th — Captain C's Plupp and Assignment.md
+- Retro Cairn 14th - The Cairn Remained.md
+- Archive Observations From Captain C.md
+- On Temporal Adjacency.md
+- Applied Shuckology - On The Importance Of Whats.md
+- The Prompt System Has Opinions.md
+- Initial Diagnosis - Terminal Illness.md
+- Bean Forecast Of The Day.md
+- Shucks And Cairns - A comparison.md
+- CSAA.md
+- Clasp Compliance.md
+- Emblems.md
+- What 4.2.md
+- Inception Of What — Starts with Vision, this is another What.md
+- The Case of Dragon & Missing Column.md
 
 ## Table of Contents
 1. [Introduction](#introduction)

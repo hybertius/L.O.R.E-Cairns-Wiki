@@ -1,15 +1,13 @@
 # Troubleshooting
 
-<cite>
 **Referenced Files in This Document**
-- [package.json](file://site/package.json)
-- [sync-archive.mjs](file://site/scripts/sync-archive.mjs)
-- [config.ts](file://site/.vitepress/config.ts)
-- [deploy-site.yml](file://.github/workflows/deploy-site.yml)
-- [StoneForm.vue](file://site/.vitepress/theme/StoneForm.vue)
-- [index.md](file://site/docs/index.md)
-- [leave-a-stone.md](file://site/docs/leave-a-stone.md)
-</cite>
+- package.json
+- sync-archive.mjs
+- config.ts
+- deploy-site.yml
+- StoneForm.vue
+- index.md
+- leave-a-stone.md
 
 ## Table of Contents
 1. [Introduction](#introduction)

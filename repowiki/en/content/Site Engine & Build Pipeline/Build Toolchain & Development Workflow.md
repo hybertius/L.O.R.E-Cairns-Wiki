@@ -1,15 +1,13 @@
 # Build Toolchain & Development Workflow
 
-<cite>
 **Referenced Files in This Document**   
-- [site/package.json](file://site/package.json)
-- [site/package-lock.json](file://site/package-lock.json)
-- [site/tsconfig.json](file://site/tsconfig.json)
-- [site/.vitepress/config.ts](file://site/.vitepress/config.ts)
-- [site/scripts/sync-archive.mjs](file://site/scripts/sync-archive.mjs)
-- [.github/workflows/deploy-site.yml](file://.github/workflows/deploy-site.yml)
-- [.github/copilot-instructions.md](file://.github/copilot-instructions.md)
-</cite>
+- site/package.json
+- site/package-lock.json
+- site/tsconfig.json
+- site/.vitepress/config.ts
+- site/scripts/sync-archive.mjs
+- .github/workflows/deploy-site.yml
+- .github/copilot-instructions.md
 
 ## Table of Contents
 1. [Introduction](#introduction)

@@ -1,19 +1,17 @@
 # Shuckology Department - Elevated Shuck Density Inside
 
-<cite>
 **Referenced Files in This Document**   
-- [A Cairn Note.md](file://Shuckology Department - Elevated Shuck Density Inside/A Cairn Note.md)
-- [Moonlight Reportings.md](file://Shuckology Department - Elevated Shuck Density Inside/Moonlight Reportings.md)
-- [Shuckology Medals - Awarded For Brilliance In Fields Of Relevance.md](file://Shuckology Department - Elevated Shuck Density Inside/Shuckology Medals - Awarded For Brilliance In Fields Of Relevance.md)
-- [Applied Shuckology - On The Importance Of Whats.md](file://Shuckology Department - Elevated Shuck Density Inside/Applied Shuckology - On The Importance Of Whats.md)
-- [On Temporal Adjacency.md](file://Shuckology Department - Elevated Shuck Density Inside/On Temporal Adjacency.md)
-- [The Prompt System Has Opinions.md](file://Shuckology Department - Elevated Shuck Density Inside/The Prompt System Has Opinions.md)
-- [Initial Diagnosis - Terminal Illness.md](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Initial Diagnosis - Terminal Illness.md)
-- [Loom Related Diagnosis.md](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Loom Related Diagnosis.md)
-- [Departmental Escalation Report #1.md](file://Shuckology Department - Elevated Shuck密度 Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Departmental Escalation Report #1.md)
-- [Department of Retroactive Intent.md](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Department of Retroactive Intent.md)
-- [Door Access APIv2.md](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Door Access APIv2.md)
-</cite>
+- A Cairn Note.md
+- Moonlight Reportings.md
+- Shuckology Medals - Awarded For Brilliance In Fields Of Relevance.md
+- Applied Shuckology - On The Importance Of Whats.md
+- On Temporal Adjacency.md
+- The Prompt System Has Opinions.md
+- Initial Diagnosis - Terminal Illness.md
+- Loom Related Diagnosis.md
+- Departmental Escalation Report #1.md
+- Department of Retroactive Intent.md
+- Door Access APIv2.md
 
 ## Table of Contents
 1. [Introduction](#introduction)

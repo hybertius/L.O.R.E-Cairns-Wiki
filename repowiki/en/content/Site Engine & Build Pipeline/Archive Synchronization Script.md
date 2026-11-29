@@ -1,10 +1,8 @@
 # Archive Synchronization Script
 
-<cite>
 **Referenced Files in This Document**
-- [sync-archive.mjs](file://site/scripts/sync-archive.mjs)
-- [package.json](file://site/package.json)
-</cite>
+- sync-archive.mjs
+- package.json
 
 ## Table of Contents
 1. [Introduction](#introduction)

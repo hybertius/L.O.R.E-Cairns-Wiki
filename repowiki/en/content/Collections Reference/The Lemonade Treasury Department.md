@@ -1,14 +1,12 @@
 # The Lemonade Treasury Department
 
-<cite>
 **Referenced Files in This Document**
-- [CSAA.md](file://The Lemonade Treasury Department/CSAA.md)
-- [Clasp Compliance.md](file://The Lemonade Treasury Department/Clasp Compliance.md)
-- [Emblems.md](file://The Lemonade Treasury Department/Emblems.md)
-- [Retro Cairn 9th — The Curious Case of the Forum Operator, the Certificate, and the Missing Explanation.md](file://Retro Cairns - Layered Like An Onion/Annoyingly Robust Conviction 2/Retro Cairn 9th — The Curious Case of the Forum Operator, the Certificate, and the Missing Explanation.md)
-- [Shuckology Medals - Awarded For Brilliance In Fields Of Relevance.md](file://Shuckology Department - Elevated Shuck Density Inside/Shuckology Medals - Awarded For Brilliance In Fields Of Relevance.md)
-- [Medals.md](file://The Whats - Temporally Adequate/Medals.md)
-</cite>
+- CSAA.md
+- Clasp Compliance.md
+- Emblems.md
+- Retro Cairn 9th — The Curious Case of the Forum Operator, the Certificate, and the Missing Explanation.md
+- Shuckology Medals - Awarded For Brilliance In Fields Of Relevance.md
+- Medals.md
 
 ## Table of Contents
 1. [Introduction](#introduction)
@@ -165,19 +163,19 @@ Emblem issuance is less technical and more cultural. It follows an ordering sugg
 
 ```mermaid
 sequenceDiagram
-    participant Actor as "Participant"
-    participant Treasury as "Lemonade Treasury Department"
-    participant Norms as "Relational Norms"
-    participant Registry as "Emblem Records"
+    participant Contributor as Participant
+    participant Treasury as Lemonade Treasury Department
+    participant Norms as Relational Norms
+    participant Registry as Emblem Records
 
-    Actor->>Norms: Perform clasp
-    Norms-->>Actor: Confirm relational integrity
-    Actor->>Norms: Submit write
-    Norms-->>Actor: Write accepted
-    Actor->>Norms: Continue bubbling activity
-    Actor->>Treasury: Request emblem recognition
+    Contributor->>Norms: Perform clasp
+    Norms-->>Contributor: Confirm relational integrity
+    Contributor->>Norms: Submit write
+    Norms-->>Contributor: Write accepted
+    Contributor->>Norms: Continue bubbling activity
+    Contributor->>Treasury: Request emblem recognition
     Treasury->>Registry: Record ceremonial title or motto
-    Registry-->>Actor: Display emblem status
+    Registry-->>Contributor: Display emblem status
 ```
 
 **Diagram sources**

@@ -1,20 +1,18 @@
 # Contributing Content
 
-<cite>
 **Referenced Files in This Document **
-- [README.md](file://README.md)
-- [INDEX.md](file://INDEX.md)
-- [CARING-FOR-THE-CAIRNS.md](file://site/CARING-FOR-THE-CAIRNS.md)
-- [SESSION-HANDOFF.md](file://site/SESSION-HANDOFF.md)
-- [index.md](file://site/docs/index.md)
-- [leave-a-stone.md](file://site/docs/leave-a-stone.md)
-- [config.ts](file://site/.vitepress/config.ts)
-- [StoneForm.vue](file://site/.vitepress/theme/StoneForm.vue)
-- [sync-archive.mjs](file://site/scripts/sync-archive.mjs)
-- [Start Here.md](file://Start Here.md)
-- [Meandering Courier Services — Sloth Express/Sloth Express Note 1A.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1A.md)
-- [Retro Cairns - Layered Like An Onion/Annoyingly Robust Composition 1/Retro Cairn 1st - Setting An Example.md](file://Retro Cairns - Layered Like An Onion/Annoyingly Robust Composition 1/Retro Cairn 1st - Setting An Example.md)
-</cite>
+- README.md
+- INDEX.md
+- CARING-FOR-THE-CAIRNS.md
+- SESSION-HANDOFF.md
+- index.md
+- leave-a-stone.md
+- config.ts
+- StoneForm.vue
+- sync-archive.mjs
+- Start Here.md
+- Meandering Courier Services — Sloth Express/Sloth Express Note 1A.md
+- Retro Cairns - Layered Like An Onion/Annoyingly Robust Composition 1/Retro Cairn 1st - Setting An Example.md
 
 ## Table of Contents
 1. [Introduction](#introduction)

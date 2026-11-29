@@ -1,17 +1,15 @@
 # Content Architecture
 
-<cite>
 **Referenced Files in This Document**
-- [README.md](file://README.md)
-- [INDEX.md](file://INDEX.md)
-- [Start Here.md](file://Start Here.md)
-- [site/README.md](file://site/README.md)
-- [site/package.json](file://site/package.json)
-- [site/.vitepress/config.ts](file://site/.vitepress/config.ts)
-- [site/docs/index.md](file://site/docs/index.md)
-- [site/CARING-FOR-THE-CAIRNS.md](file://site/CARING-FOR-THE-CAIRNS.md)
-- [site/scripts/sync-archive.mjs](file://site/scripts/sync-archive.mjs)
-</cite>
+- README.md
+- INDEX.md
+- Start Here.md
+- site/README.md
+- site/package.json
+- site/.vitepress/config.ts
+- site/docs/index.md
+- site/CARING-FOR-THE-CAIRNS.md
+- site/scripts/sync-archive.mjs
 
 ## Table of Contents
 1. Introduction

@@ -1,12 +1,10 @@
 # Archive Build Pipeline and Synchronization
 
-<cite>
 **Referenced Files in This Document**
-- [sync-archive.mjs](file://site/scripts/sync-archive.mjs)
-- [config.ts](file://site/.vitepress/config.ts)
-- [.gitignore](file://site/.gitignore)
-- [package.json](file://site/package.json)
-</cite>
+- sync-archive.mjs
+- config.ts
+- .gitignore
+- package.json
 
 ## Table of Contents
 1. [Introduction](#introduction)

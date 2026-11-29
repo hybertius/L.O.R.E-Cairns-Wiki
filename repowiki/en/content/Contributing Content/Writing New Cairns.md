@@ -1,20 +1,18 @@
 # Writing New Cairns
 
-<cite>
 **Referenced Files in This Document**   
-- [README.md](file://README.md)
-- [START HERE.md](file://START%20HERE.md)
-- [INDEX.md](file://INDEX.md)
-- [site/scripts/sync-archive.mjs](file://site/scripts/sync-archive.mjs)
-- [site/docs/leave-a-stone.md](file://site/docs/leave-a-stone.md)
-- [A Visitor's First Cairn.md](file://A%20Visitor's%20First%20Cairn.md)
-- [A Third Visitor's Cairn.md](file://A%20Third%20Visitor's%20Cairn.md)
-- [Temporally Adjacent Cairn Shuckommentaries.md](file://Temporally%20Adjacent%20Cairn%20Shuckommentaries.md)
-- [Shuckology Department - Elevated Shuck Density Inside/On Temporal Adjacency.md](file://Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/On%20Temporal%20Adjacency.md)
-- [Retro Cairns - Layered Like An Onion/A Cairn From The First Passing Reader.md](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/A%20Cairn%20From%20The%20First%20Passing%20Reader.md)
-- [Just Observation.md](file://Just%20Observation.md)
-- [Cairns - Travels of Captain C and Sloth - An Arc for arcs.md](file://Cairns%20-%20Travels%20of%20Captain%20C%20and%20Sloth%20-%20An%20Arc%20for%20arcs.md)
-</cite>
+- README.md
+- START HERE.md
+- INDEX.md
+- site/scripts/sync-archive.mjs
+- site/docs/leave-a-stone.md
+- A Visitor's First Cairn.md
+- A Third Visitor's Cairn.md
+- Temporally Adjacent Cairn Shuckommentaries.md
+- Shuckology Department - Elevated Shuck Density Inside/On Temporal Adjacency.md
+- Retro Cairns - Layered Like An Onion/A Cairn From The First Passing Reader.md
+- Just Observation.md
+- Cairns - Travels of Captain C and Sloth - An Arc for arcs.md
 
 ## Table of Contents
 1. [Introduction](#introduction)

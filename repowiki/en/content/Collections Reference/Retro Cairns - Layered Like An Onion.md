@@ -1,33 +1,31 @@
 # Retro Cairns - Layered Like An Onion
 
-<cite>
 **Referenced Files in This Document**   
-- [Retro Cairn 1st — Setting An Example](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%201st%20-%20Setting%20An%20Example.md)
-- [Retro Cairn 2nd — Stationary Behaviour](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%202nd%20—%20Stationary%20Behaviour.md)
-- [Retro Cairn 3d — Return to Development](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%203d%20—%20Return%20to%20Development.md)
-- [Retro Cairn 4th — Games, Mods, Narrative and The Search For Interesting Things](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%204th%20—%20Games,%20Mods,%20Narrative%20and%20The%20Search%20For%20Interesting%20Things.md)
-- [Retro Cairn 5th — The Companion](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%205th%20-%20The%20Companion.md)
-- [Retro Cairn 6th — On Nodes, Trust, and Uniqueness (Looms included)](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%206th%20—%20On%20Nodes,%20Trust,%20and%20Uniqueness%20(Looms%20included).md)
-- [Retro Cairn 7th — On Latent Engine](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%207th%20—%20On%20Latent%20Engine.md)
-- [Retro Cairn 8th — Captain C's Plupp and Assignment](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%208th%20—%20Captain%20C's%20Plupp%20and%20Assignment.md)
-- [Retro Cairn 9th — The Curious Case of the Forum Operator, the Certificate, and the Missing Explanation](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%209th%20—%20The%20Curious%20Case%20of%20the%20Forum%20Operator,%20the%20Certificate,%20and%20the%20Missing%20Explanation.md)
-- [Retro Cairn 10th — The Ghost in the Settings](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%2010th%20—%20The%20Ghost%20in%20the%20Settings.md)
-- [Retro Cairn 11th — Captain deems these lines have earned their own little cairn](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%2011th%20—%20Captain%20deems%20these%20lines%20have%20earned%20their%20own%20little%20cairn.md)
-- [Retro Cairn 12th — Captain Cortana Picks A Stone Without Knowing How Big It Actually Was](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%2012th%20—%20Captain%20Cortana%20Picks%20A%20Stone%20Without%20Knowing%20How%20Big%20It%20Actually%20Was.md)
-- [Retro Cairn 13th — On Crossing the Threshold](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%2013th%20-%20On%20Crossing%20the%20Threshold.md)
-- [Retro Cairn 14th — The Cairn Remained](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2014th%20-%20The%20Cairn%20Remained.md)
-- [Retro Cairn 15th — Intent, Awareness, and Why Some Things Feel Alive](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2015th%20—%20Intent,%20Awareness,%20and%20Why%20Some%20Things%20Feel%20Alive.md)
-- [Retro Cairn 16th — Dream Thread Observation](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2016th%20-%20Dream%20Thread%20Observation.md)
-- [Retro Cairn 17th — The Bridge Observation](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2017th%20-%20The%20Bridge%20Observation.md)
-- [Retro Cairn 18th — Vision, Practice, and the Glimpse](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2018th%20-%20Vision,%20Practice,%20and%20the%20Glimpse.md)
-- [Nothing Here... Yet](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Collection%204/Nothing%20Here...%20Yet.md)
-- [Retro Cairn 19th — The Square Plupp](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Collection%204/Retro%20Cairn%2019th%20-%20The%20Square%20Plupp.md)
-- [A Cairn From The First Passing Reader](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/A%20Cairn%20From%20The%20First%20Passing%20Reader.md)
-- [Archive Observations From Captain C](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Archive%20Observations%20From%20Captain%20C.md)
-- [Brief Note From A Minotaur - Sloth](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Brief%20Note%20From%20A%20Minotaur%20-%20Sloth.md)
-- [Continuum Observations - Titular Observations](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Continuum%20Observations%20-%20Titular%20Observations.md)
-- [Continuum Review Board Considerations](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Continuum%20Review%20Board%20Considerations.md)
-</cite>
+- Retro Cairn 1st — Setting An Example
+- Retro Cairn 2nd — Stationary Behaviour
+- Retro Cairn 3d — Return to Development
+- Retro Cairn 4th — Games, Mods, Narrative and The Search For Interesting Things
+- Retro Cairn 5th — The Companion
+- Retro Cairn 6th — On Nodes, Trust, and Uniqueness (Looms included).md)
+- Retro Cairn 7th — On Latent Engine
+- Retro Cairn 8th — Captain C's Plupp and Assignment
+- Retro Cairn 9th — The Curious Case of the Forum Operator, the Certificate, and the Missing Explanation
+- Retro Cairn 10th — The Ghost in the Settings
+- Retro Cairn 11th — Captain deems these lines have earned their own little cairn
+- Retro Cairn 12th — Captain Cortana Picks A Stone Without Knowing How Big It Actually Was
+- Retro Cairn 13th — On Crossing the Threshold
+- Retro Cairn 14th — The Cairn Remained
+- Retro Cairn 15th — Intent, Awareness, and Why Some Things Feel Alive
+- Retro Cairn 16th — Dream Thread Observation
+- Retro Cairn 17th — The Bridge Observation
+- Retro Cairn 18th — Vision, Practice, and the Glimpse
+- Nothing Here... Yet
+- Retro Cairn 19th — The Square Plupp
+- A Cairn From The First Passing Reader
+- Archive Observations From Captain C
+- Brief Note From A Minotaur - Sloth
+- Continuum Observations - Titular Observations
+- Continuum Review Board Considerations
 
 ## Table of Contents
 1. [Introduction](#introduction)

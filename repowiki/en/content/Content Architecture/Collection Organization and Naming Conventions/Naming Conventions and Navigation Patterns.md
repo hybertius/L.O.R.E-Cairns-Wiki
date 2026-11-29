@@ -1,13 +1,11 @@
 # Naming Conventions and Navigation Patterns
 
-<cite>
 **Referenced Files in This Document**   
-- [README.md](file://README.md)
-- [INDEX.md](file://INDEX.md)
-- [Start Here.md](file://Start%20Here.md)
-- [site/README.md](file://site/README.md)
-- [site/.vitepress/config.ts](file://site/.vitepress/config.ts)
-</cite>
+- README.md
+- INDEX.md
+- Start Here.md
+- site/README.md
+- site/.vitepress/config.ts
 
 ## Table of Contents
 1. Introduction

@@ -1,17 +1,15 @@
 # Site Engine & Build Pipeline
 
-<cite>
 **Referenced Files in This Document **
-- [package.json](file://site/package.json)
-- [sync-archive.mjs](file://site/scripts/sync-archive.mjs)
-- [config.ts](file://site/.vitepress/config.ts)
-- [tsconfig.json](file://site/tsconfig.json)
-- [env.d.ts](file://site/env.d.ts)
-- [index.ts](file://site/.vitepress/theme/index.ts)
-- [index.md](file://site/docs/index.md)
-- [leave-a-stone.md](file://site/docs/leave-a-stone.md)
-- [.gitignore](file://site/.gitignore)
-</cite>
+- package.json
+- sync-archive.mjs
+- config.ts
+- tsconfig.json
+- env.d.ts
+- index.ts
+- index.md
+- leave-a-stone.md
+- .gitignore
 
 ## Table of Contents
 1. Introduction
