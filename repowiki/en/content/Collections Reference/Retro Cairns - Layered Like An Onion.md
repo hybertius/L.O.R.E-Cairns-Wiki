@@ -49,6 +49,42 @@ The numbers do not form a rigid sequence requirement. Instead, they offer a prop
 ## Project Structure
 The collection lives inside the repository folder `Retro Cairns - Layered Like An Onion`. It contains four conceptual groupings plus several top-level entries.
 
+### Full Structure Map
+This full map shows the entire collection tree at once: four groupings and top-level notes branch into all numbered cairns and the Collection 4 placeholder.
+
+```mermaid
+graph TB
+    Root["Retro Cairns - Layered Like An Onion"] --> Comp["Annoyingly Robust<br/>Composition 1"]
+    Root --> Conv["Annoyingly Robust<br/>Conviction 2"]
+    Root --> Cap["Annoyingly Robust<br/>Captain 3"]
+    Root --> Coll4["Annoyingly Robust<br/>Collection 4"]
+    Root --> Notes["Top-Level Notes"]
+
+    Comp --> C1["Retro Cairn 1st"]
+    Comp --> C2["Retro Cairn 2nd"]
+    Comp --> C3["Retro Cairn 3d"]
+    Comp --> C4["Retro Cairn 4th"]
+    Comp --> C5["Retro Cairn 5th"]
+    Comp --> C6["Retro Cairn 6th"]
+    Comp --> C7["Retro Cairn 7th"]
+
+    Conv --> C8["Retro Cairn 8th"]
+    Conv --> C9["Retro Cairn 9th"]
+    Conv --> C10["Retro Cairn 10th"]
+    Conv --> C11["Retro Cairn 11th"]
+    Conv --> C12["Retro Cairn 12th"]
+    Conv --> C13["Retro Cairn 13th"]
+
+    Cap --> C14["Retro Cairn 14th"]
+    Cap --> C15["Retro Cairn 15th"]
+    Cap --> C16["Retro Cairn 16th"]
+    Cap --> C17["Retro Cairn 17th"]
+    Cap --> C18["Retro Cairn 18th"]
+
+    Coll4 --> Placeholder["Nothing Here... Yet"]
+    Coll4 --> C19["Retro Cairn 19th"]
+```
+
 ### Overview Diagram
 The collection root branches into Composition 1, Conviction 2, Captain 3, Collection 4, and Top-Level Notes.
 
