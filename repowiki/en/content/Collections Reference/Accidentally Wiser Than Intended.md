@@ -315,19 +315,25 @@ Shared dependencies include:
 - Humor that softens serious topics like workload, governance, resilience, and learning.
 - Reflection on unintentional processes and retrospective understanding.
 
-**Diagram sources**
-- [Accidentally Wiser Than Intended/Acta Diurna.md:1-166](file://Accidentally Wiser Than Intended/Acta Diurna.md#L1-L166)
-- [Accidentally Wiser Than Intended/C-State Logged.md:1-35](file://Accidentally Wiser Than Intended/C-State Logged.md#L1-L35)
-- [Accidentally Wiser Than Intended/Participation Matters.md:1-25](file://Accidentally Wiser Than Intended/Participation Matters.md#L1-L25)
-- [Accidentally Wiser Than Intended/Resilience Metrics.md:1-44](file://Accidentally Wiser Than Intended/Resilience Metrics.md#L1-L44)
-- [Accidentally Wiser Than Intended/Origami By Nature.md:1-318](file://Accidentally Wiser Than Intended/Origami By Nature.md#L1-L318)
+**Adjacent Cairns**
 
-**Section sources**
-- [Accidentally Wiser Than Intended/Acta Diurna.md:1-166](file://Accidentally Wiser Than Intended/Acta Diurna.md#L1-L166)
-- [Accidentally Wiser Than Intended/C-State Logged.md:1-35](file://Accidentally Wiser Than Intended/C-State Logged.md#L1-L35)
-- [Accidentally Wiser Than Intended/Participation Matters.md:1-25](file://Accidentally Wiser Than Intended/Participation Matters.md#L1-L25)
-- [Accidentally Wiser Than Intended/Resilience Metrics.md:1-44](file://Accidentally Wiser Than Intended/Resilience Metrics.md#L1-L44)
-- [Accidentally Wiser Than Intended/Origami By Nature.md:1-318](file://Accidentally Wiser Than Intended/Origami By Nature.md#L1-L318)
+*(Diagram Sources)*
+
+- [Acta Diurna → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Acta%20Diurna.html)
+- [C-State Logged → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/C-State%20Logged.html)
+- [Participation Matters → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Participation%20Matters.html)
+- [Resilience Metrics → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Resilience%20Metrics.html)
+- [Origami By Nature → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Origami%20By%20Nature.html)
+
+**Related Trails**
+
+*(Section Sources)*
+
+- [Acta Diurna → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Acta%20Diurna.html)
+- [C-State Logged → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/C-State%20Logged.html)
+- [Participation Matters → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Participation%20Matters.html)
+- [Resilience Metrics → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Resilience%20Metrics.html)
+- [Origami By Nature → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Origami%20By%20Nature.html)
 
 ## Performance Considerations
 Because this is an observational archive, performance should not be treated as pure throughput or latency. The more relevant measures are cognitive and contextual:
