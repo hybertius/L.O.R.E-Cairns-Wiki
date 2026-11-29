@@ -86,11 +86,17 @@ flowchart TD
     Index["Index"] --> ContinueOrWander
 ```
 
-**Diagram sources**
-- [Start Here.md:6-39](file://Start Here.md#L6-L39)
+**Adjacent Cairns**
 
-**Section sources**
-- [Start Here.md:6-39](file://Start Here.md#L6-L39)
+*(Diagram Sources)*
+
+- [Start Here → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
+
+**Related Trails**
+
+*(Section Sources)*
+
+- [Start Here → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
 
 ## Navigation Patterns
 There are three supported navigation models, and readers are free to move between them:
