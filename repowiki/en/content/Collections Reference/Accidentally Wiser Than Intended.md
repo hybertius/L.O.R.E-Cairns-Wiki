@@ -67,6 +67,35 @@ graph TB
 - [INDEX.md:1-200](file://INDEX.md#L1-L200)
 - [site/docs/index.md:1-33](file://site/docs/index.md#L1-L33)
 
+### Collection Detail
+This child diagram expands the Accidentally Wiser Than Intended collection into its six documents: Acta Diurna, C-State Logged, Origami By Nature, Participation Matters, Resilience Metrics, and Things Accidentally Wiser Than Intended.
+
+```mermaid
+graph TB
+    AWTI["Accidentally Wiser Than Intended"]
+    Acta["Acta Diurna.md"]
+    CState["C-State Logged.md"]
+    Origami["Origami By Nature.md"]
+    Participation["Participation Matters.md"]
+    Resilience["Resilience Metrics.md"]
+    IndexDoc["Things Accidentally Wiser Than Intended.md"]
+
+    AWTI --> Acta
+    AWTI --> CState
+    AWTI --> Origami
+    AWTI --> Participation
+    AWTI --> Resilience
+    AWTI --> IndexDoc
+```
+
+**Diagram sources**
+- [Acta Diurna.md:1-166](file://Accidentally Wiser Than Intended/Acta Diurna.md#L1-L166)
+- [C-State Logged.md:1-35](file://Accidentally Wiser Than Intended/C-State Logged.md#L1-L35)
+- [Origami By Nature.md:1-318](file://Accidentally Wiser Than Intended/Origami By Nature.md#L1-L318)
+- [Participation Matters.md:1-25](file://Accidentally Wiser Than Intended/Participation Matters.md#L1-L25)
+- [Resilience Metrics.md:1-44](file://Accidentally Wiser Than Intended/Resilience Metrics.md#L1-L44)
+- [INDEX.md:1-200](file://INDEX.md#L1-L200)
+
 ## Core Components
 The collection can be understood through five core cairns, plus a conceptual index document:
 
