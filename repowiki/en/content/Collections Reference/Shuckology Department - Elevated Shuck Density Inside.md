@@ -89,6 +89,32 @@ The diagnostic subfolder is not a generic documentation folder. It represents a 
 - [C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Initial Diagnosis - Terminal Illness.md:1-23](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Initial Diagnosis - Terminal Illness.md#L1-L23)
 - [C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Departmental Escalation Report #1.md:1-25](file://Shuckology Department - Elevated ShuckDensity Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Departmental Escalation Report #1.md#L1-L25)
 
+### Diagnostic Branch Detail
+Starting from the Diagnostic Branch, this child diagram shows its five topics: Escalation Reports, Department of Retroactive Intent, Door Access APIv2, Loom Related Diagnosis, and Initial Diagnosis - Terminal Illness.
+
+```mermaid
+graph TB
+    diagnostics["Diagnostic Branch<br/>Spiral-Structure Derived<br/>Observational Diagnoses Of Temporal Sense"]
+    escalation_reports["Escalation Reports"]
+    retroactive_intent["Department of Retroactive Intent"]
+    api_entry["Door Access APIv2"]
+    loom_diagnosis["Loom Related Diagnosis"]
+    terminal_diagnosis["Initial Diagnosis - Terminal Illness"]
+
+    diagnostics --> escalation_reports
+    diagnostics --> retroactive_intent
+    diagnostics --> api_entry
+    diagnostics --> loom_diagnosis
+    diagnostics --> terminal_diagnosis
+```
+
+**Diagram sources**
+- [Initial Diagnosis - Terminal Illness.md:1-23](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Initial Diagnosis - Terminal Illness.md#L1-L23)
+- [Loom Related Diagnosis.md:1-29](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Loom Related Diagnosis.md#L1-L29)
+- [Departmental Escalation Report #1.md:1-25](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Departmental Escalation Report #1.md#L1-L25)
+- [Department of Retroactive Intent.md:1-63](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Department of Retroactive Intent.md#L1-L63)
+- [Door Access APIv2.md:1-200](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Door Access APIv2.md#L1-L200)
+
 ## Core Components
 Shuckology has several recurring components that help readers understand the collection.
 
