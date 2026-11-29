@@ -81,7 +81,7 @@ The suggested route moves from Start Here through the main narrative to “The A
 flowchart TD
     StartHere["Start Here"] --> MainNarrative["Main cairn narrative"]
     MainNarrative --> ArchiveShape["Archive reveals its shape"]
-    MainNarrative --> ContinueOrWander{"Continue, wander, or pause?"}
+    MainNarrative --> ContinueOrWander{"Continue, wander,<br/>or pause?"}
     VisitorNote["A Visitor's First Cairn"] --> ContinueOrWander
     Index["Index"] --> ContinueOrWander
 ```
