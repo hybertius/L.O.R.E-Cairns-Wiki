@@ -27,10 +27,12 @@ At its core, this project is not designed to be read from top to bottom. It invi
 
 This guide explains what the archive is, how it differs from traditional documentation, how first-time visitors can begin without pressure, and what recurring terms mean. No prior knowledge of the internal concepts is required before reading.
 
-**Section sources**
-- [README.md:1-24](file://README.md#L1-L24)
-- [site/README.md:1-12](file://site/README.md#L1-L12)
-- [site/index.md:1-33](file://site/docs/index.md#L1-L33)
+**Related Trails**
+
+*(Section Sources)*
+
+- [L.O.R.E. Cairns → Explore the archive (README + homepage)](https://hybertius.github.io/lore-cairns/)
+- [Site README → View the repository source](https://github.com/hybertius/lore-cairns/blob/main/site/README.md)
 
 ## What You Are Looking At
 The project has two related layers:
@@ -51,18 +53,23 @@ flowchart TD
     MapIndex["Index page"] --> SourceArchive
 ```
 
-**Diagram sources**
-- [site/README.md:1-12](file://site/README.md#L1-L12)
-- [site/CARING-FOR-THE-CAIRNS.md:1-12](file://site/CARING-FOR-THE-CAIRNS.md#L1-L12)
+**Adjacent Cairns**
+
+*(Diagram Sources)*
+
+- [Site README → View the repository source](https://github.com/hybertius/lore-cairns/blob/main/site/README.md)
+- [Caring for the Cairns → View the repository source](https://github.com/hybertius/lore-cairns/blob/main/site/CARING-FOR-THE-CAIRNS.md)
 
 ### Why “Cairns” and Not Pages?
 A cairn is a small marker left along a path. In this project, a cairn is a thought, encounter, joke, or observation worth keeping. Instead of forcing every note into rigid topic trees, the archive keeps its folder structure meaningful enough for navigation while leaving room for meandering connections, layered conversations, and non-linear meaning.
 
 Traditional documentation often assumes one correct entry point, a fixed order, prerequisite knowledge, and a clear endpoint such as “finish chapter five.” L.O.R.E. reverses some of those assumptions: you may stop anywhere, return later, skip parts that do not suit you, and still be participating in the archive’s purpose.
 
-**Section sources**
-- [README.md:3-16](file://README.md#L3-L16)
-- [SITE/index.md:1-20](file://site/docs/index.md#L1-L20)
+**Related Trails**
+
+*(Section Sources)*
+
+- [L.O.R.E. Cairns → Wander the archive (README + homepage)](https://hybertius.github.io/lore-cairns/)
 
 ## How to Start Without Feeling Lost
 If you have never encountered the archive before, here is the recommended first walk:
@@ -121,9 +128,11 @@ The Index is especially useful for locating major collection areas such as:
 - The cairns archive
 - Observations of observations
 
-**Section sources**
-- [INDEX.md:1-4](file://INDEX.md#L1-L4)
-- [INDEX.md:6-148](file://INDEX.md#L6-L148)
+**Related Trails**
+
+*(Section Sources)*
+
+- [Index → Browse the cairns](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ## Thematic Collections and Grouping
 Collections are grouped folders of related notes. They are not strictly ordered curricula. For example, the Retro cairns are described as grouped into collections where numbering gives a rough chronology, not a demanded sequence. Gaps may appear because this edition is a cleaned-up, curated reading copy of a larger archive.
@@ -150,12 +159,21 @@ graph TB
     Top --> Visitors["Visitor cairns<br/>Notes from earlier readers"]
 ```
 
-[No diagram sources needed since this diagram visualizes conceptual grouping explained across multiple index-related files rather than a single code structure]
+**Adjacent Cairns**
 
-**Section sources**
-- [INDEX.md:67-148](file://INDEX.md#L67-L148)
-- [Start Here.md:41-89](file://Start Here.md#L41-L89)
-- [README.md:17-24](file://README.md#L17-L24)
+*(Diagram Sources)*
+
+- [Index → Browse collections and trails](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [Start Here → Follow a suggested route](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
+- [L.O.R.E. Cairns → Explore the landscape](https://hybertius.github.io/lore-cairns/)
+
+**Related Trails**
+
+*(Section Sources)*
+
+- [Index → Browse collections and trails](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [Start Here → Follow a suggested route](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
+- [L.O.R.E. Cairns → Explore the landscape](https://hybertius.github.io/lore-cairns/)
 
 ## Reading Like a Visitor, Not a Student
 This is important for first-time readers:
@@ -171,10 +189,12 @@ If a thread feels obscure, try another path and return later—or do not. Recurr
 
 The site expresses this philosophy on its homepage: there is no required order, you can follow a path, pick up a thread, or wander elsewhere, and visitors are welcome to read, reflect, and optionally leave a stone.
 
-**Section sources**
-- [README.md:18-24](file://README.md#L18-L24)
-- [site/index.md:15-22](file://site/docs/index.md#L15-L22)
-- [Start Here.md:6-16](file://Start Here.md#L6-L16)
+**Related Trails**
+
+*(Section Sources)*
+
+- [L.O.R.E. Cairns → Explore without a fixed order (README + homepage)](https://hybertius.github.io/lore-cairns/)
+- [Start Here → Follow a suggested route](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
 
 ## Using the Site and the Archive Together
 Choose your entry based on your goal.
@@ -189,10 +209,12 @@ Choose your entry based on your goal.
 
 The VitePress site uses relative links throughout the Markdown archive, so navigation remains stable even if the archive is browsed directly in a repository viewer. However, edit source files outside `site/docs/archive/`; the generated archive copy is rebuild output.
 
-**Section sources**
-- [site/index.md:1-12](file://site/docs/index.md#L1-L12)
-- [README.md:17-20](file://README.md#L17-L20)
-- [site/CARING-FOR-THE-CAIRNS.md:1-16](file://site/CARING-FOR-THE-CAIRNS.md#L1-L16)
+**Related Trails**
+
+*(Section Sources)*
+
+- [L.O.R.E. Cairns homepage → Start wandering or browse the map](https://hybertius.github.io/lore-cairns/)
+- [Caring for the Cairns → View the repository source](https://github.com/hybertius/lore-cairns/blob/main/site/CARING-FOR-THE-CAIRNS.md)
 
 ## Leaving Your Own Stone
 L.O.R.E. is inclusive: readers may simply observe, respond selectively, or participate as much as they wish. For visitors who want to leave a small record, the public site offers a form link from the homepage. The actual publishing path depends on configuration and permission checks, not automatic publication.
@@ -207,11 +229,13 @@ In practice:
 
 For contributors who want to care for existing cairns rather than submit new stones, refer to **Caring for the Cairns**. That file distinguishes editing source archives, changing the welcome page, running the local site, reviewing stones, and troubleshooting deployments.
 
-**Section sources**
-- [README.md:12-16](file://README.md#L12-L16)
-- [site/index.md:1-12](file://site/docs/index.md#L1-L12)
-- [site/README.md:14-36](file://site/README.md#L14-L36)
-- [site/CARING-FOR-THE-CAIRNS.md:1-54](file://site/CARING-FOR-THE-CAIRNS.md#L1-L54)
+**Related Trails**
+
+*(Section Sources)*
+
+- [Leave a Stone → See the invitation (README + homepage)](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
+- [Site README → View private-submission and setup notes](https://github.com/hybertius/lore-cairns/blob/main/site/README.md)
+- [Caring for the Cairns → View contributor guidance](https://github.com/hybertius/lore-cairns/blob/main/site/CARING-FOR-THE-CAIRNS.md)
 
 ## Key Vocabulary
 | Term | Meaning in this project |
@@ -227,10 +251,12 @@ For contributors who want to care for existing cairns rather than submit new sto
 
 Recurring names such as Captain C, Sloth, Tera, and others are part of the archive’s voice and storytelling environment. Readers should not assume these characters represent a rigid role list before encountering their contexts in the archive.
 
-**Section sources**
-- [README.md:3-16](file://README.md#L3-L16)
-- [site/index.md:13-22](file://site/docs/index.md#L13-L22)
-- [Start Here.md:81-96](file://Start Here.md#L81-L96)
+**Related Trails**
+
+*(Section Sources)*
+
+- [L.O.R.E. Cairns → Explore the shared language (README + homepage)](https://hybertius.github.io/lore-cairns/)
+- [Start Here → Begin the first walk](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
 
 ## Common First-Time Questions
 
@@ -252,10 +278,13 @@ You may read more, return another day, explore visitor cairns, or leave a stone 
 **Where do permanent changes live?**  
 Permanent source edits belong in the repository’s Markdown archive, not the generated `docs/archive` copy. Site layout changes use the VitePress files under `site`, and deployment goes through the configured workflow.
 
-**Section sources**
-- [README.md:10-16](file://README.md#L10-L16)
-- [INDEX.md:1-4](file://INDEX.md#L1-L4)
-- [site/CARING-FOR-THE-CAIRNS.md:1-54](file://site/CARING-FOR-THE-CAIRNS.md#L1-L54)
+**Related Trails**
+
+*(Section Sources)*
+
+- [L.O.R.E. Cairns → Explore the archive (README)](https://hybertius.github.io/lore-cairns/)
+- [Index → Browse the cairns](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [Caring for the Cairns → View contributor guidance](https://github.com/hybertius/lore-cairns/blob/main/site/CARING-FOR-THE-CAIRNS.md)
 
 ## Conclusion
 L.O.R.E. — The Cairns is not a textbook. It is an archive of linked observations, records, and echoes organized into cairns and thematic collections. A cairn is a trail marker, not a mandatory step. As a newcomer, you can begin with **Start Here**, trust that stopping or wandering is valid, and return whenever a thread calls to you again. Use the Index to locate groups, visitor cairns for companionship, and the homepage actions for guided discovery. Above all, bring whatever level of curiosity, patience, or skepticism feels natural—and know that this archive makes room for people who arrive differently each time.
