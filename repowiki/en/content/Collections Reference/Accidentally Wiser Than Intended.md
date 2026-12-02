@@ -59,13 +59,19 @@ graph TB
     AWTI --> IndexDoc
 ```
 
-**Diagram sources**
-- [INDEX.md:1-200](file://INDEX.md#L1-L200)
-- [site/docs/index.md:1-33](file://site/docs/index.md#L1-L33)
+**Adjacent Cairns**
 
-**Section sources**
-- [INDEX.md:1-200](file://INDEX.md#L1-L200)
-- [site/docs/index.md:1-33](file://site/docs/index.md#L1-L33)
+*(Diagram Sources)*
+
+- [Cairns Index → Browse the cairns](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [L.O.R.E. Cairns homepage → Explore the archive](https://hybertius.github.io/lore-cairns/)
+
+**Related Trails**
+
+*(Section Sources)*
+
+- [Cairns Index → Browse the cairns](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [L.O.R.E. Cairns homepage → Explore the archive](https://hybertius.github.io/lore-cairns/)
 
 ### Collection Detail
 This child diagram expands the Accidentally Wiser Than Intended collection into its six documents: Acta Diurna, C-State Logged, Origami By Nature, Participation Matters, Resilience Metrics, and Things Accidentally Wiser Than Intended.
@@ -88,13 +94,16 @@ graph TB
     AWTI --> IndexDoc
 ```
 
-**Diagram sources**
-- [Acta Diurna.md:1-166](file://Accidentally Wiser Than Intended/Acta Diurna.md#L1-L166)
-- [C-State Logged.md:1-35](file://Accidentally Wiser Than Intended/C-State Logged.md#L1-L35)
-- [Origami By Nature.md:1-318](file://Accidentally Wiser Than Intended/Origami By Nature.md#L1-L318)
-- [Participation Matters.md:1-25](file://Accidentally Wiser Than Intended/Participation Matters.md#L1-L25)
-- [Resilience Metrics.md:1-44](file://Accidentally Wiser Than Intended/Resilience Metrics.md#L1-L44)
-- [INDEX.md:1-200](file://INDEX.md#L1-L200)
+**Adjacent Cairns**
+
+*(Diagram Sources)*
+
+- [Acta Diurna → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Acta%20Diurna.html)
+- [C-State Logged → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/C-State%20Logged.html)
+- [Origami By Nature → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Origami%20By%20Nature.html)
+- [Participation Matters → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Participation%20Matters.html)
+- [Resilience Metrics → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Resilience%20Metrics.html)
+- [Cairns Index → Browse the cairns](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ## Core Components
 The collection can be understood through five core cairns, plus a conceptual index document:
@@ -108,12 +117,15 @@ The collection can be understood through five core cairns, plus a conceptual ind
 | **Resilience Metrics** | Status review framed around informal metrics, structural preservation, hoarding, continuity, and thread completion. | Resilience, routing, structural integrity, continuity, informal but meaningful measurement. |
 | **Things Accidentally Wiser Than Intended** | Conceptual grouping and framing document for the collection, used here as an anchor for reading strategy. | Unintentional wisdom, retrospective meaning, exploratory navigation across collections. |
 
-**Section sources**
-- [Accidentally Wiser Than Intended/Acta Diurna.md:1-166](file://Accidentally Wiser Than Intended/Acta Diurna.md#L1-L166)
-- [Accidentally Wiser Than Intended/C-State Logged.md:1-35](file://Accidentally Wiser Than Intended/C-State Logged.md#L1-L35)
-- [Accidentally Wiser Than Intended/Origami By Nature.md:1-318](file://Accidentally Wiser Than Intended/Origami By Nature.md#L1-L318)
-- [Accidentally Wiser Than Intended/Participation Matters.md:1-25](file://Accidentally Wiser Than Intended/Participation Matters.md#L1-L25)
-- [Accidentally Wiser Than Intended/Resilience Metrics.md:1-44](file://Accidentally Wiser Than Intended/Resilience Metrics.md#L1-L44)
+**Related Trails**
+
+*(Section Sources)*
+
+- [Acta Diurna → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Acta%20Diurna.html)
+- [C-State Logged → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/C-State%20Logged.html)
+- [Origami By Nature → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Origami%20By%20Nature.html)
+- [Participation Matters → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Participation%20Matters.html)
+- [Resilience Metrics → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Resilience%20Metrics.html)
 
 ## Architecture Overview
 Conceptually, the collection operates as a reflective observability layer over process and learning. Rather than measuring only success or correctness, it also records what emerged without intent, what remained untripped, what was structurally preserved, and what simply mattered because it happened.
@@ -158,11 +170,17 @@ flowchart TD
     Accumulation --> RecognizableRecord["Recognizable Daily Archive"]
 ```
 
-**Diagram sources**
-- [Accidentally Wiser Than Intended/Acta Diurna.md:1-166](file://Accidentally Wiser Than Intended/Acta Diurna.md#L1-L166)
+**Adjacent Cairns**
 
-**Section sources**
-- [Accidentally Wiser Than Intended/Acta Diurna.md:1-166](file://Accidentally Wiser Than Intended/Acta Diurna.md#L1-L166)
+*(Diagram Sources)*
+
+- [Acta Diurna → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Acta%20Diurna.html)
+
+**Related Trails**
+
+*(Section Sources)*
+
+- [Acta Diurna → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Acta%20Diurna.html)
 
 ### C-State Logged
 **C-State Logged** functions like a compact operational state report. It observes BIOS endurance, encapsulation awareness, governance state, cleverness usage, accidental side effects, and meandering velocity. It closes with continuity checks: whether anyone was flattened, whether meaning survived, whether to continue.
@@ -186,11 +204,17 @@ flowchart TD
     Decision -->|No| Investigate["Investigate Before Continuing"]
 ```
 
-**Diagram sources**
-- [Accidentally Wiser Than Intended/C-State Logged.md:1-35](file://Accidentally Wiser Than Intended/C-State Logged.md#L1-L35)
+**Adjacent Cairns**
 
-**Section sources**
-- [Accidentally Wiser Than Intended/C-State Logged.md:1-35](file://Accidentally Wiser Than Intended/C-State Logged.md#L1-L35)
+*(Diagram Sources)*
+
+- [C-State Logged → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/C-State%20Logged.html)
+
+**Related Trails**
+
+*(Section Sources)*
+
+- [C-State Logged → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/C-State%20Logged.html)
 
 ### Origami By Nature
 **Origami By Nature** is the most essay-like entry and serves as the thematic center of the collection. It explores how simple acts—setting down, offering a chair, allowing space to fold—produce better results than chasing optimization, cleverness, or scale. Governance language (“Chair Steering Committee,” “Strategic Chair Alignment Workshop”) is used satirically to contrast performative process with genuine support.
@@ -215,12 +239,18 @@ flowchart TD
     Realization --> RetroactiveLabel["Retroactive Intent Acknowledges What Was Already There"]
 ```
 
-**Diagram sources**
-- [Accidentally Wiser Than Intended/Origami By Nature.md:1-200](file://Accidentally Wiser Than Intended/Origami By Nature.md#L1-L200)
-- [Accidentally Wiser Than Intended/Origami By Nature.md:201-318](file://Accidentally Wiser Than Intended/Origami By Nature.md#L201-L318)
+**Adjacent Cairns**
 
-**Section sources**
-- [Accidentally Wiser Than Intended/Origami By Nature.md:1-318](file://Accidentally Wiser Than Intended/Origami By Nature.md#L1-L318)
+*(Diagram Sources)*
+
+- [Origami By Nature → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Origami%20By%20Nature.html)
+- [Origami By Nature → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Origami%20By%20Nature.html)
+
+**Related Trails**
+
+*(Section Sources)*
+
+- [Origami By Nature → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Origami%20By%20Nature.html)
 
 ### Participation Matters
 **Participation Matters** compresses a large idea into very little text. It describes an event that did not return much value but still mattered. It then contrasts box builders, box expanders, box definers, and the box itself—which only wanted to be remembered and to know it mattered. The closing TypeScript fragment returns an empty array while asserting that validation matters.
@@ -244,11 +274,17 @@ flowchart TD
     CoreNeed --> Validation["Validation Matters Regardless of Output"]
 ```
 
-**Diagram sources**
-- [Accidentally Wiser Than Intended/Participation Matters.md:1-25](file://Accidentally Wiser Than Intended/Participation Matters.md#L1-L25)
+**Adjacent Cairns**
 
-**Section sources**
-- [Accidentally Wiser Than Intended/Participation Matters.md:1-25](file://Accidentally Wiser Than Intended/Participation Matters.md#L1-L25)
+*(Diagram Sources)*
+
+- [Participation Matters → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Participation%20Matters.html)
+
+**Related Trails**
+
+*(Section Sources)*
+
+- [Participation Matters → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Participation%20Matters.html)
 
 ### Resilience Metrics
 **Resilience Metrics** formalizes what many informal systems quietly practice: tracking survival indicators rather than only achievement indicators. The dragon’s continued untripped state is declared a valid resilience metric. Routing concerns are flagged without alarm. Structural integrity is recorded. Hoards, servers, continuity, and completeness remain part of the health check.
@@ -272,11 +308,17 @@ flowchart TD
     Warning --> Healthy
 ```
 
-**Diagram sources**
-- [Accidentally Wiser Than Intended/Resilience Metrics.md:1-44](file://Accidentally Wiser Than Intended/Resilience Metrics.md#L1-L44)
+**Adjacent Cairns**
 
-**Section sources**
-- [Accidentally Wiser Than Intended/Resilience Metrics.md:1-44](file://Accidentally Wisher Than Intended/Resilience Metrics.md#L1-L44)
+*(Diagram Sources)*
+
+- [Resilience Metrics → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Resilience%20Metrics.html)
+
+**Related Trails**
+
+*(Section Sources)*
+
+- [Resilience Metrics → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Resilience%20Metrics.html)
 
 ### Reading Strategy for the Collection
 There is no enforced sequence. Recommended approaches depend on reader state and purpose:
@@ -358,12 +400,15 @@ Common challenges when engaging with this collection and suggested responses:
 | The collection feels fragmented. | Fragmentation is intentional and mirrors real workflow evolution. | Group by theme rather than date: participation, resilience, state, organic pattern. |
 | Humor makes serious ideas hard to locate. | Humor reduces defensiveness around fragile topics like fatigue, bureaucracy, and uncertainty. | Allow laughter; pause where the joke stops laughing back. |
 
-**Section sources**
-- [Accidentally Wiser Than Intended/Acta Diurna.md:1-166](file://Accidentally Wiser Than Intended/Acta Diurna.md#L1-L166)
-- [Accidentally Wiser Than Intended/C-State Logged.md:1-35](file://Accidentally Wiser Than Intended/C-State Logged.md#L1-L35)
-- [Accidentally Wiser Than Intended/Origami By Nature.md:1-318](file://Accidentally Wiser Than Intended/Origami By Nature.md#L1-L318)
-- [Accidentally Wiser Than Intended/Participation Matters.md:1-25](file://Accidentally Wiser Than Intended/Participation Matters.md#L1-L25)
-- [Accidentally Wiser Than Intended/Resilience Metrics.md:1-44](file://Accidentally Wiser Than Intended/Resilience Metrics.md#L1-L44)
+**Related Trails**
+
+*(Section Sources)*
+
+- [Acta Diurna → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Acta%20Diurna.html)
+- [C-State Logged → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/C-State%20Logged.html)
+- [Origami By Nature → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Origami%20By%20Nature.html)
+- [Participation Matters → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Participation%20Matters.html)
+- [Resilience Metrics → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Resilience%20Metrics.html)
 
 ## Conclusion
 *Accidentally Wiser Than Intended* is a curated landscape of indirect understanding. It preserves what emerges when people observe their own work, talk with others, encounter unexpected side effects, and later realize that something useful had already been happening. Its strongest recurring themes are resilience, participation, systems behavior, organic pattern recognition, and the value of space and attention.

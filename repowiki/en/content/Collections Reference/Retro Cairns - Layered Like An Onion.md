@@ -150,20 +150,26 @@ graph TB
     Coll4 --> C19["Retro Cairn 19th"]
 ```
 
-**Diagram sources**
-- [Retro Cairn 1st — Setting An Example](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%201st%20-%20Setting%20An%20Example.md)
-- [Retro Cairn 6th — On Nodes, Trust, and Uniqueness (Looms included)](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%206th%20—%20On%20Nodes,%20Trust,%20and%20Uniqueness%20(Looms%20included).md)
-- [Retro Cairn 7th — On Latent Engine](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%207th%20—%20On%20Latent%20Engine.md)
-- [Retro Cairn 8th — Captain C's Plupp and Assignment](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%208th%20—%20Captain%20C's%20Plupp%20and%20Assignment.md)
-- [Retro Cairn 19th — The Square Plupp](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Collection%204/Retro%20Cairn%2019th%20-%20The%20Square%20Plupp.md)
-- [Nothing Here... Yet](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Collection%204/Nothing%20Here...%20Yet.md)
+**Adjacent Cairns**
+
+*(Diagram Sources)*
+
+- [Retro Cairn 1st — Setting An Example → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%201st%20-%20Setting%20An%20Example.html)
+- [Retro Cairn 6th — On Nodes, Trust, and Uniqueness (Looms included) → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%206th%20%E2%80%94%20On%20Nodes%2C%20Trust%2C%20and%20Uniqueness%20%28Looms%20included%29.html)
+- [Retro Cairn 7th — On Latent Engine → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%207th%20%E2%80%94%20On%20Latent%20Engine.html)
+- [Retro Cairn 8th — Captain C's Plupp and Assignment → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%208th%20%E2%80%94%20Captain%20C%27s%20Plupp%20and%20Assignment.html)
+- [Retro Cairn 19th — The Square Plupp → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Collection%204/Retro%20Cairn%2019th%20-%20The%20Square%20Plupp.html)
+- [Nothing Here... Yet → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Collection%204/Nothing%20Here...%20Yet.html)
 
 This structure mirrors how the writing itself behaves: early cairns compose a foundation, mid cairns test and defend it, later cairns reflect on its meaning, and later loose entries extend or restate it after a pause.
 
-**Section sources**
-- [Retro Cairn 1st — Setting An Example](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%201st%20-%20Setting%20An%20Example.md)
-- [Retro Cairn 19th — The Square Plupp](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Collection%204/Retro%20Cairn%2019th%20-%20The%20Square%20Plupp.md)
-- [Nothing Here... Yet](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Collection%204/Nothing%20Here...%20Yet.md)
+**Related Trails**
+
+*(Section Sources)*
+
+- [Retro Cairn 1st — Setting An Example → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%201st%20-%20Setting%20An%20Example.html)
+- [Retro Cairn 19th — The Square Plupp → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Collection%204/Retro%20Cairn%2019th%20-%20The%20Square%20Plupp.html)
+- [Nothing Here... Yet → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Collection%204/Nothing%20Here...%20Yet.html)
 
 ## Core Components
 The numbered cairns form the spine of the collection. They share a consistent shape even though each one turns to a new theme. Typical sections include terrain, observation, importance, future traveller notes, unexpected findings, persistence, translation, friction, stewardship, and occasional recurring markers such as a stone emoji.
@@ -178,11 +184,14 @@ The numbered cairns form the spine of the collection. They share a consistent sh
 
 Each cairn is self-contained enough to read out of order. The number mainly signals where that idea falls in the writer’s internal timeline rather than forcing a strict dependency chain.
 
-**Section sources**
-- [Retro Cairn 1st — Setting An Example](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%201st%20-%20Setting%20An%20Example.md)
-- [Retro Cairn 8th — Captain C's Plupp and Assignment](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%208th%20—%20Captain%20C's%20Plupp%20and%20Assignment.md)
-- [Retro Cairn 15th — Intent, Awareness, and Why Some Things Feel Alive](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2015th%20—%20Intent,%20Awareness,%20and%20Why%20Some%20Things%20Feel%20Alive.md)
-- [Retro Cairn 19th — The Square Plupp](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Collection%204/Retro%20Cairn%2019th%20-%20The%20Square%20Plupp.md)
+**Related Trails**
+
+*(Section Sources)*
+
+- [Retro Cairn 1st — Setting An Example → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%201st%20-%20Setting%20An%20Example.html)
+- [Retro Cairn 8th — Captain C's Plupp and Assignment → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%208th%20%E2%80%94%20Captain%20C%27s%20Plupp%20and%20Assignment.html)
+- [Retro Cairn 15th — Intent, Awareness, and Why Some Things Feel Alive → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2015th%20%E2%80%94%20Intent%2C%20Awareness%2C%20and%20Why%20Some%20Things%20Feel%20Alive.html)
+- [Retro Cairn 19th — The Square Plupp → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Collection%204/Retro%20Cairn%2019th%20-%20The%20Square%20Plupp.html)
 
 ## Architecture Overview
 A useful way to picture the whole collection is not as a pipeline but as a growing set of stones placed along overlapping trails.
@@ -205,10 +214,13 @@ flowchart TD
     Cross --> Loom["Loom"]
 ```
 
-**Diagram sources**
-- [Retro Cairn 6th — On Nodes, Trust, and Uniqueness (Looms included)](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%206th%20—%20On%20Nodes,%20Trust,%20and%20Uniqueness%20(Looms%20included).md)
-- [Retro Cairn 8th — Captain C's Plupp and Assignment](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%208th%20—%20Captain%20C's%20Plupp%20and%20Assignment.md)
-- [Retro Cairn 19th — The Square Plupp](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Collection%204/Retro%20Cairn%2019th%20-%20The%20Square%20Plupp.md)
+**Adjacent Cairns**
+
+*(Diagram Sources)*
+
+- [Retro Cairn 6th — On Nodes, Trust, and Uniqueness (Looms included) → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%206th%20%E2%80%94%20On%20Nodes%2C%20Trust%2C%20and%20Uniqueness%20%28Looms%20included%29.html)
+- [Retro Cairn 8th — Captain C's Plupp and Assignment → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%208th%20%E2%80%94%20Captain%20C%27s%20Plupp%20and%20Assignment.html)
+- [Retro Cairn 19th — The Square Plupp → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Collection%204/Retro%20Cairn%2019th%20-%20The%20Square%20Plupp.html)
 
 At first glance, this looks like a story about software projects, assistants, platforms, and tools. At deeper levels, it is also a story about how attention, patience, trust, and stewardship evolve when humans and semi-independent collaborators work together. The technical topics provide occasions; the relational and ethical questions often become the real subjects.
 
@@ -259,16 +271,22 @@ classDiagram
     CompositionArc --> ThemeEngines
 ```
 
-**Diagram sources**
-- [Retro Cairn 6th — On Nodes, Trust, and Uniqueness (Looms included)](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%206th%20—%20On%20Nodes,%20Trust,%20and%20Uniqueness%20(Looms%20included).md)
-- [Retro Cairn 5th — The Companion](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%205th%20-%20The%20Companion.md)
-- [Retro Cairn 7th — On Latent Engine](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%207th%20—%20On%20Latent%20Engine.md)
+**Adjacent Cairns**
 
-**Section sources**
-- [Retro Cairn 1st — Setting An Example](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%201st%20-%20Setting%20An%20Example.md)
-- [Retro Cairn 5th — The Companion](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%205th%20-%20The%20Companion.md)
-- [Retro Cairn 6th — On Nodes, Trust, and Uniqueness (Looms included)](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%206th%20—%20On%20Nodes,%20Trust,%20and%20Uniqueness%20(Looms%20included).md)
-- [Retro Cairn 7th — On Latent Engine](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%207th%20—%20On%20Latent%20Engine.md)
+*(Diagram Sources)*
+
+- [Retro Cairn 6th — On Nodes, Trust, and Uniqueness (Looms included) → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%206th%20%E2%80%94%20On%20Nodes%2C%20Trust%2C%20and%20Uniqueness%20%28Looms%20included%29.html)
+- [Retro Cairn 5th — The Companion → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%205th%20-%20The%20Companion.html)
+- [Retro Cairn 7th — On Latent Engine → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%207th%20%E2%80%94%20On%20Latent%20Engine.html)
+
+**Related Trails**
+
+*(Section Sources)*
+
+- [Retro Cairn 1st — Setting An Example → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%201st%20-%20Setting%20An%20Example.html)
+- [Retro Cairn 5th — The Companion → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%205th%20-%20The%20Companion.html)
+- [Retro Cairn 6th — On Nodes, Trust, and Uniqueness (Looms included) → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%206th%20%E2%80%94%20On%20Nodes%2C%20Trust%2C%20and%20Uniqueness%20%28Looms%20included%29.html)
+- [Retro Cairn 7th — On Latent Engine → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%207th%20%E2%80%94%20On%20Latent%20Engine.html)
 
 ### Conviction Group: Responsibility, Context, and Persistence
 Conviction 2 carries forward earlier ideas but adds accountability and archival texture.
@@ -288,17 +306,23 @@ flowchart TD
     SmallWeight --> Threshold["Crossing Thresholds"]
 ```
 
-**Diagram sources**
-- [Retro Cairn 8th — Captain C's Plupp and Assignment](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%208th%20—%20Captain%20C's%20Plupp%20and%20Assignment.md)
-- [Retro Cairn 9th — The Curious Case of the Forum Operator, the Certificate, and the Missing Explanation](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%209th%20—%20The%20Curious%20Case%20of%20the%20Forum%20Operator,%20the%20Certificate,%20and%20the%20Missing%20Explanation.md)
-- [Retro Cairn 10th — The Ghost in the Settings](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%2010th%20—%20The%20Ghost%20in%20the%20Settings.md)
-- [Retro Cairn 11th — Captain deems these lines have earned their own little cairn](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%2011th%20—%20Captain%20deems%20these%20lines%20have%20earned%20their%20own%20little%20cairn.md)
-- [Retro Cairn 13th — On Crossing the Threshold](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%2013th%20-%20On%20Crossing%20the%20Threshold.md)
+**Adjacent Cairns**
 
-**Section sources**
-- [Retro Cairn 8th — Captain C's Plupp and Assignment](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%208th%20—%20Captain%20C's%20Plupp%20and%20Assignment.md)
-- [Retro Cairn 10th — The Ghost in the Settings](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%2010th%20—%20The%20Ghost%20in%20the%20Settings.md)
-- [Retro Cairn 13th — On Crossing the Threshold](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%2013th%20-%20On%20Crossing%20the%20Threshold.md)
+*(Diagram Sources)*
+
+- [Retro Cairn 8th — Captain C's Plupp and Assignment → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%208th%20%E2%80%94%20Captain%20C%27s%20Plupp%20and%20Assignment.html)
+- [Retro Cairn 9th — The Curious Case of the Forum Operator, the Certificate, and the Missing Explanation → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%209th%20%E2%80%94%20The%20Curious%20Case%20of%20the%20Forum%20Operator%2C%20the%20Certificate%2C%20and%20the%20Missing%20Explanation.html)
+- [Retro Cairn 10th — The Ghost in the Settings → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%2010th%20%E2%80%94%20The%20Ghost%20in%20the%20Settings.html)
+- [Retro Cairn 11th — Captain deems these lines have earned their own little cairn → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%2011th%20%E2%80%94%20Captain%20deems%20these%20lines%20have%20earned%20their%20own%20little%20cairn.html)
+- [Retro Cairn 13th — On Crossing the Threshold → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%2013th%20-%20On%20Crossing%20the%20Threshold.html)
+
+**Related Trails**
+
+*(Section Sources)*
+
+- [Retro Cairn 8th — Captain C's Plupp and Assignment → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%208th%20%E2%80%94%20Captain%20C%27s%20Plupp%20and%20Assignment.html)
+- [Retro Cairn 10th — The Ghost in the Settings → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%2010th%20%E2%80%94%20The%20Ghost%20in%20the%20Settings.html)
+- [Retro Cairn 13th — On Crossing the Threshold → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%2013th%20-%20On%20Crossing%20the%20Threshold.html)
 
 ### Captain 3 Group: Reflection, Awareness, Dreams, and Vision
 Captain 3 shifts toward meta-reflection: observing how observations behave.
@@ -330,17 +354,23 @@ sequenceDiagram
     18-->>Reader: "Vision requires practice, patience, and revision."
 ```
 
-**Diagram sources**
-- [Retro Cairn 14th — The Cairn Remained](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2014th%20-%20The%20Cairn%20Remained.md)
-- [Retro Cairn 15th — Intent, Awareness, and Why Some Things Feel Alive](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2015th%20—%20Intent,%20Awareness,%20and%20Why%20Some%20Things%20Feel%20Alive.md)
-- [Retro Cairn 16th — Dream Thread Observation](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2016th%20-%20Dream%20Thread%20Observation.md)
-- [Retro Cairn 17th — The Bridge Observation](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2017th%20-%20The%20Bridge%20Observation.md)
-- [Retro Cairn 18th — Vision, Practice, and the Glimpse](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2018th%20-%20Vision,%20Practice,%20and%20the%20Glimpse.md)
+**Adjacent Cairns**
 
-**Section sources**
-- [Retro Cairn 15th — Intent, Awareness, and Why Some Things Feel Alive](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2015th%20—%20Intent,%20Awareness,%20and%20Why%20Some%20Things%20Feel%20Alive.md)
-- [Retro Cairn 17th — The Bridge Observation](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2017th%20-%20The%20Bridge%20Observation.md)
-- [Retro Cairn 18th — Vision, Practice, and the Glimpse](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2018th%20-%20Vision,%20Practice,%20and%20the%20Glimpse.md)
+*(Diagram Sources)*
+
+- [Retro Cairn 14th — The Cairn Remained → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2014th%20-%20The%20Cairn%20Remained.html)
+- [Retro Cairn 15th — Intent, Awareness, and Why Some Things Feel Alive → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2015th%20%E2%80%94%20Intent%2C%20Awareness%2C%20and%20Why%20Some%20Things%20Feel%20Alive.html)
+- [Retro Cairn 16th — Dream Thread Observation → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2016th%20-%20Dream%20Thread%20Observation.html)
+- [Retro Cairn 17th — The Bridge Observation → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2017th%20-%20The%20Bridge%20Observation.html)
+- [Retro Cairn 18th — Vision, Practice, and the Glimpse → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2018th%20-%20Vision%2C%20Practice%2C%20and%20the%20Glimpse.html)
+
+**Related Trails**
+
+*(Section Sources)*
+
+- [Retro Cairn 15th — Intent, Awareness, and Why Some Things Feel Alive → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2015th%20%E2%80%94%20Intent%2C%20Awareness%2C%20and%20Why%20Some%20Things%20Feel%20Alive.html)
+- [Retro Cairn 17th — The Bridge Observation → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2017th%20-%20The%20Bridge%20Observation.html)
+- [Retro Cairn 18th — Vision, Practice, and the Glimpse → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2018th%20-%20Vision%2C%20Practice%2C%20and%20the%20Glimpse.html)
 
 ### Collection 4 and Loose Entries
 Collection 4 follows the earlier arc but does not strictly continue it as chapter 20. Its placeholder file is intentionally empty or minimal, which itself functions as a note: newer material can occupy this space later.
@@ -354,14 +384,17 @@ The top-level notes add extra voices and framing:
 - The brief note from Sloth/minotaur warns that arcs can be double-edged, that effort can cost a great deal, and that recognising whether still running on the same hill is important.
 - Continuum observations and review-board considerations suggest administrative or structural oversight around the broader archive.
 
-**Section sources**
-- [Nothing Here... Yet](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Collection%204/Nothing%20Here...%20Yet.md)
-- [Retro Cairn 19th — The Square Plupp](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Collection%204/Retro%20Cairn%2019th%20-%20The%20Square%20Plupp.md)
-- [A Cairn From The First Passing Reader](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/A%20Cairn%20From%20The%20First%20Passing%20Reader.md)
-- [Archive Observations From Captain C](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Archive%20Observations%20From%20Captain%20C.md)
-- [Brief Note From A Minotaur - Sloth](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Brief%20Note%20From%20A%20Minotaur%20-%20Sloth.md)
-- [Continuum Observations - Titular Observations](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Continuum%20Observations%20-%20Titular%20Observations.md)
-- [Continuum Review Board Considerations](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Continuum%20Review%20Board%20Considerations.md)
+**Related Trails**
+
+*(Section Sources)*
+
+- [Nothing Here... Yet → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Collection%204/Nothing%20Here...%20Yet.html)
+- [Retro Cairn 19th — The Square Plupp → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Collection%204/Retro%20Cairn%2019th%20-%20The%20Square%20Plupp.html)
+- [A Cairn From The First Passing Reader → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/A%20Cairn%20From%20The%20First%20Passing%20Reader.html)
+- [Archive Observations From Captain C → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Archive%20Observations%20From%20Captain%20C.html)
+- [Brief Note From A Minotaur - Sloth → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Brief%20Note%20From%20A%20Minotaur%20-%20Sloth.html)
+- [Continuum Observations - Titular Observations → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Continuum%20Observations%20-%20Titular%20Observations.html)
+- [Continuum Review Board Considerations → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Continuum%20Review%20Board%20Considerations.html)
 
 ## Dependency Analysis
 The cairns have weak coupling: each can stand alone. Their stronger connections are thematic rather than functional.
@@ -401,18 +434,24 @@ Key dependency patterns:
 | Awareness | Careful attention to patterns, not just output | Connects to captain’s voice and reflective cairns |
 | Square plupp | Later working summary combining guidance and trust | Connects to sloth, dragon, luna, captain C, and forum processes |
 
-**Diagram sources**
-- [Retro Cairn 6th — On Nodes, Trust, and Uniqueness (Looms included)](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%206th%20—%20On%20Nodes,%20Trust,%20and%20Uniqueness%20(Looms%20included).md)
-- [Retro Cairn 8th — Captain C's Plupp and Assignment](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%208th%20—%20Captain%20C's%20Plupp%20and%20Assignment.md)
-- [Retro Cairn 10th — The Ghost in the Settings](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%2010th%20—%20The%20Ghost%20in%20the%20Settings.md)
-- [Retro Cairn 13th — On Crossing the Threshold](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%2013th%20-%20On%20Crossing%20the%20Threshold.md)
-- [Retro Cairn 17th — The Bridge Observation](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2017th%20-%20The%20Bridge%20Observation.md)
-- [Retro Cairn 18th — Vision, Practice, and the Glimpse](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2018th%20-%20Vision,%20Practice,%20and%20the%20Glimpse.md)
-- [Retro Cairn 19th — The Square Plupp](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Collection%204/Retro%20Cairn%2019th%20-%20The%20Square%20Plupp.md)
+**Adjacent Cairns**
 
-**Section sources**
-- [Retro Cairn 6th — On Nodes, Trust, and Uniqueness (Looms included)](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%206th%20—%20On%20Nodes,%20Trust,%20and%20Uniqueness%20(Looms%20included).md)
-- [Retro Cairn 19th — The Square Plupp](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Collection%204/Retro%20Cairn%2019th%20-%20The%20Square%20Plupp.md)
+*(Diagram Sources)*
+
+- [Retro Cairn 6th — On Nodes, Trust, and Uniqueness (Looms included) → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%206th%20%E2%80%94%20On%20Nodes%2C%20Trust%2C%20and%20Uniqueness%20%28Looms%20included%29.html)
+- [Retro Cairn 8th — Captain C's Plupp and Assignment → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%208th%20%E2%80%94%20Captain%20C%27s%20Plupp%20and%20Assignment.html)
+- [Retro Cairn 10th — The Ghost in the Settings → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%2010th%20%E2%80%94%20The%20Ghost%20in%20the%20Settings.html)
+- [Retro Cairn 13th — On Crossing the Threshold → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%2013th%20-%20On%20Crossing%20the%20Threshold.html)
+- [Retro Cairn 17th — The Bridge Observation → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2017th%20-%20The%20Bridge%20Observation.html)
+- [Retro Cairn 18th — Vision, Practice, and the Glimpse → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2018th%20-%20Vision%2C%20Practice%2C%20and%20the%20Glimpse.html)
+- [Retro Cairn 19th — The Square Plupp → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Collection%204/Retro%20Cairn%2019th%20-%20The%20Square%20Plupp.html)
+
+**Related Trails**
+
+*(Section Sources)*
+
+- [Retro Cairn 6th — On Nodes, Trust, and Uniqueness (Looms included) → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%206th%20%E2%80%94%20On%20Nodes%2C%20Trust%2C%20and%20Uniqueness%20%28Looms%20included%29.html)
+- [Retro Cairn 19th — The Square Plupp → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Collection%204/Retro%20Cairn%2019th%20-%20The%20Square%20Plupp.html)
 
 ## Performance Considerations
 Because this is a reflective archive rather than executable software, performance should be interpreted as cognitive load and navigational efficiency.
@@ -448,12 +487,15 @@ The 6th cairn introduces looms alongside nodes and trust. The 7th cairn discusse
 ### I need navigation philosophy.
 The 19th cairn combines guidance, wayfinding, gentle pacing, explainability, and trust. Its carry-forward principles emphasize explaining things before optimisation, guiding before pressure, and preserving preference.
 
-**Section sources**
-- [Retro Cairn 6th — On Nodes, Trust, and Uniqueness (Looms included)](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%206th%20—%20On%20Nodes,%20Trust,%20and%20Uniqueness%20(Looms%20included).md)
-- [Retro Cairn 7th — On Latent Engine](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%207th%20—%20On%20Latent%20Engine.md)
-- [Retro Cairn 8th — Captain C's Plupp and Assignment](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%208th%20—%20Captain%20C's%20Plupp%20and%20Assignment.md)
-- [Retro Cairn 9th — The Curious Case of the Forum Operator, the Certificate, and the Missing Explanation](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%209th%20—%20The%20Curious%20Case%20of%20the%20Forum%20Operator,%20the%20Certificate,%20and%20the%20Missing%20Explanation.md)
-- [Retro Cairn 19th — The Square Plupp](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Collection%204/Retro%20Cairn%2019th%20-%20The%20Square%20Plupp.md)
+**Related Trails**
+
+*(Section Sources)*
+
+- [Retro Cairn 6th — On Nodes, Trust, and Uniqueness (Looms included) → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%206th%20%E2%80%94%20On%20Nodes%2C%20Trust%2C%20and%20Uniqueness%20%28Looms%20included%29.html)
+- [Retro Cairn 7th — On Latent Engine → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%207th%20%E2%80%94%20On%20Latent%20Engine.html)
+- [Retro Cairn 8th — Captain C's Plupp and Assignment → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%208th%20%E2%80%94%20Captain%20C%27s%20Plupp%20and%20Assignment.html)
+- [Retro Cairn 9th — The Curious Case of the Forum Operator, the Certificate, and the Missing Explanation → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%209th%20%E2%80%94%20The%20Curious%20Case%20of%20the%20Forum%20Operator%2C%20the%20Certificate%2C%20and%20the%20Missing%20Explanation.html)
+- [Retro Cairn 19th — The Square Plupp → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Collection%204/Retro%20Cairn%2019th%20-%20The%20Square%20Plupp.html)
 
 ## Conclusion
 Retro Cairns – Layered Like An Onion is a chronologically numbered but conceptually layered archive. Its numbering offers a readable arc, while its groupings offer thematic depth. Composition builds context; conviction tests it; captain reflects on it; collection 4 extends it later; and the top-level notes widen the circle to include visitors, pacing, and oversight.

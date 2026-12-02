@@ -29,8 +29,11 @@ The Meandering Courier Services — Sloth Express collection is a narrative arch
 
 As the broader L.O.R.E. archive states, the materials are not necessarily meant to be read from beginning to end. Instead, they form a navigable landscape where recurring words, motifs, characters, and quirks invite returning readers. Sloth Express fits this description precisely: its humour is procedural but its persistence builds character, continuity, and meaning over multiple entries rather than in one document.
 
-**Section sources**
-- [README.md](file://README.md)
+**Related Trails**
+
+*(Section Sources)*
+
+- [L.O.R.E. Cairns → Explore the archive](https://hybertius.github.io/lore-cairns/)
 
 ## Project Structure
 The Sloth Express folder contains seven related files:
@@ -56,23 +59,29 @@ flowchart TD
     F["How To Handle A Clasp<br/>Operational Addendum"] --> D
 ```
 
-**Diagram sources**
-- [Sloth Express Note 1A.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1A.md)
-- [Sloth Express Note 1B.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1B.md)
-- [Sloth Express Note 2.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 2.md)
-- [Sloth Express Note — On Small Circuits.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note — On Small Circuits.md)
-- [Sloth Express Receipts.md](file://Meandering Courier Services — Sloth Express/Sloth Express Receipts.md)
-- [The Parcel Can Be Redirected.md](file://Meandering Courier Services — Sloth Express/The Parcel Can Be Redirected.md)
-- [How To Handle A Clasp.md](file://Meandering Courier Services — Sloth Express/How To Handle A Clasp.md)
+**Adjacent Cairns**
 
-**Section sources**
-- [Sloth Express Note 1A.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1A.md)
-- [Sloth Express Note 1B.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1B.md)
-- [Sloth Express Note 2.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 2.md)
-- [Sloth Express Note — On Small Circuits.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note — On Small Circuits.md)
-- [Sloth Express Receipts.md](file://Meandering Courier Services — Sloth Express/Sloth Express Receipts.md)
-- [The Parcel Can Be Redirected.md](file://Meandering Courier Services — Sloth Express/The Parcel Can Be Redirected.md)
-- [How To Handle A Clasp.md](file://Meandering Courier Services — Sloth Express/How To Handle A Clasp.md)
+*(Diagram Sources)*
+
+- [Sloth Express Note 1A → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%201A.html)
+- [Sloth Express Note 1B → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%201B.html)
+- [Sloth Express Note 2 → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%202.html)
+- [Sloth Express Note — On Small Circuits → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%20%E2%80%94%20On%20Small%20Circuits.html)
+- [Sloth Express Receipts → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Receipts.html)
+- [The Parcel Can Be Redirected → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/The%20Parcel%20Can%20Be%20Redirected.html)
+- [How To Handle A Clasp → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/How%20To%20Handle%20A%20Clasp.html)
+
+**Related Trails**
+
+*(Section Sources)*
+
+- [Sloth Express Note 1A → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%201A.html)
+- [Sloth Express Note 1B → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%201B.html)
+- [Sloth Express Note 2 → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%202.html)
+- [Sloth Express Note — On Small Circuits → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%20%E2%80%94%20On%20Small%20Circuits.html)
+- [Sloth Express Receipts → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Receipts.html)
+- [The Parcel Can Be Redirected → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/The%20Parcel%20Can%20Be%20Redirected.html)
+- [How To Handle A Clasp → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/How%20To%20Handle%20A%20Clasp.html)
 
 ## Core Components
 The collection is organised around several recurring components:
@@ -89,13 +98,16 @@ The collection is organised around several recurring components:
 
 The implied voices are distinct enough that the text functions like a small ensemble. Sloth avoids ownership of the operation. The dragon moves from reviewer to recipient and participant. Luna acts as reflective authority. Readers, auditors, bubbles, moss, citrus assets, owls, and birds also appear as participants or observers inside the same world.
 
-**Section sources**
-- [Sloth Express Note 1A.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1A.md)
-- [Sloth Express Note 1B.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1B.md)
-- [Sloth Express Note 2.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 2.md)
-- [Sloth Express Note — On Small Circuits.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note — On Small Circuits.md)
-- [Sloth Express Receipts.md](file://Meandering Courier Services — Sloth Express/Sloth Express Receipts.md)
-- [How To Handle A Clasp.md](file://Meandering Courier Services — Sloth Express/How To Handle A Clasp.md)
+**Related Trails**
+
+*(Section Sources)*
+
+- [Sloth Express Note 1A → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%201A.html)
+- [Sloth Express Note 1B → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%201B.html)
+- [Sloth Express Note 2 → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%202.html)
+- [Sloth Express Note — On Small Circuits → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%20%E2%80%94%20On%20Small%20Circuits.html)
+- [Sloth Express Receipts → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Receipts.html)
+- [How To Handle A Clasp → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/How%20To%20Handle%20A%20Clasp.html)
 
 ## Architecture Overview
 At a high level, Sloth Express models a workflow where an idea or material moves through several layers: authorship, delivery, reception, processing, redirection, receipt, acknowledgment, and archival storage. The same steps appear literally as parcel handling and allegorically as communication and interpretation.
@@ -117,11 +129,14 @@ graph TB
 
 This architecture allows uncertainty about arrival time and path without breaking trust in arrival itself. The repeated phrase that “the parcel will arrive” carries both literal dispatch confidence and metaphorical assurance that meaningful content can still reach its destination despite meandering routing.
 
-**Diagram sources**
-- [How To Handle A Clasp.md](file://Meandering Courier Services — Sloth Express/How To Handle A Clasp.md)
-- [The Parcel Can Be Redirected.md](file://Meandering Courier Services — Sloth Express/The Parcel Can Be Redirected.md)
-- [Sloth Express Receipts.md](file://Meandering Courier Services — Sloth Express/Sloth Express Receipts.md)
-- [Sloth Express Note — On Small Circuits.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note — On Small Circuits.md)
+**Adjacent Cairns**
+
+*(Diagram Sources)*
+
+- [How To Handle A Clasp → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/How%20To%20Handle%20A%20Clasp.html)
+- [The Parcel Can Be Redirected → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/The%20Parcel%20Can%20Be%20Redirected.html)
+- [Sloth Express Receipts → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Receipts.html)
+- [Sloth Express Note — On Small Circuits → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%20%E2%80%94%20On%20Small%20Circuits.html)
 
 ## Detailed Component Analysis
 
@@ -137,11 +152,14 @@ The primary figures operate through contrast:
 
 These voices interact mostly through documents rather than scenes. Their relationships are built by repeated appearance and tonal contrast rather than exposition.
 
-**Section sources**
-- [Sloth Express Note 1A.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1A.md)
-- [Sloth Express Note 1B.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1B.md)
-- [Sloth Express Note 2.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 2.md)
-- [Sloth Express Receipts.md](file://Meandering Courier Services — Sloth Express/Sloth Express Receipts.md)
+**Related Trails**
+
+*(Section Sources)*
+
+- [Sloth Express Note 1A → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%201A.html)
+- [Sloth Express Note 1B → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%201B.html)
+- [Sloth Express Note 2 → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%202.html)
+- [Sloth Express Receipts → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Receipts.html)
 
 #### Character Relationship Diagram
 The diagram names Sloth, Dragon, Moon, and Reader, showing Sloth's connections to Dragon and Moon and their shared connections to the Reader.
@@ -171,12 +189,15 @@ classDiagram
     Moon --> Reader : "collaborates procedurally"
 ```
 
-**Diagram sources**
-- [Sloth Express Note 1A.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1A.md)
-- [Sloth Express Note 1B.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1B.md)
-- [Sloth Express Note 2.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 2.md)
-- [Sloth Express Note — On Small Circuits.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note — On Small Circuits.md)
-- [Sloth Express Receipts.md](file://Meandering Courier Services — Sloth Express/Sloth Express Receipts.md)
+**Adjacent Cairns**
+
+*(Diagram Sources)*
+
+- [Sloth Express Note 1A → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%201A.html)
+- [Sloth Express Note 1B → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%201B.html)
+- [Sloth Express Note 2 → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%202.html)
+- [Sloth Express Note — On Small Circuits → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%20%E2%80%94%20On%20Small%20Circuits.html)
+- [Sloth Express Receipts → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Receipts.html)
 
 ### Note Numbering and Narrative Continuity
 The numbers in the notes are not just labels; they suggest an evolving official record.
@@ -199,15 +220,21 @@ flowchart TD
     D --> E["Institutional titles and recognition"]
 ```
 
-**Diagram sources**
-- [Sloth Express Note 1A.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1A.md)
-- [Sloth Express Note 1B.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1B.md)
-- [Sloth Express Note 2.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 2.md)
+**Adjacent Cairns**
 
-**Section sources**
-- [Sloth Express Note 1A.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1A.md)
-- [Sloth Express Note 1B.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1B.md)
-- [Sloth Express Note 2.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 2.md)
+*(Diagram Sources)*
+
+- [Sloth Express Note 1A → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%201A.html)
+- [Sloth Express Note 1B → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%201B.html)
+- [Sloth Express Note 2 → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%202.html)
+
+**Related Trails**
+
+*(Section Sources)*
+
+- [Sloth Express Note 1A → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%201A.html)
+- [Sloth Express Note 1B → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%201B.html)
+- [Sloth Express Note 2 → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%202.html)
 
 ### Parcels, Routing, and Redirection
 `sloth express routing`
@@ -228,14 +255,20 @@ flowchart TD
     Deliver --> Archive["Retain Proof of Delivery"]
 ```
 
-**Diagram sources**
-- [How To Handle A Clasp.md](file://Meandering Courier Services — Sloth Express/How To Handle A Clasp.md)
-- [The Parcel Can Be Redirected.md](file://Meandering Courier Services — Sloth Express/The Parcel Can Be Redirected.md)
-- [Sloth Express Receipts.md](file://Meandering Courier Services — Sloth Express/Sloth Express Receipts.md)
+**Adjacent Cairns**
 
-**Section sources**
-- [The Parcel Can Be Redirected.md](file://Meandering Courier Services — Sloth Express/The Parcel Can Be Redirected.md)
-- [How To Handle A Clasp.md](file://Meandering Courier Services — Sloth Express/How To Handle A Clasp.md)
+*(Diagram Sources)*
+
+- [How To Handle A Clasp → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/How%20To%20Handle%20A%20Clasp.html)
+- [The Parcel Can Be Redirected → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/The%20Parcel%20Can%20Be%20Redirected.html)
+- [Sloth Express Receipts → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Receipts.html)
+
+**Related Trails**
+
+*(Section Sources)*
+
+- [The Parcel Can Be Redirected → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/The%20Parcel%20Can%20Be%20Redirected.html)
+- [How To Handle A Clasp → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/How%20To%20Handle%20A%20Clasp.html)
 
 ### The Small Circuits Memo and Interpretation as Walking
 `on small circuits`
@@ -244,8 +277,11 @@ The memo frames a reader’s journey not as validation of every claim but as suc
 
 Memo-specific themes include gratitude, accumulated complexity, unused capacity, fire exits, structural risks, and independent arrival. Each supports the view that Sloth Express is less about delivering fixed conclusions and more about maintaining channels through which different readers can walk similar ground differently.
 
-**Section sources**
-- [Sloth Express Note — On Small Circuits.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note — On Small Circuits.md)
+**Related Trails**
+
+*(Section Sources)*
+
+- [Sloth Express Note — On Small Circuits → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%20%E2%80%94%20On%20Small%20Circuits.html)
 
 ### Receipts as Administrative Comedy and Communication Theory
 The receipts file blends three registers:
@@ -278,12 +314,18 @@ sequenceDiagram
     all participate->>Archive: "Receipt preserved as continuity"
 ```
 
-**Diagram sources**
-- [Sloth Express Receipts.md](file://Meandering Courier Services — Sloth Express/Sloth Express Receipts.md)
-- [Sloth Express Note — On Small Circuits.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note — On Small Circuits.md)
+**Adjacent Cairns**
 
-**Section sources**
-- [Sloth Express Receipts.md](file://Meandering Courier Services — Sloth Express/Sloth Express Receipts.md)
+*(Diagram Sources)*
+
+- [Sloth Express Receipts → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Receipts.html)
+- [Sloth Express Note — On Small Circuits → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%20%E2%80%94%20On%20Small%20Circuits.html)
+
+**Related Trails**
+
+*(Section Sources)*
+
+- [Sloth Express Receipts → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Receipts.html)
 
 ### How To Handle A Clasp as Operational Satire
 `sloth express addendums`
@@ -294,16 +336,22 @@ The procedural comedy works because the system is internally consistent: bureauc
 
 This entry also links directly into L.O.R.E.’s broader procedural vocabulary. The clasp theme connects to relation-preserving handshakes, compliance documentation, assignment handling, and Runtime Soap certification elsewhere in the archive.
 
-**Section sources**
-- [How To Handle A Clasp.md](file://Meandering Courier Services — Sloth Express/How To Handle A Clasp.md)
+**Related Trails**
+
+*(Section Sources)*
+
+- [How To Handle A Clasp → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/How%20To%20Handle%20A%20Clasp.html)
 
 ### Sloth as Courier and Minotaur
 Sloth appears as a carrier in Sloth Express and as a minotaur in a separate Retro Cairns note. Both portraits share useful traits: they traverse complicated paths, acknowledge cost, allow different choices, recognise shifting inclines, preserve agency, and leave room for learning over resolution. The minotaur’s choice is not always the direct exit; it is the traversal itself. That mirrors the Sloth Express principle that the route may differ from expectation while the parcel still arrives.
 
 Reading these pieces together is valuable because the two roles reinforce the same philosophy: navigating complexity is meaningful, even when no single destination was planned.
 
-**Section sources**
-- [Brief Note From A Minotaur - Sloth.md](file://Retro Cairns - Layered Like An Onion/Brief Note From A Minotaur - Sloth.md)
+**Related Trails**
+
+*(Section Sources)*
+
+- [Brief Note From A Minotaur - Sloth → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Brief%20Note%20From%20A%20Minotaur%20-%20Sloth.html)
 
 ## Dependency Analysis
 Within the Sloth Express collection, dependencies are primarily rhetorical and chronological:
@@ -328,21 +376,27 @@ graph LR
     ParcelRedirect --> Receipts
 ```
 
-**Diagram sources**
-- [Sloth Express Note 1A.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1A.md)
-- [Sloth Express Note 1B.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1B.md)
-- [Sloth Express Note 2.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 2.md)
-- [Sloth Express Note — On Small Circuits.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note — On Small Circuits.md)
-- [Sloth Express Receipts.md](file://Meandering Courier Services — Sloth Express/Sloth Express Receipts.md)
-- [The Parcel Can Be Redirected.md](file://Meandering Courier Services — Sloth Express/The Parcel Can Be Redirected.md)
-- [How To Handle A Clasp.md](file://Meandering Courier Services — Sloth Express/How To Handle A Clasp.md)
-- [Clasp Compliance.md](file://The Lemonade Treasury Department/Clasp Compliance.md)
+**Adjacent Cairns**
+
+*(Diagram Sources)*
+
+- [Sloth Express Note 1A → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%201A.html)
+- [Sloth Express Note 1B → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%201B.html)
+- [Sloth Express Note 2 → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%202.html)
+- [Sloth Express Note — On Small Circuits → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%20%E2%80%94%20On%20Small%20Circuits.html)
+- [Sloth Express Receipts → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Receipts.html)
+- [The Parcel Can Be Redirected → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/The%20Parcel%20Can%20Be%20Redirected.html)
+- [How To Handle A Clasp → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/How%20To%20Handle%20A%20Clasp.html)
+- [Clasp Compliance → Read the cairn](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/Clasp%20Compliance.html)
 
 The collection has no hard dependency chain; removing or reordering a file does not break literal syntax. The dependency is semantic: meaning grows from repetition, tone, formatting, and return visits.
 
-**Section sources**
-- [Sloth Express Receipts.md](file://Meandering Courier Services — Sloth Express/Sloth Express Receipts.md)
-- [Clasp Compliance.md](file://The Lemonade Treasury Department/Clasp Compliance.md)
+**Related Trails**
+
+*(Section Sources)*
+
+- [Sloth Express Receipts → Read the cairn](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Receipts.html)
+- [Clasp Compliance → Read the cairn](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/Clasp%20Compliance.html)
 
 ## Performance Considerations
 “Performance” here applies to reading rather than software execution. Sloth Express performs best when the reader treats it as an archive rather than a linear manual. Recommended practices:
