@@ -24,3 +24,5 @@ features:
 ---
 
 For the original archive's source, visit the [L.O.R.E. Cairns repository](https://github.com/hybertius/lore-cairns).
+
+For the visual side of the landscape, visit the [L.O.R.E. Cairns Gallery](https://hybertius.github.io/L.O.R.E-Cairns-Gallery/).
