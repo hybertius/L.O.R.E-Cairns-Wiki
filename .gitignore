@@ -4,3 +4,6 @@ node_modules/
 .vitepress/cache/
 .vitepress/dist/
 MARKDOWN-ACCESSIBILITY-AUDIT.md
+
+# Qoder's working copies of the Repo Wiki; the published content lives in repowiki/
+.qoder/
