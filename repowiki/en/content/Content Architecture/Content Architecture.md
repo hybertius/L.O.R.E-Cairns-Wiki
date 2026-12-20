@@ -32,8 +32,8 @@ The repository has two related layers:
 The relationship between source and published output is explicit: files in the archive root are copied during the build into `site/docs/archive/`, where VitePress treats them as documentation pages. This preserves the original archive as the source of truth while offering an accessible browsing experience.
 
 **Section sources**
-- [README.md:1-24](file://README.md#L1-L24)
-- [site/README.md:1-10](file://site/README.md#L1-L10)
+- [README.md:1-24](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [site/README.md:1-10](https://github.com/hybertius/lore-cairns/blob/main/site/README.md#L1-L10)
 
 ## Project Structure
 At a high level, the project separates content authoring from presentation concerns:
@@ -65,15 +65,15 @@ graph TB
 ```
 
 **Diagram sources**
-- [site/.vitepress/config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
-- [site/scripts/sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
-- [site/docs/index.md:1-33](file://site/docs/index.md#L1-L33)
+- [site/.vitepress/config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
+- [site/scripts/sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
+- [site/docs/index.md:1-33](https://hybertius.github.io/lore-cairns/index.html)
 
 The root archive organizes materials into thematic folders such as `Meandering Courier Services — Sloth Express/`, `Shuckology Department - Elevated Shuck Density Inside/`, `Retro Cairns - Layered Like An Onion/`, `The Whats - Temporally Adequate/`, and `Observations Of Observations - And Visitors/`. These folders act as conceptual neighborhoods rather than rigid administrative departments. The top-level README explains that the folder structure is retained so cross-references remain easy to follow.
 
 **Section sources**
-- [README.md:18-24](file://README.md#L18-L24)
-- [site/CARING-FOR-THE-CAIRNS.md:1-12](file://site/CARING-FOR-THE-CAIRNS.md#L1-L12)
+- [README.md:18-24](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [site/CARING-FOR-THE-CAIRNS.md:1-12](https://github.com/hybertius/lore-cairns/blob/main/site/CARING-FOR-THE-CAIRNS.md#L1-L12)
 
 ## Core Components
 The content architecture consists of four main pieces:
@@ -98,11 +98,11 @@ The content architecture consists of four main pieces:
    - Uses base path `/lore-cairns/` for GitHub Pages deployment.
 
 **Section sources**
-- [README.md:13-24](file://README.md#L13-L24)
-- [INDEX.md:1-148](file://INDEX.md#L1-L148)
-- [Start Here.md:1-24](file://Start Here.md#L1-L24)
-- [site/package.json:1-20](file://site/package.json#L1-L20)
-- [site/.vitepress/config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
+- [README.md:13-24](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [INDEX.md:1-148](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [Start Here.md:1-24](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
+- [site/package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)
+- [site/.vitepress/config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
 
 ## Architecture Overview
 The dual-layer design keeps editing simple and publication reliable:
@@ -133,12 +133,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [site/package.json:1-10](file://site/package.json#L1-L10)
-- [site/scripts/sync-archive.mjs:1-20](file://site/scripts/sync-archive.mjs#L1-L20)
+- [site/package.json:1-10](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L10)
+- [site/scripts/sync-archive.mjs:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L20)
 
 **Section sources**
-- [site/README.md:1-10](file://site/README.md#L1-L10)
-- [site/package.json:1-10](file://site/package.json#L1-L10)
+- [site/README.md:1-10](https://github.com/hybertius/lore-cairns/blob/main/site/README.md#L1-L10)
+- [site/package.json:1-10](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L10)
 
 ## Detailed Component Analysis
 
@@ -169,8 +169,8 @@ sequenceDiagram
 This flow guarantees that the published site reflects the current root archive without requiring authors to publish manually.
 
 **Diagram sources**
-- [site/scripts/sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
-- [site/package.json:3-9](file://site/package.json#L3-L9)
+- [site/scripts/sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
+- [site/package.json:3-9](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L3-L9)
 
 The sync script:
 - Removes and recreates `site/docs/archive/`.
@@ -183,9 +183,9 @@ The sync script:
 - Decodes `%23` inside link text to prevent encoded hashes from breaking navigation.
 
 **Section sources**
-- [site/CARING-FOR-THE-CAIRNS.md:3-12](file://site/CARING-FOR-THE-CAIRNS.md#L3-L12)
-- [site/CARING-FOR-THE-CAIRNS.md:40-54](file://site/CARING-FOR-THE-CAIRNS.md#L40-L54)
-- [site/scripts/sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
+- [site/CARING-FOR-THE-CAIRNS.md:3-12](https://github.com/hybertius/lore-cairns/blob/main/site/CARING-FOR-THE-CAIRNS.md#L3-L12)
+- [site/CARING-FOR-THE-CAIRNS.md:40-54](https://github.com/hybertius/lore-cairns/blob/main/site/CARING-FOR-THE-CAIRNS.md#L40-L54)
+- [site/scripts/sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
 
 ### Thematic Collection Organization
 Collections are grouped by theme, narrative, or observation style rather than by strict hierarchical necessity. Examples include:
@@ -202,9 +202,9 @@ Collections are grouped by theme, narrative, or observation style rather than by
 `INDEX.md` documents this organization as “no required reading order.” It presents trailheads, visitor cairns, first-trail companions, retro collections, Shuckology, The Whats, archival comparisons, and meta-observations. The structure invites wandering rather than enforcing dependency.
 
 **Section sources**
-- [INDEX.md:1-22](file://INDEX.md#L1-L22)
-- [INDEX.md:23-148](file://INDEX.md#L23-L148)
-- [README.md:6-12](file://README.md#L6-L12)
+- [INDEX.md:1-22](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [INDEX.md:23-148](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [README.md:6-12](https://hybertius.github.io/lore-cairns/archive/README.html)
 
 ### Navigation Anchors: `Start Here.md` and `INDEX.md`
 `Start Here.md` acts as the warm welcome and suggested route. It tells visitors they do not need to read everything, offers a short first walk, points readers to companion documents, and reassures them that stopping or exploring elsewhere is acceptable. It also introduces optional detours such as Shuckommentaries and Shucks And Cairns.
@@ -239,15 +239,15 @@ flowchart LR
 ```
 
 **Diagram sources**
-- [site/docs/index.md:1-33](file://site/docs/index.md#L1-L33)
-- [site/.vitepress/config.ts:6-20](file://site/.vitepress/config.ts#L6-L20)
-- [INDEX.md:1-148](file://INDEX.md#L1-L148)
-- [Start Here.md:1-24](file://Start Here.md#L1-L24)
+- [site/docs/index.md:1-33](https://hybertius.github.io/lore-cairns/index.html)
+- [site/.vitepress/config.ts:6-20](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L6-L20)
+- [INDEX.md:1-148](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [Start Here.md:1-24](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
 
 **Section sources**
-- [Start Here.md:1-24](file://Start Here.md#L1-L24)
-- [INDEX.md:1-22](file://INDEX.md#L1-L22)
-- [INDEX.md:23-148](file://INDEX.md#L23-L148)
+- [Start Here.md:1-24](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
+- [INDEX.md:1-22](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [INDEX.md:23-148](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ### Cross-References and Semantic Relationships
 Most cairns use relative Markdown links. Relative links have two important effects:
@@ -285,9 +285,9 @@ graph TB
 [No diagram sources needed since this diagram shows conceptual relationships rather than a direct mapping of specific source files.]
 
 **Section sources**
-- [README.md:18-24](file://README.md#L18-L24)
-- [site/CARING-FOR-THE-CAIRNS.md:3-12](file://site/CARING-FOR-THE-CAIRNS.md#L3-L12)
-- [INDEX.md:70-90](file://INDEX.md#L70-L90)
+- [README.md:18-24](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [site/CARING-FOR-THE-CAIRNS.md:3-12](https://github.com/hybertius/lore-cairns/blob/main/site/CARING-FOR-THE-CAIRNS.md#L3-L12)
+- [INDEX.md:70-90](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ### URL Mapping From Archive Files to Published Routes
 The sync script transforms some source paths so that VitePress can treat them as stable pages:
@@ -325,16 +325,16 @@ flowchart LR
 ```
 
 **Diagram sources**
-- [site/.vitepress/config.ts:3-7](file://site/.vitepress/config.ts#L3-L7)
-- [site/scripts/sync-archive.mjs:16-24](file://site/scripts/sync-archive.mjs#L16-L24)
-- [site/docs/index.md:10-17](file://site/docs/index.md#L10-L17)
-- [site/README.md:31-49](file://site/README.md#L31-L49)
+- [site/.vitepress/config.ts:3-7](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L3-L7)
+- [site/scripts/sync-archive.mjs:16-24](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L16-L24)
+- [site/docs/index.md:10-17](https://hybertius.github.io/lore-cairns/index.html)
+- [site/README.md:31-49](https://github.com/hybertius/lore-cairns/blob/main/site/README.md#L31-L49)
 
 **Section sources**
-- [site/scripts/sync-archive.mjs:13-42](file://site/scripts/sync-archive.mjs#L13-L42)
-- [site/.vitepress/config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
-- [site/docs/index.md:10-17](file://site/docs/index.md#L10-L17)
-- [site/README.md:31-49](file://site/README.md#L31-L49)
+- [site/scripts/sync-archive.mjs:13-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L13-L42)
+- [site/.vitepress/config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
+- [site/docs/index.md:10-17](https://hybertius.github.io/lore-cairns/index.html)
+- [site/README.md:31-49](https://github.com/hybertius/lore-cairns/blob/main/site/README.md#L31-L49)
 
 ### Why Folders Are Conceptual Groupings, Not Strict Hierarchies
 Several signals show that folder structure in L.O.R.E. is designed for exploration, not control:
@@ -349,10 +349,10 @@ Several signals show that folder structure in L.O.R.E. is designed for explorati
 This approach means folders act like landmarks rather than boxes. Visitors may enter a collection casually, follow a link to an adjacent idea, and leave without finishing any folder.
 
 **Section sources**
-- [README.md:6-12](file://README.md#L6-L12)
-- [INDEX.md:1-7](file://INDEX.md#L1-L7)
-- [Start Here.md:8-24](file://Start Here.md#L8-L24)
-- [site/scripts/sync-archive.mjs:27-42](file://site/scripts/sync-archive.mjs#L27-L42)
+- [README.md:6-12](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [INDEX.md:1-7](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [Start Here.md:8-24](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
+- [site/scripts/sync-archive.mjs:27-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L27-L42)
 
 ## Dependency Analysis
 The following diagram maps the most important content-related dependencies:
@@ -384,13 +384,13 @@ graph TD
 ```
 
 **Diagram sources**
-- [README.md:18-24](file://README.md#L18-L24)
-- [INDEX.md:1-22](file://INDEX.md#L1-L22)
-- [Start Here.md:18-24](file://Start Here.md#L18-L24)
-- [site/CARING-FOR-THE-CAIRNS.md:3-12](file://site/CARING-FOR-THE-CAIRNS.md#L3-L12)
-- [site/scripts/sync-archive.mjs:1-20](file://site/scripts/sync-archive.mjs#L1-L20)
-- [site/.vitepress/config.ts:6-20](file://site/.vitepress/config.ts#L6-L20)
-- [site/docs/index.md:1-33](file://site/docs/index.md#L1-L33)
+- [README.md:18-24](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [INDEX.md:1-22](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [Start Here.md:18-24](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
+- [site/CARING-FOR-THE-CAIRNS.md:3-12](https://github.com/hybertius/lore-cairns/blob/main/site/CARING-FOR-THE-CAIRNS.md#L3-L12)
+- [site/scripts/sync-archive.mjs:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L20)
+- [site/.vitepress/config.ts:6-20](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L6-L20)
+- [site/docs/index.md:1-33](https://hybertius.github.io/lore-cairns/index.html)
 
 Coupling is intentionally low:
 - The archive itself is independent of VitePress.
@@ -401,9 +401,9 @@ Coupling is intentionally low:
 There is no circular content dependency between navigation anchors and the archive: anchors point outward into collected cairns, while cairns generally point back to anchors or nearby documents.
 
 **Section sources**
-- [site/package.json:1-20](file://site/package.json#L1-L20)
-- [site/scripts/sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
-- [site/.vitepress/config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
+- [site/package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)
+- [site/scripts/sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
+- [site/.vitepress/config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
 
 ## Performance Considerations
 The performance model is deliberately simple:
@@ -437,8 +437,8 @@ Common scenarios and expected behaviors are documented in the site guide.
 The caring guide recommends starting by inspecting the current state, preserving unrelated work, checking Action logs, distinguishing local build from live deployment, and never publishing a submitted stone without clear permission.
 
 **Section sources**
-- [site/CARING-FOR-THE-CAIRNS.md:3-54](file://site/CARING-FOR-THE-CAIRNS.md#L3-L54)
-- [site/README.md:12-49](file://site/README.md#L12-L49)
+- [site/CARING-FOR-THE-CAIRNS.md:3-54](https://github.com/hybertius/lore-cairns/blob/main/site/CARING-FOR-THE-CAIRNS.md#L3-L54)
+- [site/README.md:12-49](https://github.com/hybertius/lore-cairns/blob/main/site/README.md#L12-L49)
 
 ## Conclusion
 The content architecture of L.O.R.E. — The Cairns cleanly separates ownership from presentation:

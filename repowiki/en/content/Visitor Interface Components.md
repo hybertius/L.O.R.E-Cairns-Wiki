@@ -42,16 +42,16 @@ graph TB
 ```
 
 **Diagram sources**
-- [index.md:1-33](file://site/docs/index.md#L1-L33)
-- [leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
-- [index.ts:1-4](file://site/.vitepress/theme/index.ts#L1-L4)
-- [custom.css:1-124](file://site/.vitepress/theme/custom.css#L1-L124)
+- [index.md:1-33](https://hybertius.github.io/lore-cairns/index.html)
+- [leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [index.ts:1-4](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/index.ts#L1-L4)
+- [custom.css:1-124](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/custom.css#L1-L124)
 
 **Section sources**
-- [index.md:1-33](file://site/docs/index.md#L1-L33)
-- [leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
-- [index.ts:1-4](file://site/.vitepress/theme/index.ts#L1-L4)
+- [index.md:1-33](https://hybertius.github.io/lore-cairns/index.html)
+- [leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
+- [index.ts:1-4](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/index.ts#L1-L4)
 
 ## Core Components
 - **StoneForm**: A Vue `<script setup lang="ts">` component that renders an accessible form, manages submission state, validates input readiness, posts data to an external endpoint when configured, and exposes fallback behavior when no endpoint is available.
@@ -62,11 +62,11 @@ graph TB
   - `docs/leave-a-stone.md`: Dedicated invitation page importing and mounting the `<StoneForm />` component inline.
 
 **Section sources**
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
-- [custom.css:1-124](file://site/.vitepress/theme/custom.css#L1-L124)
-- [index.ts:1-4](file://site/.vitepress/theme/index.ts#L1-L4)
-- [index.md:1-33](file://site/docs/index.md#L1-L33)
-- [leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [custom.css:1-124](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/custom.css#L1-L124)
+- [index.ts:1-4](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/index.ts#L1-L4)
+- [index.md:1-33](https://hybertius.github.io/lore-cairns/index.html)
+- [leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
 
 ## Architecture Overview
 The visitor interface has three interaction tiers:
@@ -101,9 +101,9 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [index.md:1-33](file://site/docs/index.md#L1-L33)
-- [leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [index.md:1-33](https://hybertius.github.io/lore-cairns/index.html)
+- [leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
 
 ## Detailed Component Analysis
 
@@ -137,8 +137,8 @@ stateDiagram-v2
 ```
 
 **Diagram sources**
-- [StoneForm.vue:3-6](file://site/.vitepress/theme/StoneForm.vue#L3-L6)
-- [StoneForm.vue:15-69](file://site/.vitepress/theme/StoneForm.vue#L15-L69)
+- [StoneForm.vue:3-6](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L3-L6)
+- [StoneForm.vue:15-69](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L15-L69)
 
 #### Submission Data Model
 On submit, the component sends a JSON object with these properties:
@@ -154,7 +154,7 @@ On submit, the component sends a JSON object with these properties:
 The external endpoint is read at component load time from `VITE_STONE_SUBMISSION_ENDPOINT`. If the value is empty after trimming, the component marks the inbox as unavailable rather than attempting a broken fetch.
 
 **Section sources**
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
 
 #### Validation and Readiness Logic
 The flow checks endpoint readiness and field validation, sends a POST request, then follows either the success or failure response path.
@@ -172,8 +172,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [StoneForm.vue:7-13](file://site/.vitepress/theme/StoneForm.vue#L7-L13)
-- [StoneForm.vue:15-69](file://site/.vitepress/theme/StoneForm.vue#L15-L69)
+- [StoneForm.vue:7-13](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L7-L13)
+- [StoneForm.vue:15-69](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L15-L69)
 
 #### Accessibility Features
 Key accessibility behaviors include:
@@ -190,7 +190,7 @@ Key accessibility behaviors include:
 Keyboard navigation follows standard HTML semantics because the component uses native inputs, buttons, and form events rather than custom key handlers.
 
 **Section sources**
-- [StoneForm.vue:48-176](file://site/.vitepress/theme/StoneForm.vue#L48-L176)
+- [StoneForm.vue:48-176](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L48-L176)
 
 #### Integration With External Submission Endpoints
 The component performs a direct `fetch()` call against the configured endpoint with:
@@ -204,8 +204,8 @@ If `response.ok` is false, it throws an error and transitions to `failed`. On su
 Because the component treats an empty endpoint as “inbox not ready,” there is no network attempt when `VITE_STONE_SUBMISSION_ENDPOINT` is missing or blank. Instead, the form displays a notice telling visitors that the inbox is being prepared and that they cannot leave a stone yet.
 
 **Section sources**
-- [StoneForm.vue:1-15](file://site/.vitepress/theme/StoneForm.vue#L1-L15)
-- [StoneForm.vue:17-69](file://site/.vitepress/theme/StoneForm.vue#L17-L69)
+- [StoneForm.vue:1-15](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L15)
+- [StoneForm.vue:17-69](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L17-L69)
 
 #### Props, Emits, Slots, and Events
 - **Props:** None declared.
@@ -216,8 +216,8 @@ Because the component treats an empty endpoint as “inbox not ready,” there i
 The component is designed as a self-contained UI widget integrated directly by the Markdown page. It communicates outward only through the configured HTTP endpoint and browser-side state updates.
 
 **Section sources**
-- [StoneForm.vue:1-11](file://site/.vitepress/theme/StoneForm.vue#L1-L11)
-- [leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
+- [StoneForm.vue:1-11](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L11)
+- [leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
 
 #### Responsive Design Considerations
 The CSS defines:
@@ -233,7 +233,7 @@ The CSS defines:
 While no explicit breakpoints are defined, the use of percentage widths, auto margins, max-width, flexible gaps, and relative units allows the form to scale across typical screen sizes within VitePress’s existing responsive framework.
 
 **Section sources**
-- [custom.css:22-124](file://site/.vitepress/theme/custom.css#L22-L124)
+- [custom.css:22-124](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/custom.css#L22-L124)
 
 ### Pages That Guide Visitors Through Modes of Participation
 The visitor journey supports both passive and active participation:
@@ -269,13 +269,13 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [index.md:1-33](file://site/docs/index.md#L1-L33)
-- [leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
-- [StoneForm.vue:17-176](file://site/.vitepress/theme/StoneForm.vue#L17-L176)
+- [index.md:1-33](https://hybertius.github.io/lore-cairns/index.html)
+- [leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
+- [StoneForm.vue:17-176](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L17-L176)
 
 **Section sources**
-- [index.md:1-33](file://site/docs/index.md#L1-L33)
-- [leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
+- [index.md:1-33](https://hybertius.github.io/lore-cairns/index.html)
+- [leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
 
 ## Dependency Analysis
 The site depends on VitePress and Vue tooling. `StoneForm.vue` itself depends only on Vue reactivity APIs and the browser’s `fetch` API. Global styles are provided by a single custom theme entry, and user-facing pages are written as Markdown with minimal script blocks.
@@ -293,15 +293,15 @@ graph LR
 ```
 
 **Diagram sources**
-- [package.json:1-20](file://site/package.json#L1-L20)
-- [index.ts:1-4](file://site/.vitepress/theme/index.ts#L1-L4)
-- [leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
-- [StoneForm.vue:1-6](file://site/.vitepress/theme/StoneForm.vue#L1-L6)
+- [package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)
+- [index.ts:1-4](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/index.ts#L1-L4)
+- [leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
+- [StoneForm.vue:1-6](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L6)
 
 **Section sources**
-- [package.json:1-20](file://site/package.json#L1-L20)
-- [index.ts:1-4](file://site/.vitepress/theme/index.ts#L1-L4)
-- [StoneForm.vue:1-6](file://site/.vitepress/theme/StoneForm.vue#L1-L6)
+- [package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)
+- [index.ts:1-4](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/index.ts#L1-L4)
+- [StoneForm.vue:1-6](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L6)
 
 ## Performance Considerations
 - The component is lightweight: a few reactive refs, one computed property, and one async submission handler.
@@ -332,8 +332,8 @@ Future enhancements could preserve draft entries locally when the endpoint is do
 - Verify that the value trims correctly and is recognized by the component.
 
 **Section sources**
-- [StoneForm.vue:1-13](file://site/.vitepress/theme/StoneForm.vue#L1-L13)
-- [StoneForm.vue:48-61](file://site/.vitepress/theme/StoneForm.vue#L48-L61)
+- [StoneForm.vue:1-13](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L13)
+- [StoneForm.vue:48-61](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L48-L61)
 
 ### Form Cannot Be Submitted
 **Symptoms:**
@@ -352,9 +352,9 @@ Future enhancements could preserve draft entries locally when the endpoint is do
 - Wait until any ongoing submission completes or cancels and retries.
 
 **Section sources**
-- [StoneForm.vue:9-15](file://site/.vitepress/theme/StoneForm.vue#L9-L15)
-- [StoneForm.vue:62-69](file://site/.vitepress/theme/StoneForm.vue#L62-L69)
-- [StoneForm.vue:114-163](file://site/.vitepress/theme/StoneForm.vue#L114-L163)
+- [StoneForm.vue:9-15](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L9-L15)
+- [StoneForm.vue:62-69](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L62-L69)
+- [StoneForm.vue:114-163](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L114-L163)
 
 ### Submission Fails or Returns a Non-OK HTTP Status
 **Symptoms:**
@@ -375,7 +375,7 @@ Future enhancements could preserve draft entries locally when the endpoint is do
 - For temporary failures, encourage retry after a delay; for schema issues, confirm accepted fields and required permissions.
 
 **Section sources**
-- [StoneForm.vue:31-69](file://site/.vitepress/theme/StoneForm.vue#L31-L69)
+- [StoneForm.vue:31-69](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L31-L69)
 
 ### Customize Appearance
 Use the existing CSS variables instead of overriding internal class selectors whenever possible:
@@ -396,7 +396,7 @@ Additional recommendations:
 - Avoid disabling native focus indicators; enhance them if necessary.
 
 **Section sources**
-- [custom.css:1-124](file://site/.vitepress/theme/custom.css#L1-L124)
+- [custom.css:1-124](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/custom.css#L1-L124)
 
 ### Integrate Alternate Form Handlers
 To redirect submissions without rewriting the entire UI:
@@ -414,9 +414,9 @@ Current integration points:
 - Success handling: clears the form and reports that acceptance is manual.
 
 **Section sources**
-- [StoneForm.vue:3-15](file://site/.vitepress/theme/StoneForm.vue#L3-L15)
-- [StoneForm.vue:31-69](file://site/.vitepress/theme/StoneForm.vue#L31-L69)
-- [StoneForm.vue:132-150](file://site/.vitepress/theme/StoneForm.vue#L132-L150)
+- [StoneForm.vue:3-15](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L3-L15)
+- [StoneForm.vue:31-69](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L31-L69)
+- [StoneForm.vue:132-150](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L132-L150)
 
 ### Extend Interaction Patterns While Keeping It Approachable
 When extending `StoneForm` or the surrounding pages:
@@ -446,8 +446,8 @@ The visitor interface is deliberately small and humane. `StoneForm` abstracts aw
 | `StoneForm` state | Runtime component state | `idle`, `sending`, `sent`, `failed`. |
 
 **Section sources**
-- [StoneForm.vue:3-13](file://site/.vitepress/theme/StoneForm.vue#L3-L13)
-- [StoneForm.vue:31-69](file://site/.vitepress/theme/StoneForm.vue#L31-L69)
+- [StoneForm.vue:3-13](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L3-L13)
+- [StoneForm.vue:31-69](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L31-L69)
 
 ### Building and Previewing the Site
 The repository scripts:
@@ -459,4 +459,4 @@ The repository scripts:
 Developers should run the development script, then open the preview or build output to evaluate Stone form appearance and behavior.
 
 **Section sources**
-- [package.json:1-20](file://site/package.json#L1-L20)
+- [package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)

@@ -33,7 +33,7 @@ The project exists as both a navigable archive in this repository and a static d
 This guide explains how to write new cairns that fit naturally into the existing terrain, whether they are single reflective notes placed directly in the archive or parts of a themed collection. It also describes how relative links survive the build-time synchronization step that copies selected files into the deployed site’s archive directory.
 
 **Section sources**
-- [README.md:1-24](file://README.md#L1-L24)
+- [README.md:1-24](https://hybertius.github.io/lore-cairns/archive/README.html)
 
 ## Project Structure
 The repository is organized around Markdown files at the root and several theme-based folders that function as collections. Root-level files often include visitor cairns, introductory materials, cross-references, or standalone observations. Thematic collections use descriptive folder names such as:
@@ -74,8 +74,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [site/scripts/sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
-- [INDEX.md:1-148](file://INDEX.md#L1-L148)
+- [site/scripts/sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
+- [INDEX.md:1-148](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ### Choosing Between Existing Collections and a New Folder
 Use an existing collection when your note belongs alongside its established themes, characters, formats, or ongoing threads:
@@ -90,8 +90,8 @@ Create a new themed folder when the observation is sufficiently self-contained, 
 The Index provides a curated map of where contributions currently sit, so new entries should respect those signposts before proposing new sections.
 
 **Section sources**
-- [INDEX.md:1-148](file://INDEX.md#L1-L148)
-- [START HERE.md:14-84](file://START%20HERE.md#L14-L84)
+- [INDEX.md:1-148](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [START HERE.md:14-84](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
 
 ## Core Components
 Writing a new cairn means deciding three things:
@@ -112,11 +112,11 @@ The existing cairns demonstrate these patterns. Visitor cairns are intentionally
 | General observation | Archive root or a new themed folder | Personal, exploratory | Standalone idea |
 
 **Section sources**
-- [A Visitor's First Cairn.md:1-21](file://A%20Visitor's%20First%20Cairn.md#L1-L21)
-- [A Third Visitor's Cairn.md:1-34](file://A%20Third%20Visitor's%20Cairn.md#L1-L34)
-- [Retro Cairns - Layered Like An Onion/A Cairn From The First Passing Reader.md:1-25](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/A%20Cairn%20From%20The%20First%20Passing%20Reader.md#L1-L25)
-- [Shuckology Department - Elevated Shuck Density Inside/On Temporal Adjacency.md:1-57](file://Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/On%20Temporal%20Adjacency.md#L1-L57)
-- [Temporally Adjacent Cairn Shuckommentaries.md:1-200](file://Temporally%20Adjacent%20Cairn%20Shuckommentaries.md#L1-L200)
+- [A Visitor's First Cairn.md:1-21](https://hybertius.github.io/lore-cairns/archive/A%20Visitor%27s%20First%20Cairn.html)
+- [A Third Visitor's Cairn.md:1-34](https://hybertius.github.io/lore-cairns/archive/A%20Third%20Visitor%27s%20Cairn.html)
+- [Retro Cairns - Layered Like An Onion/A Cairn From The First Passing Reader.md:1-25](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/A%20Cairn%20From%20The%20First%20Passing%20Reader.html)
+- [Shuckology Department - Elevated Shuck Density Inside/On Temporal Adjacency.md:1-57](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/On%20Temporal%20Adjacency.html)
+- [Temporally Adjacent Cairn Shuckommentaries.md:1-200](https://hybertius.github.io/lore-cairns/archive/Temporally%20Adjacent%20Cairn%20Shuckommentaries.html)
 
 ## Architecture Overview
 At a high level, cairns exist in two places simultaneously:
@@ -136,16 +136,16 @@ graph TB
 ```
 
 **Diagram sources**
-- [site/scripts/sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
-- [INDEX.md:1-148](file://INDEX.md#L1-L148)
-- [START HERE.md:14-84](file://START%20HERE.md#L14-L84)
+- [site/scripts/sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
+- [INDEX.md:1-148](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [START HERE.md:14-84](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
 
 The synchronization script reads the repository root, recurses into folders, skips non-Markdown files, deletes the existing archive output, recreates the directory, and writes each Markdown file into `site/docs/archive`. Relative paths from the repository root are preserved, except that the special `INDEX.md` is written as `index.md` and hashes are normalized.
 
 This means authors should write Markdown using relative links that work within the repository structure, because the same hierarchy is reproduced in the deployed archive.
 
 **Section sources**
-- [site/scripts/sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
+- [site/scripts/sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
 
 ## Detailed Component Analysis
 
@@ -173,14 +173,14 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [A Visitor's First Cairn.md:1-21](file://A%20Visitor's%20First%20Cairn.md#L1-L21)
-- [A Third Visitor's Cairn.md:1-34](file://A%20Third%20Visitor's%20Cairn.md#L1-L34)
-- [Retro Cairns - Layered Like An Onion/A Cairn From The First Passing Reader.md:1-25](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/A%20Cairn%20From%20The%20First%20Passing%20Reader.md#L1-L25)
+- [A Visitor's First Cairn.md:1-21](https://hybertius.github.io/lore-cairns/archive/A%20Visitor%27s%20First%20Cairn.html)
+- [A Third Visitor's Cairn.md:1-34](https://hybertius.github.io/lore-cairns/archive/A%20Third%20Visitor%27s%20Cairn.html)
+- [Retro Cairns - Layered Like An Onion/A Cairn From The First Passing Reader.md:1-25](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/A%20Cairn%20From%20The%20First%20Passing%20Reader.html)
 
 **Section sources**
-- [A Visitor's First Cairn.md:1-21](file://A%20Visitor's%20First%20Cairn.md#L1-L21)
-- [A Third Visitor's Cairn.md:1-34](file://A%20Third%20Visitor's%20Cairn.md#L1-L34)
-- [Retro Cairns - Layered Like An Onion/A Cairn From The First Passing Reader.md:1-25](file://Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/A%20Cairn%20From%20The%20First%20Passing%20Reader.md#L1-L25)
+- [A Visitor's First Cairn.md:1-21](https://hybertius.github.io/lore-cairns/archive/A%20Visitor%27s%20First%20Cairn.html)
+- [A Third Visitor's Cairn.md:1-34](https://hybertius.github.io/lore-cairns/archive/A%20Third%20Visitor%27s%20Cairn.html)
+- [Retro Cairns - Layered Like An Onion/A Cairn From The First Passing Reader.md:1-25](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/A%20Cairn%20From%20The%20First%20Passing%20Reader.html)
 
 ### Folder Organization Conventions
 
@@ -213,9 +213,9 @@ The folder name should be readable, descriptive, and consistent with the archive
 | **Meandering Courier Services** | Parcel routing, delivery status, shipping memos | Write as operational reflection with logistical humor |
 
 **Section sources**
-- [INDEX.md:1-148](file://INDEX.md#L1-L148)
-- [START HERE.md:14-84](file://START%20HERE.md#L14-L84)
-- [A Visitor's First Cairn.md:1-21](file://A%20Visitor's%20First%20Cairn.md#L1-L21)
+- [INDEX.md:1-148](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [START HERE.md:14-84](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
+- [A Visitor's First Cairn.md:1-21](https://hybertius.github.io/lore-cairns/archive/A%20Visitor%27s%20First%20Cairn.html)
 
 ### Naming Patterns for Cairn Files
 Existing cairn filenames typically combine lowercase words with spaces and hyphens, sometimes adding en dashes or ordinals. Examples include:
@@ -238,8 +238,8 @@ Recommended naming practices:
 The synchronization script normalizes hashes during copy, which affects generated URLs and links. Therefore, write predictable file names whenever possible, and test links against both local browsing and the archived form.
 
 **Section sources**
-- [site/scripts/sync-archive.mjs:20-42](file://site/scripts/sync-archive.mjs#L20-L42)
-- [INDEX.md:1-148](file://INDEX.md#L1-L148)
+- [site/scripts/sync-archive.mjs:20-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L20-L42)
+- [INDEX.md:1-148](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ### Front Matter Expectations
 Most examined cairns use standard Markdown headings rather than YAML front matter. One examined file uses VitePress-style front matter solely because it defines a page title and description for site navigation purposes. Most cairns define their title through a top-level `#` heading.
@@ -254,8 +254,8 @@ Guidance:
 Where front matter is used, keep it compatible with VitePress since the site builds from these Markdown files.
 
 **Section sources**
-- [site/docs/leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
-- [Just Observation.md:1-54](file://Just%20Observation.md#L1-L54)
+- [site/docs/leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
+- [Just Observation.md:1-54](https://hybertius.github.io/lore-cairns/archive/Just%20Observation.html)
 
 ### Internal Cross-References and Relative Link Syntax
 Because the synchronization script preserves repository-relative paths inside `site/docs/archive`, the safest approach is to use relative links rooted at the repository.
@@ -293,15 +293,15 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [site/scripts/sync-archive.mjs:12-42](file://site/scripts/sync-archive.mjs#L12-L42)
+- [site/scripts/sync-archive.mjs:12-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L12-L42)
 
 The script retains relative paths between the repository root and the archive output. That design makes direct relative links stable even after build synchronization.
 
 **Important note on hashes**: The synchronization script replaces hash characters during copy, so links that refer to anchor-like segments must remain readable in plain filenames. Existing examples show files whose names contain symbols; when writing new cairns, consider how those filenames might become part of browser links.
 
 **Section sources**
-- [site/scripts/sync-archive.mjs:12-42](file://site/scripts/sync-archive.mjs#L12-L42)
-- [INDEX.md:1-148](file://INDEX.md#L1-L148)
+- [site/scripts/sync-archive.mjs:12-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L12-L42)
+- [INDEX.md:1-148](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ### Tone Guidance: Observational Over Instructional
 The archive explicitly rejects the requirement to finish or pass through any path. Cairns thrive on warmth, wandering, metaphor, and small concrete details rather than formal instructions.
@@ -322,8 +322,8 @@ Prefer:
 The third visitor’s cairn models this well: it acknowledges uncertainty (“I don't know if I belong here”) and chooses curiosity instead. The result is a stone built out of care rather than memory.
 
 **Section sources**
-- [A Third Visitor's Cairn.md:1-34](file://A%20Third%20Visitor's%20Cairn.md#L1-L34)
-- [README.md:8-18](file://README.md#L8-L18)
+- [A Third Visitor's Cairn.md:1-34](https://hybertius.github.io/lore-cairns/archive/A%20Third%20Visitor%27s%20Cairn.html)
+- [README.md:8-18](https://hybertius.github.io/lore-cairns/archive/README.html)
 
 ### Understanding Temporal Adjacency
 Temporal adjacency is not simply time proximity; it is about ordering expectations versus what is actually useful. One shuckology observation explains that delivering too much future-oriented information at once can be correct technically but wrong for the receiver standing at a particular place and time.
@@ -336,8 +336,8 @@ When cross-linking related cairns:
 - Recognize that some cairns document temporal confusion deliberately.
 
 **Section sources**
-- [Shuckology Department - Elevated Shuck Density Inside/On Temporal Adjacency.md:1-57](file://Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/On%20Temporal%20Adjacency.md#L1-L57)
-- [Temporally Adjacent Cairn Shuckommentaries.md:1-200](file://Temporally%20Adjacent%20Cairn%20Shuckommentaries.md#L1-L200)
+- [Shuckology Department - Elevated Shuck Density Inside/On Temporal Adjacency.md:1-57](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/On%20Temporal%20Adjacency.html)
+- [Temporally Adjacent Cairn Shuckommentaries.md:1-200](https://hybertius.github.io/lore-cairns/archive/Temporally%20Adjacent%20Cairn%20Shuckommentaries.html)
 
 ### Concrete Examples of Existing Cairn Styles
 
@@ -350,25 +350,25 @@ A visitor cairn is usually brief, lyrical, and grounded in arrival and departure
 - No formal structure required.
 
 **Section sources**
-- [A Visitor's First Cairn.md:1-21](file://A%20Visitor's%20First%20Cairn.md#L1-L21)
+- [A Visitor's First Cairn.md:1-21](https://hybertius.github.io/lore-cairns/archive/A%20Visitor%27s%20First%20Cairn.html)
 
 #### Reflective Observation Style
 “Just Observation” demonstrates atmospheric reflection: warmth carried forward, generational layers around marginalia, and moss exceeding specification. It is abstract yet grounded in small details.
 
 **Section sources**
-- [Just Observation.md:1-54](file://Just%20Observation.md#L1-L54)
+- [Just Observation.md:1-54](https://hybertius.github.io/lore-cairns/archive/Just%20Observation.html)
 
 #### Retrospective Arc Style
 The long “Cairns – Travels of Captain C and Sloth” trail shows section-based storytelling with phase markers, archival summaries, and repeated motifs such as horizon, cache stones, and continuing journeys. It functions as a backbone through which smaller cairns can orbit.
 
 **Section sources**
-- [Cairns - Travels of Captain C and Sloth - An Arc for arcs.md:1-260](file://Cairns%20-%20Travels%20of%20Captain%20C%20and%20Sloth%20-%20An%20Arc%20for%20arcs.md#L1-L260)
+- [Cairns - Travels of Captain C and Sloth - An Arc for arcs.md:1-260](https://hybertius.github.io/lore-cairns/archive/Cairns%20-%20Travels%20of%20Captain%20C%20and%20Sloth%20-%20An%20Arc%20for%20arcs.html)
 
 #### Institutional Whimsy Style
 “The Chokladboll Has Tenure” is a short institutional notice wrapped in playful governance. It reads like an official record while retaining the archive’s spirit.
 
 **Section sources**
-- [The Whats - Temporally Adequate/What Incident - The Tenured Chokladboll.md:1-19](file://The Whats - Temporally Adequate/What Incident - The Tenured Chokladboll.md#L1-L19)
+- [The Whats - Temporally Adequate/What Incident - The Tenured Chokladboll.md:1-19](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/What%20Incident%20-%20The%20Tenured%20Chokladboll.html)
 
 ## Dependency Analysis
 
@@ -398,7 +398,7 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [site/scripts/sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
+- [site/scripts/sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
 
 ### Content Dependencies
 Conceptually, cairns depend on:
@@ -422,11 +422,11 @@ graph TB
 ```
 
 **Diagram sources**
-- [INDEX.md:1-148](file://INDEX.md#L1-L148)
-- [site/scripts/sync-archive.mjs:12-42](file://site/scripts/sync-archive.mjs#L12-L42)
+- [INDEX.md:1-148](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [site/scripts/sync-archive.mjs:12-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L12-L42)
 
 **Section sources**
-- [site/scripts/sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
+- [site/scripts/sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
 
 ## Performance Considerations
 Cairns are lightweight Markdown artifacts. Their primary performance consideration is readability and link stability rather than runtime optimization.
@@ -453,13 +453,13 @@ If a link works locally but breaks after archive synchronization:
 The synchronization script preserves relative paths, so correct repository-relative links should remain correct in `site/docs/archive`.
 
 **Section sources**
-- [site/scripts/sync-archive.mjs:12-42](file://site/scripts/sync-archive.mjs#L12-L42)
+- [site/scripts/sync-archive.mjs:12-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L12-L42)
 
 ### Unexpected Hash Handling in Links
 The sync process replaces hash characters when copying files. If your title or link fragment relies on literal hash syntax, rename it to a safer form. For example, instead of designing filenames that depend on hash characters functioning as URL anchors, use readable words.
 
 **Section sources**
-- [site/scripts/sync-archive.mjs:28-42](file://site/scripts/sync-archive.mjs#L28-L42)
+- [site/scripts/sync-archive.mjs:28-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L28-L42)
 
 ### Wrong Collection Choice
 If a submission feels misplaced:
@@ -469,7 +469,7 @@ If a submission feels misplaced:
 - If it genuinely does not fit, choose the archive root temporarily and mention a thematic direction for later reorganization.
 
 **Section sources**
-- [INDEX.md:1-148](file://INDEX.md#L1-L148)
+- [INDEX.md:1-148](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ### Too Much Instructional Prose
 If reviewers indicate that a cairn reads like instructions rather than observation:
@@ -480,9 +480,9 @@ If reviewers indicate that a cairn reads like instructions rather than observati
 - Move implementation details outside the cairn unless they are part of the story being reflected upon.
 
 **Section sources**
-- [README.md:8-18](file://README.md#L8-L18)
-- [A Visitor's First Cairn.md:1-21](file://A%20Visitor's%20First%20Cairn.md#L1-L21)
-- [A Third Visitor's Cairn.md:1-34](file://A%20Third%20Visitor's%20Cairn.md#L1-L34)
+- [README.md:8-18](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [A Visitor's First Cairn.md:1-21](https://hybertius.github.io/lore-cairns/archive/A%20Visitor%27s%20First%20Cairn.html)
+- [A Third Visitor's Cairn.md:1-34](https://hybertius.github.io/lore-cairns/archive/A%20Third%20Visitor%27s%20Cairn.html)
 
 ## Conclusion
 Writing new cairns is an act of leaving a readable, reflective marker in a shared landscape. A cairn can be fully understandable on its own while contributing texture to larger collections. The most important decisions are about placement, voice, and link stability:
@@ -498,5 +498,5 @@ Writing new cairns is an act of leaving a readable, reflective marker in a share
 The site’s Leave a Stone form exists for private review when configured, reinforcing that submissions are not automatically published and require permission. The cairns therefore remain a collaborative stewardship as much as a personal reflection.
 
 **Section sources**
-- [site/docs/leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
-- [README.md:8-18](file://README.md#L8-L18)
+- [site/docs/leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
+- [README.md:8-18](https://hybertius.github.io/lore-cairns/archive/README.html)

@@ -47,13 +47,13 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
-- [config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
+- [config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
 
 **Section sources**
-- [package.json:1-20](file://site/package.json#L1-L20)
-- [README.md:1-24](file://README.md#L1-L24)
+- [package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)
+- [README.md:1-24](https://hybertius.github.io/lore-cairns/archive/README.html)
 
 ## Common Problems at a Glance
 - New Markdown files do not appear under `site/docs/archive`.
@@ -68,9 +68,9 @@ flowchart TD
 Most issues have a short checklist below. If multiple symptoms appear together, follow the Clean Reproduction Procedure before changing configuration values.
 
 **Section sources**
-- [sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
-- [deploy-site.yml:24-44](file://.github/workflows/deploy-site.yml#L24-L44)
-- [StoneForm.vue:5-12](file://site/.vitepress/theme/StoneForm.vue#L5-L12)
+- [sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
+- [deploy-site.yml:24-44](https://github.com/hybertius/lore-cairns/blob/main/.github/workflows/deploy-site.yml#L24-L44)
+- [StoneForm.vue:5-12](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L5-L12)
 
 ## Archive Synchronization Failures
 
@@ -111,10 +111,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [sync-archive.mjs:10-42](file://site/scripts/sync-archive.mjs#L10-L42)
+- [sync-archive.mjs:10-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L10-L42)
 
 **Section sources**
-- [sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
+- [sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
 
 ### Problem: Filename Normalization Surprises
 
@@ -127,7 +127,7 @@ A literal URL-encoded hash `%23` in a Markdown file’s content is replaced with
 3. Decide whether the normalization is acceptable; avoid `%23` in content if it matters.
 4. Inspect links in surrounding documents because they may reference paths that change.
 
-**Relevant behavior location:** [sync-archive.mjs:35-41](file://site/scripts/sync-archive.mjs#L35-L41)
+**Relevant behavior location:** [sync-archive.mjs:35-41](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L35-L41)
 
 #### Capitalization
 On macOS or Linux, filenames can differ by case while Git tracks them. On Windows, `INDEX.md` and `index.md` may be treated as the same file even though Git compares exact names. The script preserves most path capitalization from the repository root, except for one explicit case.
@@ -145,11 +145,11 @@ The script converts the exact top-level filename `INDEX.md` into lowercase `inde
 2. Check navigation entries in the VitePress config to see whether links point to the capitalized or lowercase version.
 3. Update any hard-coded references to the canonical lowercase form used by VitePress.
 
-**Relevant behavior location:** [sync-archive.mjs:27-31](file://site/scripts/sync-archive.mjs#L27-L31), [config.ts:5-16](file://site/.vitepress/config.ts#L5-L16)
+**Relevant behavior location:** [sync-archive.mjs:27-31](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L27-L31), [config.ts:5-16](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L5-L16)
 
 **Section sources**
-- [sync-archive.mjs:25-41](file://site/scripts/sync-archive.mjs#L25-L41)
-- [config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
+- [sync-archive.mjs:25-41](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L25-L41)
+- [config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
 
 ## VitePress Build and Development Errors
 
@@ -167,8 +167,8 @@ The site declares Node tooling in `site/package.json`. Running commands outside 
 4. For GitHub Actions failures, verify that the action runs in the `site` directory and installs from `site/package-lock.json`.
 
 **Section sources**
-- [package.json:1-20](file://site/package.json#L1-L20)
-- [deploy-site.yml:24-35](file://.github/workflows/deploy-site.yml#L24-L35)
+- [package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)
+- [deploy-site.yml:24-35](https://github.com/hybertius/lore-cairns/blob/main/.github/workflows/deploy-site.yml#L24-L35)
 
 ### Problem: Outdated Node.js or npm
 The deployment workflow sets up Node.js 22 and caches the `site/package-lock.json`. Your local Node version should be compatible with the tools declared in `package.json`, especially VitePress 1.x, TypeScript 6.x, and Vue language tooling.
@@ -182,8 +182,8 @@ The deployment workflow sets up Node.js 22 and caches the `site/package-lock.jso
 If the Node runtime cannot execute the async script or load ESM modules, downgrade to a supported active version or upgrade to a newer LTS consistent with the project’s toolchain.
 
 **Section sources**
-- [package.json:5-19](file://site/package.json#L5-L19)
-- [deploy-site.yml:27-35](file://.github/workflows/deploy-site.yml#L27-L35)
+- [package.json:5-19](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L5-L19)
+- [deploy-site.yml:27-35](https://github.com/hybertius/lore-cairns/blob/main/.github/workflows/deploy-site.yml#L27-L35)
 
 ### Problem: Incorrect Base URL for GitHub Pages
 The VitePress configuration sets the base URL to `/lore-cairns/`. That matches a GitHub Pages deployment under a repository named `lore-cairns`. If your pages are deployed at the user or organization root instead, static asset and internal route URLs will resolve incorrectly.
@@ -197,7 +197,7 @@ The VitePress configuration sets the base URL to `/lore-cairns/`. That matches a
 6. Clear browser cache if already loaded incorrect resources.
 
 **Section sources**
-- [config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
+- [config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
 
 ### Problem: Cache Corruption
 Stale Vite cache, type-checker artifacts, or archived Markdown can produce inconsistent results after upgrading dependencies or changing sync behavior.
@@ -228,8 +228,8 @@ flowchart TD
 [No diagram sources since this cleanup flow is procedural guidance]
 
 **Section sources**
-- [sync-archive.mjs:10-12](file://site/scripts/sync-archive.mjs#L10-L12)
-- [package.json:3-9](file://site/package.json#L3-L9)
+- [sync-archive.mjs:10-12](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L10-L12)
+- [package.json:3-9](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L3-L9)
 
 ## Leave a Stone Form Troubles
 
@@ -250,12 +250,12 @@ The form disables itself when the submission endpoint is not available. In produ
 6. Remember that unconfigured endpoints intentionally prevent submission.
 
 **Relevant behavior locations:**
-- Environment read and readiness flag: [StoneForm.vue:5-9](file://site/.vitepress/theme/StoneForm.vue#L5-L9)
-- Conditional notice: [StoneForm.vue:66-75](file://site/.vitepress/theme/StoneForm.vue#L66-L75)
+- Environment read and readiness flag: [StoneForm.vue:5-9](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L5-L9)
+- Conditional notice: [StoneForm.vue:66-75](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L66-L75)
 
 **Section sources**
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
-- [deploy-site.yml:38-43](file://.github/workflows/deploy-site.yml#L38-L43)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [deploy-site.yml:38-43](https://github.com/hybertius/lore-cairns/blob/main/.github/workflows/deploy-site.yml#L38-L43)
 
 ### Symptom: Invalid Form Endpoint
 If the endpoint URL is empty, whitespace-only, malformed, or points to an unauthorized resource, the form either remains disabled or reports failure.
@@ -268,8 +268,8 @@ If the endpoint URL is empty, whitespace-only, malformed, or points to an unauth
 5. If the remote service rejects credentials or plan limitations, treat it as a backend provisioning issue, not a client-side bug.
 
 **Section sources**
-- [StoneForm.vue:23-58](file://site/.vitepress/theme/StoneForm.vue#L23-L58)
-- [deploy-site.yml:38-43](file://.github/workflows/deploy-site.yml#L38-L43)
+- [StoneForm.vue:23-58](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L23-L58)
+- [deploy-site.yml:38-43](https://github.com/hybertius/lore-cairns/blob/main/.github/workflows/deploy-site.yml#L38-L43)
 
 ### Symptom: CORS Error When Submitting
 The form uses `fetch` with JSON headers and submits directly from the browser. If the external endpoint does not allow cross-origin requests or the wrong protocol/host is configured, the browser may block the response even when the server accepts the POST.
@@ -305,11 +305,11 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [StoneForm.vue:23-58](file://site/.vitepress/theme/StoneForm.vue#L23-L58)
-- [StoneForm.vue:14-19](file://site/.vitepress/theme/StoneForm.vue#L14-L19)
+- [StoneForm.vue:23-58](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L23-L58)
+- [StoneForm.vue:14-19](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L14-L19)
 
 **Section sources**
-- [StoneForm.vue:14-58](file://site/.vitepress/theme/StoneForm.vue#L14-L58)
+- [StoneForm.vue:14-58](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L14-L58)
 
 ## Windows-Specific Permission Issues
 
@@ -346,8 +346,8 @@ After removing the archive, the script recreates the output directory and writes
 5. If Git reports conflicts after rebuilding, restore the tracked state and retry the script.
 
 **Section sources**
-- [sync-archive.mjs:10-12](file://site/scripts/sync-archive.mjs#L10-L12)
-- [sync-archive.mjs:33-39](file://site/scripts/sync-archive.mjs#L33-L39)
+- [sync-archive.mjs:10-12](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L10-L12)
+- [sync-archive.mjs:33-39](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L33-L39)
 
 ## Version Compatibility Notes
 
@@ -362,12 +362,12 @@ After removing the archive, the script recreates the output directory and writes
 | GitHub Actions | `actions/setup-node@v4`, `node-version: 22` | Local environments should approximate this when reproducing CI failures. |
 
 Key configuration locations:
-- Dependency declaration and scripts: [package.json:1-20](file://site/package.json#L1-L20)
-- CI Node setup: [deploy-site.yml:27-31](file://.github/workflows/deploy-site.yml#L27-L31)
+- Dependency declaration and scripts: [package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)
+- CI Node setup: [deploy-site.yml:27-31](https://github.com/hybertius/lore-cairns/blob/main/.github/workflows/deploy-site.yml#L27-L31)
 
 **Section sources**
-- [package.json:1-20](file://site/package.json#L1-L20)
-- [deploy-site.yml:27-31](file://.github/workflows/deploy-site.yml#L27-L31)
+- [package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)
+- [deploy-site.yml:27-31](https://github.com/hybertius/lore-cairns/blob/main/.github/workflows/deploy-site.yml#L27-L31)
 
 ## Clean Reproduction Procedure
 Use this procedure when diagnosing any build, sync, routing, or form problem.
@@ -394,9 +394,9 @@ Use this procedure when diagnosing any build, sync, routing, or form problem.
    - Only add more cleanup steps if the earlier ones do not reproduce the failure.
 
 **Section sources**
-- [package.json:3-9](file://site/package.json#L3-L9)
-- [sync-archive.mjs:10-12](file://site/scripts/sync-archive.mjs#L10-L12)
-- [StoneForm.vue:5-9](file://site/.vitepress/theme/StoneForm.vue#L5-L9)
+- [package.json:3-9](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L3-L9)
+- [sync-archive.mjs:10-12](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L10-L12)
+- [StoneForm.vue:5-9](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L5-L9)
 
 ## Diagnostic Checklists
 
@@ -442,10 +442,10 @@ Use this procedure when diagnosing any build, sync, routing, or form problem.
 - [ ] Graceful degradation is accepted when the endpoint is unavailable.
 
 **Section sources**
-- [sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
-- [config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
-- [deploy-site.yml:24-44](file://.github/workflows/deploy-site.yml#L24-L44)
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
+- [config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
+- [deploy-site.yml:24-44](https://github.com/hybertius/lore-cairns/blob/main/.github/workflows/deploy-site.yml#L24-L44)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
 
 ## Conclusion
 Most issues in L.O.R.E. — The Cairns reduce to one of three areas:

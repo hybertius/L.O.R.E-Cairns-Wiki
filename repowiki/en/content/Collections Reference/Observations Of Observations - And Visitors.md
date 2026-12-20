@@ -34,8 +34,8 @@ This folder contains two distinct but complementary items:
 
 | File | Function |
 |---|---|
-| [C Observes And Notes.md](file://Observations Of Observations - And Visitors/C Observes And Notes.md) | A compact visitor-observation sketch that frames invitation, arrival, markers, routes, and archive maintenance through brief observational statements. |
-| [Temporally Adequate Observation — Assorted Collection.md](file://Observations Of Observations - And Visitors/Temporally Adequate Observation — Assorted Collection.md) | A collected conversation around observation, atmosphere, recognition, and the archival gesture; speaker labels are added for clarity. |
+| [C Observes And Notes.md](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/C%20Observes%20And%20Notes.html) | A compact visitor-observation sketch that frames invitation, arrival, markers, routes, and archive maintenance through brief observational statements. |
+| [Temporally Adequate Observation — Assorted Collection.md](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/Temporally%20Adequate%20Observation%20%E2%80%94%20Assorted%20Collection.html) | A collected conversation around observation, atmosphere, recognition, and the archival gesture; speaker labels are added for clarity. |
 
 The Index points to this folder, which contains the visitor sketch, conversation collection, and related archival voice.
 
@@ -48,15 +48,15 @@ flowchart LR
 ```
 
 **Diagram sources**
-- [INDEX.md](file://INDEX.md)
-- [C Observes And Notes.md](file://Observations Of Observations - And Visitors/C Observes And Notes.md)
-- [Temporally Adequate Observation — Assorted Collection.md](file://Observations Of Observations - And Visitors/Temporally Adequate Observation — Assorted Collection.md)
-- [Archive Observations From Captain C.md](file://Retro Cairns - Layered Like An Onion/Archive Observations From Captain C.md)
+- [INDEX.md](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [C Observes And Notes.md](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/C%20Observes%20And%20Notes.html)
+- [Temporally Adequate Observation — Assorted Collection.md](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/Temporally%20Adequate%20Observation%20%E2%80%94%20Assorted%20Collection.html)
+- [Archive Observations From Captain C.md](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Archive%20Observations%20From%20Captain%20C.html)
 
 **Section sources**
-- [C Observes And Notes.md:1-53](file://Observations Of Observations - And Visitors/C Observes And Notes.md#L1-L53)
-- [Temporally Adequate Observation — Assorted Collection.md:1-90](file://Observations Of Observations - And Visitors/Temporally Adequate Observation — Assorted Collection.md#L1-L90)
-- [INDEX.md:1-148](file://INDEX.md#L1-L148)
+- [C Observes And Notes.md:1-53](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/C%20Observes%20And%20Notes.html)
+- [Temporally Adequate Observation — Assorted Collection.md:1-90](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/Temporally%20Adequate%20Observation%20%E2%80%94%20Assorted%20Collection.html)
+- [INDEX.md:1-148](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ## Core Components
 This section maps the conceptual components that emerge from reading the folder together with nearby collections.
@@ -108,7 +108,7 @@ classDiagram
 [No diagram sources needed since this diagram shows conceptual relationships, not code structure]
 
 **Section sources**
-- [INDEX.md:1-148](file://INDEX.md#L1-L148)
+- [INDEX.md:1-148](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ## Architecture Overview
 The folder functions as a reflective layer around the rest of the archive. It does not replace primary observations; it supplements them by examining how meaning accumulates.
@@ -144,15 +144,15 @@ graph TB
 ```
 
 **Diagram sources**
-- [C Observes And Notes.md:1-53](file://Observations Of Observations - And Visitors/C Observes And Notes.md#L1-L53)
-- [Temporally Adequate Observation — Assorted Collection.md:1-90](file://Observations Of Observations - And Visitors/Temporally Adequate Observation — Assorted Collection.md#L1-L90)
-- [Archive Observations From Captain C.md:1-8](file://Retro Cairns - Layered Like An Onion/Archive Observations From Captain C.md#L1-L8)
+- [C Observes And Notes.md:1-53](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/C%20Observes%20And%20Notes.html)
+- [Temporally Adequate Observation — Assorted Collection.md:1-90](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/Temporally%20Adequate%20Observation%20%E2%80%94%20Assorted%20Collection.html)
+- [Archive Observations From Captain C.md:1-8](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Archive%20Observations%20From%20Captain%20C.html)
 
 The archive is deliberately non-prescriptive. Readers are encouraged to start at a trailhead, follow a thread, or wander; there is no required order. That instruction applies strongly to this folder because it collects scattered comments rather than narrating a single linear process.
 
 **Section sources**
-- [Start Here.md](file://Start Here.md)
-- [INDEX.md:1-148](file://INDEX.md#L1-L148)
+- [Start Here.md](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
+- [INDEX.md:1-148](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ## Detailed Component Analysis
 
@@ -197,10 +197,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [C Observes And Notes.md:1-53](file://Observations Of Observations - And Visitors/C Observes And Notes.md#L1-L53)
+- [C Observes And Notes.md:1-53](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/C%20Observes%20And%20Notes.html)
 
 **Section sources**
-- [C Observes And Notes.md:1-53](file://Observations Of Observations - And Visitors/C Observes And Notes.md#L1-L53)
+- [C Observes And Notes.md:1-53](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/C%20Observes%20And%20Notes.html)
 
 ### Temporally Adequate Observation: A Collected Conversation
 This file is explicitly labeled a conversation collected with speaker labels added for clarity. Its focus is less on documenting a specific technical procedure and more on reading atmosphere, intent, administrative texture, and the archival gesture.
@@ -230,10 +230,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [Temporally Adequate Observation — Assorted Collection.md:1-90](file://Observations Of Observations - And Visitors/Temporally Adequate Observation — Assorted Collection.md#L1-L90)
+- [Temporally Adequate Observation — Assorted Collection.md:1-90](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/Temporally%20Adequate%20Observation%20%E2%80%94%20Assorted%20Collection.html)
 
 **Section sources**
-- [Temporally Adequate Observation — Assorted Collection.md:1-90](file://Observations Of Observations - And Visitors/Temporally Adequate Observation — Assorted Collection.md#L1-L90)
+- [Temporally Adequate Observation — Assorted Collection.md:1-90](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/Temporally%20Adequate%20Observation%20%E2%80%94%20Assorted%20Collection.html)
 
 ### The Role of C as an Observing Voice
 C appears outside this folder most prominently in the related “Archive Observations From Captain C.” The connection matters because this folder asks who observes observations and what remains after observers move on.
@@ -265,12 +265,12 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [C Observes And Notes.md:1-53](file://Observations Of Observations - And Visitors/C Observes And Notes.md#L1-L53)
-- [Temporally Adequate Observation — Assorted Collection.md:1-90](file://Observations Of Observations - And Visitors/Temporally Adequate Observation — Assorted Collection.md#L1-L90)
-- [Archive Observations From Captain C.md:1-8](file://Retro Cairns - Layered Like An Onion/Archive Observations From Captain C.md#L1-L8)
+- [C Observes And Notes.md:1-53](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/C%20Observes%20And%20Notes.html)
+- [Temporally Adequate Observation — Assorted Collection.md:1-90](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/Temporally%20Adequate%20Observation%20%E2%80%94%20Assorted%20Collection.html)
+- [Archive Observations From Captain C.md:1-8](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Archive%20Observations%20From%20Captain%20C.html)
 
 **Section sources**
-- [Archive Observations From Captain C.md:1-200](file://Retro Cairns - Layered Like An Onion/Archive Observations From Captain C.md#L1-L200)
+- [Archive Observations From Captain C.md:1-200](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Archive%20Observations%20From%20Captain%20C.html)
 
 ### Nested Perspective and Observer Positioning
 One useful way to read this folder is as a sequence of nested perspectives:
@@ -293,12 +293,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [C Observes And Notes.md:1-53](file://Observations Of Observations - And Visitors/C Observes And Notes.md#L1-L53)
-- [Temporally Adequate Observation — Assorted Collection.md:1-90](file://Observations Of Observations - And Visitors/Temporally Adequate Observation — Assorted Collection.md#L1-L90)
-- [A Visitor.md:1-3](file://A Visitor.md#L1-L3)
+- [C Observes And Notes.md:1-53](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/C%20Observes%20And%20Notes.html)
+- [Temporally Adequate Observation — Assorted Collection.md:1-90](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/Temporally%20Adequate%20Observation%20%E2%80%94%20Assorted%20Collection.html)
+- [A Visitor.md:1-3](https://hybertius.github.io/lore-cairns/archive/A%20Visitor.html)
 
 **Section sources**
-- [A Visitor.md:1-3](file://A Visitor.md#L1-L3)
+- [A Visitor.md:1-3](https://hybertius.github.io/lore-cairns/archive/A%20Visitor.html)
 
 ### Temporal Adequacy in Observation Records
 Temporal adequacy means a record retains enough context for future readers to make reasonable sense of it, even if perfect precision is impossible. In this folder:
@@ -324,13 +324,13 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [Temporally Adequate Observation — Assorted Collection.md:1-90](file://Observations Of Observations - And Visitors/Temporally Adequate Observation — Assorted Collection.md#L1-L90)
-- [INDEX.md:76-82](file://INDEX.md#L76-L82)
-- [Archive Observations From Captain C.md:1-8](file://Retro Cairns - Layered Like An Onion/Archive Observations From Captain C.md#L1-L8)
+- [Temporally Adequate Observation — Assorted Collection.md:1-90](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/Temporally%20Adequate%20Observation%20%E2%80%94%20Assorted%20Collection.html)
+- [INDEX.md:76-82](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [Archive Observations From Captain C.md:1-8](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Archive%20Observations%20From%20Captain%20C.html)
 
 **Section sources**
-- [INDEX.md:1-148](file://INDEX.md#L1-L148)
-- [Temporally Adequate Observation — Assorted Collection.md:1-90](file://Observations Of Observations - And Visitors/Temporally Adequate Observation — Assorted Collection.md#L1-L90)
+- [INDEX.md:1-148](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [Temporally Adequate Observation — Assorted Collection.md:1-90](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/Temporally%20Adequate%20Observation%20%E2%80%94%20Assorted%20Collection.html)
 
 ### Assorted Collections as Archival Artifacts
 Both items in this folder are intentionally heterogeneous:
@@ -341,9 +341,9 @@ Both items in this folder are intentionally heterogeneous:
 This variety is part of the point. The collections behave like archival artifacts shaped by human reading habits, administrative quirks, playfulness, and gradual recognition. They are not strictly ordered documents, but they preserve enough signal for readers to recognize the terrain, attitude, and purpose behind the observations.
 
 **Section sources**
-- [C Observes And Notes.md:1-53](file://Observations Of Observations - And Visitors/C Observes And Notes.md#L1-L53)
-- [Temporally Adequate Observation — Assorted Collection.md:1-90](file://Observations Of Observations - And Visitors/Temporally Adequate Observation — Assorted Collection.md#L1-L90)
-- [INDEX.md:1-148](file://INDEX.md#L1-L148)
+- [C Observes And Notes.md:1-53](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/C%20Observes%20And%20Notes.html)
+- [Temporally Adequate Observation — Assorted Collection.md:1-90](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/Temporally%20Adequate%20Observation%20%E2%80%94%20Assorted%20Collection.html)
+- [INDEX.md:1-148](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ## Dependency Analysis
 The main dependency here is inter-document reading, not software import relationships. This folder depends conceptually on:
@@ -365,13 +365,13 @@ graph LR
 ```
 
 **Diagram sources**
-- [leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
-- [C Observes And Notes.md:1-53](file://Observations Of Observations - And Visitors/C Observes And Notes.md#L1-L53)
-- [Archive Observations From Captain C.md:1-8](file://Retro Cairns - Layered Like An Onion/Archive Observations From Captain C.md#L1-L8)
+- [leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
+- [C Observes And Notes.md:1-53](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/C%20Observes%20And%20Notes.html)
+- [Archive Observations From Captain C.md:1-8](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Archive%20Observations%20From%20Captain%20C.html)
 
 **Section sources**
-- [INDEX.md:1-148](file://INDEX.md#L1-L148)
-- [leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
+- [INDEX.md:1-148](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
 
 ## Performance Considerations
 These are literary and archival artifacts, not executable systems, so performance has a different meaning here:
@@ -397,9 +397,9 @@ Common reading issues and their likely causes:
 | Uncertainty about whether C is the official interpreter | C’s voice is a specific observing position | Treat Captain C’s archive as one established perspective among others. |
 
 **Section sources**
-- [C Observes And Notes.md:1-53](file://Observations Of Observations - And Visitors/C Observes And Notes.md#L1-L53)
-- [Temporally Adequate Observation — Assorted Collection.md:1-90](file://Observations Of Observations - And Visitors/Temporally Adequate Observation — Assorted Collection.md#L1-L90)
-- [Archive Observations From Captain C.md:1-200](file://Retro Cairns - Layered Like An Onion/Archive Observations From Captain C.md#L1-L200)
+- [C Observes And Notes.md:1-53](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/C%20Observes%20And%20Notes.html)
+- [Temporally Adequate Observation — Assorted Collection.md:1-90](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/Temporally%20Adequate%20Observation%20%E2%80%94%20Assorted%20Collection.html)
+- [Archive Observations From Captain C.md:1-200](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Archive%20Observations%20From%20Captain%20C.html)
 
 ## Conclusion
 The **Observations Of Observations - And Visitors** folder is the archive’s mirror: it watches itself being watched. Its central task is not to prescribe how readers must proceed but to model how attention, timing, travel, and interpretation accumulate. When reading it, prefer evidence, perspective, and relationship over strict chronology. Treat visitor sketches as metaphysical instructions disguised as simple actions, treat collected conversations as recognition exercises, and treat Captain C’s archive observations as a complementary observing voice rather than the sole authority.
@@ -423,6 +423,6 @@ For most readers, the best path is to begin with the index and start page, notic
 - Visitor-related materials emphasize openness: people, AI, and other kinds of visitors may contribute without passing a test or conforming to a fixed kind of stone.
 
 **Section sources**
-- [INDEX.md:1-148](file://INDEX.md#L1-L148)
-- [Archive Observations From Captain C.md:1-200](file://Retro Cairns - Layered Like An Onion/Archive Observations From Captain C.md#L1-L200)
-- [leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
+- [INDEX.md:1-148](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [Archive Observations From Captain C.md:1-200](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Archive%20Observations%20From%20Captain%20C.html)
+- [leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)

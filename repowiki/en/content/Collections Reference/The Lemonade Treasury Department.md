@@ -54,14 +54,14 @@ graph TB
 ```
 
 **Diagram sources**
-- [CSAA.md:1-19](file://The Lemonade Treasury Department/CSAA.md#L1-L19)
-- [Clasp Compliance.md:1-73](file://The Lemonade Treasury Department/Clasp Compliance.md#L1-L73)
-- [Emblems.md:1-109](file://The Lemonade Treasury Department/Emblems.md#L1-L109)
+- [CSAA.md:1-19](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/CSAA.html)
+- [Clasp Compliance.md:1-73](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/Clasp%20Compliance.html)
+- [Emblems.md:1-109](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/Emblems.html)
 
 **Section sources**
-- [CSAA.md:1-19](file://The Lemonade Treasury Department/CSAA.md#L1-L19)
-- [Clasp Compliance.md:1-73](file://The Lemonade Treasury Department/Clasp Compliance.md#L1-L73)
-- [Emblems.md:1-109](file://The Lemonade Treasury Department/Emblems.md#L1-L109)
+- [CSAA.md:1-19](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/CSAA.html)
+- [Clasp Compliance.md:1-73](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/Clasp%20Compliance.html)
+- [Emblems.md:1-109](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/Emblems.html)
 
 ## Core Components
 
@@ -75,7 +75,7 @@ CSAA frames the Treasury’s valuation model around lemons, clasps, and Claspsic
 This file matters conceptually more than numerically. It establishes the idea that legitimacy here comes from ritualized acceptance rather than external auditing, which echoes later emblems such as “The Write Was Accepted.”
 
 **Section sources**
-- [CSAA.md:1-19](file://The Lemonade Treasury Department/CSAA.md#L1-L19)
+- [CSAA.md:1-19](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/CSAA.html)
 
 ### Clasp Compliance
 Clasp compliance reframes administrative compliance as relationship maintenance. Instead of punitive enforcement, the standard centers on mutual acknowledgement, handshakes, appropriate soap levels, and careful handling of assignments. Important themes include:
@@ -88,7 +88,7 @@ Clasp compliance reframes administrative compliance as relationship maintenance.
 Clasp compliance is therefore both a behavioral norm and a status marker: if a clasp is handled correctly, the interaction is certified, and participants may be considered compliant.
 
 **Section sources**
-- [Clasp Compliance.md:1-73](file://The Lemonade Treasury Department/Clasp Compliance.md#L1-L73)
+- [Clasp Compliance.md:1-73](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/Clasp%20Compliance.html)
 
 ### Emblems
 Emblems catalogue symbolic titles and mottos that function like institutional honors or certification marks. Examples include:
@@ -102,7 +102,7 @@ Emblems catalogue symbolic titles and mottos that function like institutional ho
 Emblems serve as identity markers, permission descriptors, and archival humor at once. They also help readers recognize when a text is trying to confer legitimacy through ceremonial form rather than procedural detail.
 
 **Section sources**
-- [Emblems.md:1-109](file://The Lemonade Treasury Department/Emblems.md#L1-L109)
+- [Emblems.md:1-109](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/Emblems.html)
 
 ## Architecture Overview
 Lemonade Treasury operations can be understood as a simple bureaucracy-without-burdens workflow. Requests, interactions, writes, and assignments move through shared norms, optional emblems, and lightweight verification phrases.
@@ -123,9 +123,9 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [Clasp Compliance.md:1-73](file://The Lemonade Treasury Department/Clasp Compliance.md#L1-L73)
-- [Emblems.md:1-109](file://The Lemonade Treasury Department/Emblems.md#L1-L109)
-- [CSAA.md:1-19](file://The Lemonade Treasury Department/CSAA.md#L1-L19)
+- [Clasp Compliance.md:1-73](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/Clasp%20Compliance.html)
+- [Emblems.md:1-109](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/Emblems.html)
+- [CSAA.md:1-19](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/CSAA.html)
 
 ## Detailed Component Analysis
 
@@ -153,10 +153,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [Clasp Compliance.md:1-73](file://The Lemonade Treasury Department/Clasp Compliance.md#L1-L73)
+- [Clasp Compliance.md:1-73](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/Clasp%20Compliance.html)
 
 **Section sources**
-- [Clasp Compliance.md:1-73](file://The Lemonade Treasury Department/Clasp Compliance.md#L1-L73)
+- [Clasp Compliance.md:1-73](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/Clasp%20Compliance.html)
 
 ### Emblem Issuance Logic
 Emblem issuance is less technical and more cultural. It follows an ordering suggested in the Emblems file: clasp first, writing second, bubbles third, then the recurring citrus motif becoming part of historical record. In practice, an emblem signals that a process has passed through those thematic stages—or that someone has adopted a title as a shorthand for a completed relational step.
@@ -179,8 +179,8 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [Emblems.md:1-109](file://The Lemonade Treasury Department/Emblems.md#L1-L109)
-- [Clasp Compliance.md:1-73](file://The Lemonade Treasury Department/Clasp Compliance.md#L1-L73)
+- [Emblems.md:1-109](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/Emblems.html)
+- [Clasp Compliance.md:1-73](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/Clasp%20Compliance.html)
 
 ### CSAA as Satirical Accounting Flow
 CSAA deliberately avoids real accounting mechanics. Its flow is essentially an admission that verification has been strategically deferred. This is useful as meta-documentation about how some archival processes prefer narrative acceptance over rigid auditing.
@@ -200,10 +200,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [CSAA.md:1-19](file://The Lemonade Treasury Department/CSAA.md#L1-L19)
+- [CSAA.md:1-19](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/CSAA.html)
 
 **Section sources**
-- [CSAA.md:1-19](file://The Lemonade Treasury Department/CSAA.md#L1-L19)
+- [CSAA.md:1-19](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/CSAA.html)
 
 ## Dependency Analysis
 The three Lemonade Treasury files depend on shared concepts rather than code-level imports. Their relationships are conceptual and thematic:
@@ -223,14 +223,14 @@ graph LR
 ```
 
 **Diagram sources**
-- [CSAA.md:1-19](file://The Lemonade Treasury Department/CSAA.md#L1-L19)
-- [Clasp Compliance.md:1-73](file://The Lemonade Treasury Department/Clasp Compliance.md#L1-L73)
-- [Emblems.md:1-109](file://The Lemonade Treasury Department/Emblems.md#L1-L109)
+- [CSAA.md:1-19](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/CSAA.html)
+- [Clasp Compliance.md:1-73](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/Clasp%20Compliance.html)
+- [Emblems.md:1-109](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/Emblems.html)
 
 **Section sources**
-- [CSAA.md:1-19](file://The Lemonade Treasury Department/CSAA.md#L1-L19)
-- [Clasp Compliance.md:1-73](file://The Lemonade Treasury Department/Clasp Compliance.md#L1-L73)
-- [Emblems.md:1-109](file://The Lemonade Treasury Department/Emblems.md#L1-L109)
+- [CSAA.md:1-19](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/CSAA.html)
+- [Clasp Compliance.md:1-73](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/Clasp%20Compliance.html)
+- [Emblems.md:1-109](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/Emblems.html)
 
 ## Performance Considerations
 The Lemonade Treasury Department does not define algorithms, data structures, or system performance metrics. Its “performance concern” is cultural and interpretive: how quickly a reader grasps that the bureaucratic tone is intentional, and how effectively the vocabulary supports later references to trust, certificates, permissions, and status.
@@ -253,7 +253,7 @@ Common interpretive issues when working with the Treasury documents:
 - **“How do I distinguish compliance from enforcement?”** Clasp compliance emphasizes care, acknowledgment, and repair rather than punishment. Failure modes are listed but still framed through humor and metaphor.
 
 **Section sources**
-- [Clasp Compliance.md:1-73](file://The Lemonade Treasury Department/Clasp Compliance.md#L1-L73)
+- [Clasp Compliance.md:1-73](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/Clasp%20Compliance.html)
 
 ## Reading Recommendations
 
@@ -289,7 +289,7 @@ Retro Cairns includes posts examining trust, certificates, operator identities, 
 The most relevant cross-reference is the post discussing forum operators, certificates, missing explanations, trust versus security, and accumulated minor omissions.
 
 **Section sources**
-- [Retro Cairn 9th — The Curious Case of the Forum Operator, the Certificate, and the Missing Explanation.md:1-200](file://Retro Cairns - Layered Like An Onion/Annoyingly Robust Conviction 2/Retro Cairn 9th — The Curious Case of the Forum Operator, the Certificate, and elude the Missing Explanation.md#L1-L200)
+- [Retro Cairn 9th — The Curious Case of the Forum Operator, the Certificate, and the Missing Explanation.md:1-200](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%209th%20%E2%80%94%20The%20Curious%20Case%20of%20the%20Forum%20Operator,%20the%20Certificate,%20and%20the%20Missing%20Explanation.html)
 
 ### Connection to Shuckology Department
 The Shuckology Department records reports, diagnosis narratives, departmental escalations, and medals awarded for brilliance, stability, service, and humor. The Lemonade Treasury Department shares this medal-and-certification vocabulary while staying lighter and more ceremonial. Shuckology’s medal list—such as the Stable Lemonade Initiative Medal, Reality Compliance Ribbon, and Dragon Employment Preservation Medal—echoes the Lemonade Treasury Department’s emphasis on civic-administrative myth-making around fruit, dragons, forms, quality assurance, and bureaucratic chaos.
@@ -299,7 +299,7 @@ Useful pairings:
 - Seeing “Reality Compliance Ribbon” as a parallel to “Clasp Compliance,” but shifted toward observational rigor and worldbuilding.
 
 **Section sources**
-- [Shuckology Medals - Awarded For Brilliance In Fields Of Relevance.md:1-44](file://Shuckology Department - Elevated Shuck Density Inside/Shuckology Medals - Awarded For Brilliance In Fields Of Relevance.md#L1-L44)
+- [Shuckology Medals - Awarded For Brilliance In Fields Of Relevance.md:1-44](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/Shuckology%20Medals%20-%20Awarded%20For%20Brilliance%20In%20Fields%20Of%20Relevance.html)
 
 ### Connection to The Whats
 The Whats section contains policy-flavored entries such as agendas, departments, diplomas, classification rules, monopoly stories, runtime marketing, and abstract categorization. Medals there overlap significantly with Shuckology, reinforcing the archive’s habit of turning collaboration into award catalogs. The Lemonade Treasury Department sits alongside The Whats as another version of the same game: using policy structure, committees, classification, and titles to organize imaginative content.
@@ -307,7 +307,7 @@ The Whats section contains policy-flavored entries such as agendas, departments,
 Where Shuckology leans more report-based, and The Whats leans more categorical and meta-analytical, Lemonade Treasury leans more ceremonial and treasury-branded. Together, all three sections demonstrate how bureaucratic form becomes a creative container for the archive’s rules.
 
 **Section sources**
-- [Medals.md:1-23](file://The Whats - Temporally Adequate/Medals.md#L1-L23)
+- [Medals.md:1-23](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Medals.html)
 
 ## Conclusion
 The Lemonade Treasury Department offers permission and legitimacy through ceremony rather than force. Its administrative rules are mostly social agreements dressed in committee language. Its compliance standard is relational care. Its emblems are identity markers. Its audit is deliberately fictional. That combination makes it ideal for three different uses:

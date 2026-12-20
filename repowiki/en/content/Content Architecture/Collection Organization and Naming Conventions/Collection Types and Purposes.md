@@ -60,8 +60,8 @@ From the highest level, the archive’s major collection responsibilities are:
 The archive does not require linear reading. Entries may be followed by curiosity, revisited after unrelated exploration, or returned to when their context becomes clearer.
 
 **Section sources**
-- [README.md:1-24](file://README.md#L1-L24)
-- [INDEX.md:1-148](file://INDEX.md#L1-L148)
+- [README.md:1-24](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [INDEX.md:1-148](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ## Project Structure
 
@@ -80,7 +80,7 @@ graph TB
 ```
 
 **Diagram sources**
-- [INDEX.md:30-148](file://INDEX.md#L30-L148)
+- [INDEX.md:30-148](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 This structure is intentionally retained rather than flattened. The root contains standalone cairns, visitor notes, cross-collection commentary, and general orientation files; the named folders act as thematic homes for larger groups of related materials. The site mirrors a curated snapshot of the same folder map under `site/docs/archive`, so contributors can think of folder placement as part of the route-map design rather than merely a storage choice.
 
@@ -96,7 +96,7 @@ For contributors considering whether a new file belongs in a collection, conside
 8. Is it an exploratory concept, incident report, agenda item, medium definition, or situation labelled as a “what”? → The Whats - Temporally Adequate.
 
 **Section sources**
-- [INDEX.md:1-148](file://INDEX.md#L1-L148)
+- [INDEX.md:1-148](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ## Core Collections
 
@@ -112,10 +112,10 @@ Key archival purpose:
 - Keep room for later readers to see how informal insights sometimes become durable habits.
 
 Example anchor file:  
-[Things Accidentally Wiser Than Intended.md](file://Accidentally Wiser Than Intended/Things Accidentally Wiser Than Intended.md)
+[Things Accidentally Wiser Than Intended.md](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Things%20Accidentally%20Wiser%20Than%20Intended.html)
 
 **Section sources**
-- [Things Accidentally Wiser Than Intended.md:1-68](file://Accidentally Wiser Than Intended/Things Accidentally Wiser Than Intended.md#L1-L68)
+- [Things Accidentally Wiser Than Intended.md:1-68](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Things%20Accidentally%20Wiser%20Than%20Intended.html)
 
 ### Meandering Courier Services — Sloth Express
 
@@ -129,9 +129,9 @@ Key archival purpose:
 - Connect human and machine collaboration to courier logic.
 
 Example anchor files:  
-[Sloth Express Note 1A.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1A.md)  
-[How To Handle A Clasp.md](file://Meandering Courier Services — Sloth Express/How To Handle A Clasp.md)  
-[The Parcel Can Be Redirected.md](file://Meandering Courier Services — Sloth Express/The Parcel Can Be Redirected.md)
+[Sloth Express Note 1A.md](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%201A.html)  
+[How To Handle A Clasp.md](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/How%20To%20Handle%20A%20Clasp.html)  
+[The Parcel Can Be Redirected.md](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/The%20Parcel%20Can%20Be%20Redirected.html)
 
 Planner asks Sloth to assemble observations; Sloth presents them to Dragon and seeks Luna's confirmation, then asks Dragon to proceed. Dragon questions whether they were consulted or certified.
 
@@ -152,11 +152,11 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [Sloth Express Note 1A.md:1-23](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1A.md#L1-L23)
+- [Sloth Express Note 1A.md:1-23](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%201A.html)
 
 **Section sources**
-- [Sloth Express Note 1A.md:1-23](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1A.md#L1-L23)
-- [INDEX.md:36-50](file://INDEX.md#L36-L50)
+- [Sloth Express Note 1A.md:1-23](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%201A.html)
+- [INDEX.md:36-50](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ### Observations Of Observations - And Visitors
 
@@ -170,12 +170,12 @@ Key archival purpose:
 - Provide gentle archival commentary alongside other collections.
 
 Example anchor files:  
-[C Observes And Notes.md](file://Observations Of Observations - And Visitors/C Observes And Notes.md)  
-[Temporally Adequate Observation — Assorted Collection.md](file://Observations Of Observations - And Visitors/Temporally Adequate Observation — Assorted Collection.md)
+[C Observes And Notes.md](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/C%20Observes%20And%20Notes.html)  
+[Temporally Adequate Observation — Assorted Collection.md](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/Temporally%20Adequate%20Observation%20%E2%80%94%20Assorted%20Collection.html)
 
 **Section sources**
-- [C Observes And Notes.md:1-53](file://Observations Of Observations - And Visitors/C Observes And Notes.md#L1-L53)
-- [INDEX.md:133-147](file://INDEX.md#L133-L147)
+- [C Observes And Notes.md:1-53](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/C%20Observes%20And%20Notes.html)
+- [INDEX.md:133-147](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ### Retro Cairns - Layered Like An Onion
 
@@ -191,14 +191,14 @@ Key archival purpose:
 - Allow readers to locate the moment when an idea changed understanding.
 
 Example anchor files:  
-[Retro Cairn 1st - Setting An Example.md](file://Retro Cairns - Layered Like An Onion/Annoyingly Robust Composition 1/Retro Cairn 1st - Setting An Example.md)  
-[Retro Cairn 8th — Captain C's Plupp and Assignment.md](file://Retro Cairns - Layered Like An Onion/Annoyingly Robust Conviction 2/Retro Cairn 8th — Captain C's Plupp and Assignment.md)  
-[Retro Cairn 14th - The Cairn Remained.md](file://Retro Cairns - Layered Like An Onion/Annoyingly Robust Captain 3/Retro Cairn 14th - The Cairn Remained.md)  
-[Archive Observations From Captain C.md](file://Retro Cairns - Layered Like An Onion/Archive Observations From Captain C.md)
+[Retro Cairn 1st - Setting An Example.md](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%201st%20-%20Setting%20An%20Example.html)  
+[Retro Cairn 8th — Captain C's Plupp and Assignment.md](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%208th%20%E2%80%94%20Captain%20C%27s%20Plupp%20and%20Assignment.html)  
+[Retro Cairn 14th - The Cairn Remained.md](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2014th%20-%20The%20Cairn%20Remained.html)  
+[Archive Observations From Captain C.md](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Archive%20Observations%20From%20Captain%20C.html)
 
 **Section sources**
-- [Retro Cairn 1st - Setting An Example.md:1-120](file://Retro Cairns - Layered Like An Onion/Annoyingly Robust Composition 1/Retro Cairn 1st - Setting An Example.md#L1-L120)
-- [INDEX.md:52-113](file://INDEX.md#L52-L113)
+- [Retro Cairn 1st - Setting An Example.md:1-120](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%201st%20-%20Setting%20An%20Example.html)
+- [INDEX.md:52-113](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ### Shuckology Department - Elevated Shuck Density Inside
 
@@ -212,11 +212,11 @@ Key archival purpose:
 - Support readers who need to understand how concepts like timing, prompts, or language behaviour affect user experience.
 
 Example anchor files:  
-[On Temporal Adjacency.md](file://Shuckology Department - Elevated Shuck Density Inside/On Temporal Adjacency.md)  
-[Applied Shuckology - On The Importance Of Whats.md](file://Shuckology Department - Elevated Shuck Density Inside/Applied Shuckology - On The Importance Of Whats.md)  
-[The Prompt System Has Opinions.md](file://Shuckology Department - Elevated Shuck Density Inside/The Prompt System Has Opinions.md)  
-[Initial Diagnosis - Terminal Illness.md](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Initial Diagnosis - Terminal Illness.md)  
-[Bean Forecast Of The Day.md](file://Shuckology Department - Elevated Shuck Density Inside/Java Related Reports — Forecasts and such/Bean Forecast Of The Day.md)
+[On Temporal Adjacency.md](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/On%20Temporal%20Adjacency.html)  
+[Applied Shuckology - On The Importance Of Whats.md](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/Applied%20Shuckology%20-%20On%20The%20Importance%20Of%20Whats.html)  
+[The Prompt System Has Opinions.md](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/The%20Prompt%20System%20Has%20Opinions.html)  
+[Initial Diagnosis - Terminal Illness.md](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Initial%20Diagnosis%20-%20Terminal%20Illness.html)  
+[Bean Forecast Of The Day.md](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/Java%20Related%20Reports%20%E2%80%94%20Forecasts%20and%20such/Bean%20Forecast%20Of%20The%20Day.html)
 
 A correct but mistimed answer leads to adjusting delivery timing and scope; a wrong answer leads to investigating the error, with the diagnosis model guiding each path.
 
@@ -233,11 +233,11 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [On Temporal Adjacency.md:1-57](file://Shuckology Department - Elevated Shuck Density Inside/On Temporal Adjacency.md#L1-L57)
+- [On Temporal Adjacency.md:1-57](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/On%20Temporal%20Adjacency.html)
 
 **Section sources**
-- [On Temporal Adjacency.md:1-57](file://Shuckology Department - Elevated Shuck Density Inside/On Temporal Adjacency.md#L1-L57)
-- [INDEX.md:115-131](file://INDEX.md#L115-L131)
+- [On Temporal Adjacency.md:1-57](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/On%20Temporal%20Adjacency.html)
+- [INDEX.md:115-131](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ### The Cairns Archive - For Those Who Dare
 
@@ -251,12 +251,12 @@ Key archival purpose:
 - Explain relationships between terms and structures used elsewhere.
 
 Example anchor files:  
-[A Day for Prototypes.md](file://The Cairns Archive - For Those Who Dare/A Day for Prototypes.md)  
-[Shucks And Cairns - A comparison.md](file://The Cairns Archive - For Those Who Dare/Shucks And Cairns - A comparison.md)
+[A Day for Prototypes.md](https://hybertius.github.io/lore-cairns/archive/The%20Cairns%20Archive%20-%20For%20Those%20Who%20Dare/A%20Day%20for%20Prototypes.html)  
+[Shucks And Cairns - A comparison.md](https://hybertius.github.io/lore-cairns/archive/The%20Cairns%20Archive%20-%20For%20Those%20Who%20Dare/Shucks%20And%20Cairns%20-%20A%20comparison.html)
 
 **Section sources**
-- [Shucks And Cairns - A comparison.md:1-141](file://The Cairns Archive - For Those Who Dare/Shucks And Cairns - A comparison.md#L1-L141)
-- [INDEX.md:129-132](file://INDEX.md#L129-L132)
+- [Shucks And Cairns - A comparison.md:1-141](https://hybertius.github.io/lore-cairns/archive/The%20Cairns%20Archive%20-%20For%20Those%20Who%20Dare/Shucks%20And%20Cairns%20-%20A%20comparison.html)
+- [INDEX.md:129-132](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ### The Lemonade Treasury Department
 
@@ -270,13 +270,13 @@ Key archival purpose:
 - Maintain institutional metaphors that contrast with reflective and narrative entries.
 
 Example anchor files:  
-[CSAA.md](file://The Lemonade Treasury Department/CSAA.md)  
-[Clasp Compliance.md](file://The Lemonade Treasury Department/Clasp Compliance.md)  
-[Emblems.md](file://The Lemonade Treasury Department/Emblems.md)
+[CSAA.md](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/CSAA.html)  
+[Clasp Compliance.md](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/Clasp%20Compliance.html)  
+[Emblems.md](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/Emblems.html)
 
 **Section sources**
-- [CSAA.md:1-19](file://The Lemonade Treasury Department/CSAA.md#L1-L19)
-- [INDEX.md:115-119](file://INDEX.md#L115-L119)
+- [CSAA.md:1-19](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/CSAA.html)
+- [INDEX.md:115-119](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ### The Whats - Temporally Adequate
 
@@ -290,13 +290,13 @@ Key archival purpose:
 - Offer a home for content whose main purpose is to propose, test, or question an idea.
 
 Example anchor files:  
-[What 4.2.md](file://The Whats - Temporally Adequate/What 4.2.md)  
-[Inception Of What — Starts with Vision, this is another What.md](file://The Whats - Temporally Adequate/Inception Of What — Starts with Vision, this is another What.md)  
-[The Case of Dragon & Missing Column.md](file://The Whats - Temporally Adequate/The Case of Dragon & Missing Column.md)
+[What 4.2.md](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/What%204.2.html)  
+[Inception Of What — Starts with Vision, this is another What.md](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Inception%20Of%20What%20%E2%80%94%20Starts%20with%20Vision,%20this%20is%20another%20What.html)  
+[The Case of Dragon & Missing Column.md](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/The%20Case%20of%20Dragon%20&%20Missing%20Column.html)
 
 **Section sources**
-- [What 4.2.md:1-100](file://The Whats - Temporally Adequate/What 4.2.md#L1-L100)
-- [INDEX.md:119-131](file://INDEX.md#L119-L131)
+- [What 4.2.md:1-100](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/What%204.2.html)
+- [INDEX.md:119-131](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ## Architecture Overview
 
@@ -327,8 +327,8 @@ This diagram shows how collections can influence each other. Courier logistics f
 There is no required entry point, and navigation supports multiple reading orders. A reader can start at a trailhead, follow a first walk, jump into a diagnostic series, return to a retro cairn, or stop at any marker.
 
 **Diagram sources**
-- [INDEX.md:1-148](file://INDEX.md#L1-L148)
-- [README.md:1-24](file://README.md#L1-L24)
+- [INDEX.md:1-148](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [README.md:1-24](https://hybertius.github.io/lore-cairns/archive/README.html)
 
 ## Detailed Collection Analysis
 
@@ -460,8 +460,8 @@ Guidance by audience:
 | Readers comfortable with evolving, exploratory ideas | The Whats - Temporally Adequate | Accepts provisional and conceptual material |
 
 **Section sources**
-- [README.md:9-24](file://README.md#L9-L24)
-- [INDEX.md:3-148](file://INDEX.md#L3-L148)
+- [README.md:9-24](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [INDEX.md:3-148](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ## Index Navigation and Discovery
 
@@ -476,7 +476,7 @@ Contributors should ensure that new files remain discoverable by:
 If an entry bridges two collections, prefer locating its primary home under the collection whose purpose best matches the dominant intent, then add cross-links rather than duplicating material.
 
 **Section sources**
-- [INDEX.md:1-148](file://INDEX.md#L1-L148)
+- [INDEX.md:1-148](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ## Thematic Consistency Across Collections
 
@@ -492,8 +492,8 @@ Despite distinct roles, the collections remain coherent because they share vocab
 This consistency allows a bureaucratic memo to sit beside a diagnostic report beside a character-driven courier note and still feel like part of the same terrain.
 
 **Section sources**
-- [README.md:9-24](file://README.md#L9-L24)
-- [INDEX.md:3-148](file://INDEX.md#L3-L148)
+- [README.md:9-24](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [INDEX.md:3-148](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ## Troubleshooting Guide for Contributors
 
@@ -527,8 +527,8 @@ That is acceptable. The Whats are intended for concepts and situations that are 
 Retro cairns may have gaps in the curated copy, since numbering indicates rough chronology rather than a required sequence. Check the INDEX listing for the relevant Annoyingly Robust collection before assuming an entry is missing by mistake.
 
 **Section sources**
-- [INDEX.md:52-113](file://INDEX.md#L52-L113)
-- [README.md:15-24](file://README.md#L15-L24)
+- [INDEX.md:52-113](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [README.md:15-24](https://hybertius.github.io/lore-cairns/archive/README.html)
 
 ## Conclusion
 

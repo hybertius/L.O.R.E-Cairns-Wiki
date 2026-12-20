@@ -27,8 +27,8 @@ The cairns are not a textbook with a single required route. They are a curated r
 The site renders these Markdown files into a small browsing experience, but the archive itself remains the source of truth. Relative links, long folder names, and descriptive titles support exploration rather than prescribing where you should go next.
 
 **Section sources**
-- [README.md:1-24](file://README.md#L1-L24)
-- [site/README.md:1-12](file://site/README.md#L1-L12)
+- [README.md:1-24](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [site/README.md:1-12](https://github.com/hybertius/lore-cairns/blob/main/site/README.md#L1-L12)
 
 ## Folder Naming as an Invitation, Not a File Path
 
@@ -44,9 +44,9 @@ Folder names such as `Retro Cairns - Layered Like An Onion`, `Meandering Courier
 This approach treats folders as part of the map rather than merely organizational containers. It also reflects the project’s archival philosophy: older notes are retained with their original character, even when they look unusual by conventional developer standards.
 
 **Section sources**
-- [README.md:1-24](file://README.md#L1-L24)
-- [INDEX.md:1-6](file://INDEX.md#L1-L6)
-- [Start Here.md:1-20](file://Start%20Here.md#L1-L20)
+- [README.md:1-24](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [INDEX.md:1-6](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [Start Here.md:1-20](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
 
 ## Long Descriptive Names and Discoverability
 
@@ -99,12 +99,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [INDEX.md:50-102](file://INDEX.md#L50-L102)
-- [INDEX.md:104-129](file://INDEX.md#L104-L129)
+- [INDEX.md:50-102](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [INDEX.md:104-129](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 **Section sources**
-- [INDEX.md:50-102](file://INDEX.md#L50-L102)
-- [INDEX.md:104-148](file://INDEX.md#L104-L148)
+- [INDEX.md:50-102](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [INDEX.md:104-148](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ## Cairns as Trail Markers, Not Tree Nodes
 
@@ -145,8 +145,8 @@ graph TB
 [No diagram sources needed since this diagram shows conceptual navigation behavior rather than mapping to specific source nodes]
 
 **Section sources**
-- [README.md:1-24](file://README.md#L1-L24)
-- [Start Here.md:9-25](file://Start%20Here.md#L9-L25)
+- [README.md:1-24](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [Start Here.md:9-25](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
 
 ## The INDEX as Curated Map, Not Reading Order
 
@@ -194,10 +194,10 @@ flowchart TD
 [No diagram sources needed since this diagram shows conceptual decision-making rather than code or file structure]
 
 **Section sources**
-- [INDEX.md:1-6](file://INDEX.md#L1-L6)
-- [INDEX.md:30-49](file://INDEX.md#L30-L49)
-- [INDEX.md:50-77](file://INDEX.md#L50-L77)
-- [Start Here.md:9-25](file://Start%20Here.md#L9-L25)
+- [INDEX.md:1-6](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [INDEX.md:30-49](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [INDEX.md:50-77](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [Start Here.md:9-25](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
 
 ## Cross-Referencing Between Related Cairns
 
@@ -245,9 +245,9 @@ graph LR
 ```
 
 **Diagram sources**
-- [INDEX.md:30-71](file://INDEX.md#L30-L71)
-- [INDEX.md:112-129](file://INDEX.md#L112-L129)
-- [Start Here.md:25-36](file://Start%20Here.md#L25-L36)
+- [INDEX.md:30-71](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [INDEX.md:112-129](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [Start Here.md:25-36](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
 
 ### Concrete Guidance
 
@@ -259,10 +259,10 @@ graph LR
 6. Keep folder names readable enough that a broken link reveals what was intended.
 
 **Section sources**
-- [INDEX.md:30-71](file://INDEX.md#L30-L71)
-- [INDEX.md:112-129](file://INDEX.md#L112-L129)
-- [Start Here.md:25-36](file://Start%20Here.md#L25-L36)
-- [site/.vitepress/config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
+- [INDEX.md:30-71](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [INDEX.md:112-129](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [Start Here.md:25-36](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
+- [site/.vitepress/config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
 
 ## Guidelines for Naming New Cairns
 
@@ -313,9 +313,9 @@ Consistency helps readers navigate faster. Character ensures the archive does no
 This is not inconsistency; it is layered history.
 
 **Section sources**
-- [INDEX.md:50-77](file://INDEX.md#L50-L77)
-- [INDEX.md:30-49](file://INDEX.md#L30-L49)
-- [README.md:1-24](file://README.md#L1-L24)
+- [INDEX.md:50-77](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [INDEX.md:30-49](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [README.md:1-24](https://hybertius.github.io/lore-cairns/archive/README.html)
 
 ## When the Folder Structure Helps and When It Does Not Control You
 
@@ -352,8 +352,8 @@ flowchart TD
 [No diagram sources needed since this diagram expresses process rather than mapping to source files]
 
 **Section sources**
-- [README.md:19-24](file://README.md#L19-L24)
-- [site/README.md:1-12](file://site/README.md#L1-L12)
+- [README.md:19-24](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [site/README.md:1-12](https://github.com/hybertius/lore-cairns/blob/main/site/README.md#L1-L12)
 
 ## Practical Quick Reference
 
@@ -418,9 +418,9 @@ If directories become too granular:
 The archive contains personal visitor cairns, bureaucratic memos, technical reflections, and collaborative story arcs. The correct resolution is not to standardize them into bland names, but to document their differences and link them according to thematic relevance.
 
 **Section sources**
-- [site/.vitepress/config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
-- [README.md:1-24](file://README.md#L1-L24)
-- [Start Here.md:9-25](file://Start%20Here.md#L9-L25)
+- [site/.vitepress/config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
+- [README.md:1-24](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [Start Here.md:9-25](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
 
 ## Conclusion
 
@@ -429,6 +429,6 @@ The naming conventions and navigation patterns in this archive are deliberate. L
 When adding new cairns, prioritize discoverability, natural language, consistency with existing patterns, and the character of individual entries. Keep folder structure helpful but loose enough to support wandering, because the archive’s greatest strength is that readers can follow interests across time, themes, and voices without being forced onto a single path.
 
 **Section sources**
-- [README.md:1-24](file://README.md#L1-L24)
-- [INDEX.md:1-6](file://INDEX.md#L1-L6)
-- [Start Here.md:9-25](file://Start%20Here.md#L9-L25)
+- [README.md:1-24](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [INDEX.md:1-6](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [Start Here.md:9-25](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)

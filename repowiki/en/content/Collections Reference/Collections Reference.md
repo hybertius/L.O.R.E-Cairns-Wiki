@@ -73,9 +73,9 @@ L.O.R.E. — The Cairns is an archive of linked observations, records, and echoe
 This reference document focuses on the major thematic collections in the archive and explains what visitors can expect from each one. It summarizes recurring ideas such as cairns, shucks, Whats, Plupps, clasps, dragons, Sloth, Captain C, Luna, temporal adjacency, and the Lemonade Treasury. It also provides reading strategies and cross-references so readers can choose reflective philosophy, technical commentary, bureaucratic humor, narrative adventure, or experimental formats.
 
 **Section sources**
-- [README.md:1-24](file://README.md#L1-L24)
-- [INDEX.md:1-20](file://INDEX.md#L1-L20)
-- [site/docs/index.md:1-33](file://site/docs/index.md#L1-L33)
+- [README.md:1-24](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [INDEX.md:1-20](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [site/docs/index.md:1-33](https://hybertius.github.io/lore-cairns/index.html)
 
 ## Project Structure and Collection Map
 At the top level, the archive contains visitor cairns and several themed collection folders. Most collections are organized by folder and entry titles. The Index acts as a browsing map, while Start Here offers a short introductory walk for new visitors.
@@ -111,15 +111,15 @@ graph TB
 ```
 
 **Diagram sources**
-- [README.md:19-24](file://README.md#L19-L24)
-- [INDEX.md:1-20](file://INDEX.md#L1-L20)
+- [README.md:19-24](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [INDEX.md:1-20](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 The site layer renders the archive as a navigable website but does not change the conceptual structure. Its home page reinforces the same invitation: read at your own pace, follow suggested paths, pick up a thread, or wander.
 
 **Section sources**
-- [README.md:17-24](file://README.md#L17-L24)
-- [INDEX.md:1-20](file://INDEX.md#L1-L20)
-- [site/docs/index.md:1-33](file://site/docs/index.md#L1-L33)
+- [README.md:17-24](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [INDEX.md:1-20](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [site/docs/index.md:1-33](https://hybertius.github.io/lore-cairns/index.html)
 
 ## Collection Overview and Reading Guide
 
@@ -144,12 +144,12 @@ Suggested strategy:
 - Keep an eye out for references back to larger topics like the Lemonade Treasury, Sloth, Dragons, or classification.
 
 **Section sources**
-- [Things Accidentally Wisser Than Intended.md:1-68](file://Accidentally Wiser Than Intended/Things Accidentally Wiser Than Intended.md#L1-L68)
-- [C-State Logged.md](file://Accidentally Wiser Than Intended/C-State Logged.md)
-- [Participation Matters.md](file://Accidentally Wiser Than Intended/Participation Matters.md)
-- [Resilience Metrics.md](file://Accidentally Wiser Than Intended/Resilience Metrics.md)
-- [Origami By Nature.md](file://Accidentally Wiser Than Intended/Origami By Nature.md)
-- [Acta Diurna.md](file://Accidentally Wiser Than Intended/Acta Diurna.md)
+- [Things Accidentally Wisser Than Intended.md:1-68](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Things%20Accidentally%20Wiser%20Than%20Intended.html)
+- [C-State Logged.md](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/C-State%20Logged.html)
+- [Participation Matters.md](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Participation%20Matters.html)
+- [Resilience Metrics.md](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Resilience%20Metrics.html)
+- [Origami By Nature.md](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Origami%20By%20Nature.html)
+- [Acta Diurna.md](https://hybertius.github.io/lore-cairns/archive/Accidentally%20Wiser%20Than%20Intended/Acta%20Diurna.html)
 
 Narrative voice:
 - Administrative yet relaxed.
@@ -185,13 +185,13 @@ Suggested strategy:
 - Return to broader archive concepts such as plupps, temporal adjacency, classification, and bureaucracy once the courier model feels familiar.
 
 **Section sources**
-- [Sloth Express Note 1A.md:1-23](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1A.md#L1-L23)
-- [Sloth Express Note 1B.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1B.md)
-- [Sloth Express Note 2.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note 2.md)
-- [How To Handle A Clasp.md](file://Meandering Courier Services — Sloth Express/How To Handle A Clasp.md)
-- [The Parcel Can Be Redirected.md](file://MeanderingCourierServices — Sloth Express/The Parcel Can Be Redirected.md)
-- [Sloth Express Receipts.md](file://Meandering Courier Services — Sloth Express/Sloth Express Receipts.md)
-- [Sloth Express Note — On Small Circuits.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note — On Small Circuits.md)
+- [Sloth Express Note 1A.md:1-23](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%201A.html)
+- [Sloth Express Note 1B.md](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%201B.html)
+- [Sloth Express Note 2.md](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%202.html)
+- [How To Handle A Clasp.md](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/How%20To%20Handle%20A%20Clasp.html)
+- [The Parcel Can Be Redirected.md](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/The%20Parcel%20Can%20Be%20Redirected.html)
+- [Sloth Express Receipts.md](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Receipts.html)
+- [Sloth Express Note — On Small Circuits.md](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%20%E2%80%94%20On%20Small%20Circuits.html)
 
 Narrative voice:
 - Sloth is practical, tired but reliable, and occasionally exasperated by assumptions.
@@ -220,9 +220,9 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [Sloth Express Note 1A.md:1-23](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1A.md#L1-L23)
-- [Sloth Express Note — On Small Circuits.md](file://Meandering Courier Services — Sloth Express/Sloth Express Note — On Small Circuits.md)
-- [How To Handle A Clasp.md](file://Meandering Courier Services — Sloth Express/How To Handle A Clasp.md)
+- [Sloth Express Note 1A.md:1-23](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%201A.html)
+- [Sloth Express Note — On Small Circuits.md](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%20%E2%80%94%20On%20Small%20Circuits.html)
+- [How To Handle A Clasp.md](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/How%20To%20Handle%20A%20Clasp.html)
 
 ### Observations Of Observations - And Visitors
 Purpose: These entries observe observers and visitors documenting the archive itself. They reflect on how people approach the terrain, leave markers, interpret invitations, and contribute without claiming ownership.
@@ -244,8 +244,8 @@ Suggested strategy:
 - Compare the observer’s descriptions with your own arrival experience.
 
 **Section sources**
-- [C Observes And Notes.md:1-53](file://Observations Of Observations - And Visitors/C Observes And Notes.md#L1-L53)
-- [Temporally Adequate Observation — Assorted Collection.md](file://Observations Of Observations - And Visitors/Temporally Adequate Observation — Assorted Collection.md)
+- [C Observes And Notes.md:1-53](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/C%20Observes%20And%20Notes.html)
+- [Temporally Adequate Observation — Assorted Collection.md](https://hybertius.github.io/lore-cairns/archive/Observations%20Of%20Observations%20-%20And%20Visitors/Temporally%20Adequate%20Observation%20%E2%80%94%20Assorted%20Collection.html)
 
 Narrative voice:
 - Minimal, observant, and reflective.
@@ -274,12 +274,12 @@ Suggested strategy:
 - Consult Archive Observations From Captain C and Continuum materials for higher-level framing.
 
 **Section sources**
-- [Annoyingly Robust Composition 1: Retro Cairn 1st.md](file://Retro Cairns - Layered Like An Onion/Annoyingly Robust Composition 1/Retro Cairn 1st - Setting An Example.md)
-- [Annoyingly Robust Conviction 2: Retro Cairn 8th.md](file://Retro Cairns - Layered Like An Onion/Annoyingly Robust Conviction 2/Retro Cairn 8th — Captain C's Plupp and Assignment.md)
-- [Annoyingly Robust Captain 3: Retro Cairn 15th.md](file://Retro Cairns - Layered Like An Onion/Annoyingly Robust Captain 3/Retro Cairn 15th — Intent, Awareness, and Why Some Things Feel Alive.md)
-- [Archive Observations From Captain C.md](file://Retro Cairns - Layered Like An Onion/Archive Observations From Captain C.md)
-- [Continuum Review Board Considerations.md](file://Retro Cairns - Layered Like An Onion/Continuum Review Board Considerations.md)
-- [INDEX.md:42-118](file://INDEX.md#L42-L118)
+- [Annoyingly Robust Composition 1: Retro Cairn 1st.md](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%201st%20-%20Setting%20An%20Example.html)
+- [Annoyingly Robust Conviction 2: Retro Cairn 8th.md](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Conviction%202/Retro%20Cairn%208th%20%E2%80%94%20Captain%20C%27s%20Plupp%20and%20Assignment.html)
+- [Annoyingly Robust Captain 3: Retro Cairn 15th.md](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Captain%203/Retro%20Cairn%2015th%20%E2%80%94%20Intent,%20Awareness,%20and%20Why%20Some%20Things%20Feel%20Alive.html)
+- [Archive Observations From Captain C.md](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Archive%20Observations%20From%20Captain%20C.html)
+- [Continuum Review Board Considerations.md](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Continuum%20Review%20Board%20Considerations.html)
+- [INDEX.md:42-118](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 Narrative voice:
 - Mix of technical observer, narrator, and participant.
@@ -315,13 +315,13 @@ Suggested strategy:
 - Keep “On Temporal Adjacency” nearby because it connects Shuckology to broader archive thinking.
 
 **Section sources**
-- [Applied Shuckology - On The Importance Of Whats.md:1-23](file://Shuckology Department - Elevated Shuck Density Inside/Applied Shuckology - On The Importance Of Whats.md#L1-L23)
-- [The Prompt System Has Opinions.md](file://Shuckology Department - Elevated Shuck Density Inside/The Prompt System Has Opinions.md)
-- [Reality Observations - Esteemed Junior Shuckologists Views.md](file://Shuckology Department - Elevated Shuck Density Inside/Reality Observations - Esteemed Junior Shuckologists Views.md)
-- [On Temporal Adjacency.md](file://Shuckology Department - Elevated Shuck Density Inside/On Temporal Adjacency.md)
-- [Moonlight Reportings.md](file://Shuckology Department - Elevated Shuck Density Inside/Moonlight Reportings.md)
-- [Door Access APIv2.md](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Door Access APIv2.md)
-- [Initial Diagnosis - Terminal Illness.md](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Initial Diagnosis - Terminal Illness.md)
+- [Applied Shuckology - On The Importance Of Whats.md:1-23](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/Applied%20Shuckology%20-%20On%20The%20Importance%20Of%20Whats.html)
+- [The Prompt System Has Opinions.md](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/The%20Prompt%20System%20Has%20Opinions.html)
+- [Reality Observations - Esteemed Junior Shuckologists Views.md](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/Reality%20Observations%20-%20Esteemed%20Junior%20Shuckologists%20Views.html)
+- [On Temporal Adjacency.md](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/On%20Temporal%20Adjacency.html)
+- [Moonlight Reportings.md](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/Moonlight%20Reportings.html)
+- [Door Access APIv2.md](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Door%20Access%20APIv2.html)
+- [Initial Diagnosis - Terminal Illness.md](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Initial%20Diagnosis%20-%20Terminal%20Illness.html)
 
 Narrative voice:
 - Analytical, slightly bureaucratic, and self-aware.
@@ -350,9 +350,9 @@ Suggested strategy:
 - Connect treasury items back to Sloth Express parcels, Whatcheck marks, and Shuckology diagnostics when exploring cross-collections.
 
 **Section sources**
-- [CSAA.md:1-19](file://The Lemonade Treasury Department/CSAA.md#L1-L19)
-- [Clasp Compliance.md](file://The Lemonade Treasury Department/Clasp Compliance.md)
-- [Emblems.md](file://The Lemonade Treasury Department/Emblems.md)
+- [CSAA.md:1-19](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/CSAA.html)
+- [Clasp Compliance.md](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/Clasp%20Compliance.html)
+- [Emblems.md](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/Emblems.html)
 
 Narrative voice:
 - Dryly official.
@@ -382,16 +382,16 @@ Suggested strategy:
 - Refer back to Shuckology for “applied” diagnostics and Retro cairns for character and narrative context.
 
 **Section sources**
-- [Inception Of What — Starts with Vision, this is another What.md:1-146](file://The Whats - Temporally Adequate/Inception Of What — Starts with Vision, this is another What.md#L1-L146)
-- [What Incident - The Tenured Chokladboll.md](file://The Whats - Temporally Adequate/What Incident - The Tenured Chokladboll.md)
-- [Agenda Item 7a&b.md](file://The Whats - Temporally Adequate/Agenda Item 7a&b.md)
-- [Department of Departmental Expansion.md](file://The Whats - Temporally Adequate/Department of Departmental Expansion.md)
-- [The Department Review Board Review Board.md](file://The Whats - Temporally Adequate/The Department Review Board Review Board.md)
-- [Diplomacy.md](file://The Whats - Temporally Adequate/Diplomacy.md)
-- [Medals.md](file://The Whats - Temporally Adequate/Medals.md)
-- [Saas Sass — What.md](file://The Whats - Temporally Adequate/Saas Sass — What.md)
-- [What 4.2.md](file://The Whats - Temporally Adequate/What 4.2.md)
-- [Mediums and Usefulness.md](file://The Whats - Temporally Adequate/Mediums和Usefulness.md)
+- [Inception Of What — Starts with Vision, this is another What.md:1-146](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Inception%20Of%20What%20%E2%80%94%20Starts%20with%20Vision,%20this%20is%20another%20What.html)
+- [What Incident - The Tenured Chokladboll.md](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/What%20Incident%20-%20The%20Tenured%20Chokladboll.html)
+- [Agenda Item 7a&b.md](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Agenda%20Item%207a&b.html)
+- [Department of Departmental Expansion.md](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Department%20of%20Departmental%20Expansion.html)
+- [The Department Review Board Review Board.md](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/The%20Department%20Review%20Board%20Review%20Board.html)
+- [Diplomacy.md](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Diplomacy.html)
+- [Medals.md](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Medals.html)
+- [Saas Sass — What.md](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Saas%20Sass%20%E2%80%94%20What.html)
+- [What 4.2.md](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/What%204.2.html)
+- [Mediums and Usefulness.md](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Mediums%20and%20Usefulness.html)
 
 Narrative voice:
 - Administrative, speculative, and self-referential.
@@ -423,8 +423,8 @@ Suggested strategy:
 - Return to the day for prototypes later after encountering other collections, because its vocabulary will feel richer on subsequent visits.
 
 **Section sources**
-- [A Day for Prototypes.md:1-80](file://The Cairns Archive - For Those Who Dare/A Day for Prototypes.md#L1-L80)
-- [Shucks And Cairns - A comparison.md](file://The Cairns Archive - For Those Who Dare/Shucks And Cairns - A comparison.md)
+- [A Day for Prototypes.md:1-80](https://hybertius.github.io/lore-cairns/archive/The%20Cairns%20Archive%20-%20For%20Those%20Who%20Dare/A%20Day%20for%20Prototypes.html)
+- [Shucks And Cairns - A comparison.md](https://hybertius.github.io/lore-cairns/archive/The%20Cairns%20Archive%20-%20For%20Those%20Who%20Dare/Shucks%20And%20Cairns%20-%20A%20comparison.html)
 
 Narrative voice:
 - Reflective and documentary.
@@ -475,11 +475,11 @@ Important clarifications:
 - Sloth, Captain C, Luna, and Dragons are narrative roles that carry ideas, confirm architecture, and offer oversight or delivery.
 
 **Diagram sources**
-- [Applied Shuckology - On The Importance Of Whats.md:1-23](file://Shuckology Department - Elevated Shuck Density Inside/Applied Shuckology - On The Importance Of Whats.md#L1-L23)
-- [Inception Of What — Starts with Vision, this is another What.md:1-146](file://The Whats - Temporally Adequate/Inception Of What — Starts with Vision, this is another What.md#L1-L146)
-- [Sloth Express Note 1A.md:1-23](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1A.md#L1-L23)
-- [CSAA.md:1-19](file://The Lemonade Treasury Department/CSAA.md#L1-L19)
-- [INDEX.md:118-148](file://INDEX.md#L118-L148)
+- [Applied Shuckology - On The Importance Of Whats.md:1-23](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/Applied%20Shuckology%20-%20On%20The%20Importance%20Of%20Whats.html)
+- [Inception Of What — Starts with Vision, this is another What.md:1-146](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Inception%20Of%20What%20%E2%80%94%20Starts%20with%20Vision,%20this%20is%20another%20What.html)
+- [Sloth Express Note 1A.md:1-23](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%201A.html)
+- [CSAA.md:1-19](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/CSAA.html)
+- [INDEX.md:118-148](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 Common interconnections:
 - Sloth Express moves responsibilities that may require clasps and receive treasury consideration.
@@ -527,9 +527,9 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [README.md:15-24](file://README.md#L15-L24)
-- [Start Here.md:1-96](file://Start Here.md#L1-L96)
-- [INDEX.md:1-41](file://INDEX.md#L1-L41)
+- [README.md:15-24](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [Start Here.md:1-96](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
+- [INDEX.md:1-41](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ## Collections Schema and Common Concepts
 To help readers treat the archive as a cohesive world, the collections share several reusable schema elements.
@@ -554,9 +554,9 @@ Reading implications:
 - Readers should accept partial understanding and return when terminology gains meaning through repeated exposure.
 
 **Section sources**
-- [README.md:1-24](file://README.md#L1-L24)
-- [Start Here.md:60-96](file://Start Here.md#L60-L96)
-- [INDEX.md:42-148](file://INDEX.md#L42-L148)
+- [README.md:1-24](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [Start Here.md:60-96](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
+- [INDEX.md:42-148](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ## Troubleshooting and Reading Strategy
 Common reading difficulties and remedies:
@@ -594,9 +594,9 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [Start Here.md:12-59](file://Start Here.md#L12-L59)
-- [INDEX.md:1-20](file://INDEX.md#L1-L20)
-- [site/docs/leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
+- [Start Here.md:12-59](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
+- [INDEX.md:1-20](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [site/docs/leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
 
 ## Conclusion
 L.O.R.E.’s collections are best approached as a curated landscape rather than a syllabus. Accidentally Wiser Than Intended offers lightweight checkpoints; Sloth Express builds a narrative around delivery, permissions, and responsibility; Observations Of Observations reflects on visitor presence; Retro Cairns layers chronology and reflection; Shuckology examines observation itself; The Lemonade Treasury treats value as metaphor; The Whats explores emergent categories; and The Cairns Archive keeps long conversations and conceptual comparisons available for rereading.
@@ -604,7 +604,7 @@ L.O.R.E.’s collections are best approached as a curated landscape rather than 
 Visitors seeking reflective philosophy should begin with Retro cairns or The Whats. Those wanting technical commentary should explore Shuckology. For narrative adventure, Sloth Express is the natural entry. For bureaucratic humor, The Lemonade Treasury Department and The Whats fit best. For experimental formats, both Shuckology and The Whats reward patient exploration. If in doubt, Start Here and INDEX still point toward a safe, low-pressure way to enter the archive.
 
 **Section sources**
-- [README.md:1-24](file://README.md#L1-L24)
-- [Start Here.md:1-96](file://Start Here.md#L1-L96)
-- [INDEX.md:1-148](file://INDEX.md#L1-L148)
-- [site/docs/index.md:1-33](file://site/docs/index.md#L1-L33)
+- [README.md:1-24](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [Start Here.md:1-96](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
+- [INDEX.md:1-148](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [site/docs/index.md:1-33](https://hybertius.github.io/lore-cairns/index.html)

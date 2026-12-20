@@ -30,8 +30,8 @@ This document explains how visitors submit a “stone” through the “Leave a 
 The page itself introduces the visitor-friendly context and embeds the interactive form component. From there, the component manages user input, permission confirmations, submission state, and messaging to the external private-review endpoint that receives submissions when it is configured.
 
 **Section sources**
-- [leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
 
 ## Project Structure
 The visitor submission flow lives inside the VitePress site under `site`. Two files are central to this feature:
@@ -52,15 +52,15 @@ graph TB
 ```
 
 **Diagram sources**
-- [config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
-- [leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
+- [leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
 
 **Section sources**
-- [config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
-- [leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
-- [index.ts:1-4](file://site/.vitepress/theme/index.ts#L1-L4)
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
+- [leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
+- [index.ts:1-4](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/index.ts#L1-L4)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
 
 ## Core Components
 The “Leave a Stone” feature has two primary responsibilities:
@@ -75,10 +75,10 @@ The “Leave a Stone” feature has two primary responsibilities:
 A visitor begins at the page, fills out the form, confirms they understand the private-review workflow, optionally grants publication authorization, and clicks the submit button. If everything is valid, the browser posts a JSON body to the configured endpoint. Success or failure updates the visible status message and resets fields when accepted.
 
 **Section sources**
-- [leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
-- [config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
-- [index.ts:1-4](file://site/.vitepress/theme/index.ts#L1-L4)
+- [leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
+- [index.ts:1-4](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/index.ts#L1-L4)
 
 ## Architecture Overview
 The submission architecture is intentionally lightweight. There is no backend service running in this repository; instead, the VitePress site acts as a controlled client interface that sends structured submission data to an external endpoint. That endpoint may be operated directly by maintainers or implemented through a third-party collection service such as Formspree.
@@ -106,8 +106,8 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
 
 ## Detailed Component Analysis
 
@@ -141,10 +141,10 @@ classDiagram
 ```
 
 **Diagram sources**
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
 
 **Section sources**
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
 
 ### Data Flow from Visitor Input to Endpoint
 The data flow follows a simple linear pipeline:
@@ -171,7 +171,7 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
 
 ## Post-Submission and Review Process
 After the browser posts the stone, one of three things happens according to the current implementation:
@@ -191,7 +191,7 @@ After the browser posts the stone, one of three things happens according to the 
 Important: this client-side logic does not implement maintainer review, acceptance, rejection, revision requests, or author notifications. Those post-submission decisions live with whoever operates or hosts the endpoint.
 
 **Section sources**
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
 
 ## Stones Versus Cairns
 | Attribute | Stone | Cairn |
@@ -205,8 +205,8 @@ Important: this client-side logic does not implement maintainer review, acceptan
 The form explicitly communicates that submissions go to private review, not automatic publication. When accepted, cairns are “added by hand,” which distinguishes curated archival content from proposed visitor stones.
 
 **Section sources**
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
-- [leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
 
 ## Form Fields and Validation Rules
 
@@ -248,10 +248,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
 
 **Section sources**
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
 
 ## State Management and User Feedback
 
@@ -284,10 +284,10 @@ stateDiagram-v2
 ```
 
 **Diagram sources**
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
 
 **Section sources**
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
 
 ## Privacy and Contributor Agreements
 The form treats the submission as confidential until otherwise decided. Contributors should:
@@ -301,8 +301,8 @@ The form treats the submission as confidential until otherwise decided. Contribu
 The page explicitly warns against including sensitive information and points readers to Formspree’s privacy policy when Formspree is involved. It also clarifies that nothing is published unless accepted and manually added.
 
 **Section sources**
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
-- [leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
 
 ## Troubleshooting Guide
 
@@ -312,7 +312,7 @@ The page explicitly warns against including sensitive information and points rea
 - **Action for visitor:** Wait until the endpoint is configured by site operators, then try again.
 
 **Section sources**
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
 
 ### Symptom: The submit button stays disabled even though text was entered
 - **Possible causes:**
@@ -322,7 +322,7 @@ The page explicitly warns against including sensitive information and points rea
 - **Resolution:** Check the private-review consent box and ensure body text is not blank.
 
 **Section sources**
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
 
 ### Symptom: “The stone could not be delivered.”
 - **Cause:** The endpoint returned a non-successful HTTP response or the request threw an error.
@@ -330,14 +330,14 @@ The page explicitly warns against including sensitive information and points rea
 - **Resolution:** Try again later. Do not assume the submission succeeded. Contact site maintainers if the problem persists.
 
 **Section sources**
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
 
 ### Symptom: Network error, CORS error, or fetch failure
 - **Likely cause:** The external endpoint is unreachable, misconfigured, or returning unexpected responses.
 - **Notes:** The component uses `fetch`, modern JSON headers, and expects a JSON-compatible endpoint behavior. If a traditional email-only Formspree integration is used instead, its deployment must match what the component expects; otherwise delivery may fail.
 
 **Section sources**
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
 
 ## Browser Compatibility Considerations
 The form relies on standard browser APIs and Vue tooling:
@@ -350,7 +350,7 @@ The form relies on standard browser APIs and Vue tooling:
 If visitors see broken input handling or submit buttons, verify that they are using a reasonably modern browser. Problems may indicate missing browser support for modern modules or network-related failures rather than an issue with the form layout alone.
 
 **Section sources**
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
 
 ## Formspree or External Submission Endpoint
 The endpoint is sourced from the frontend build environment variable named `VITE_STONE_SUBMISSION_ENDPOINT`. The documentation comments explain that Formspree can receive stones and email them into a private-review inbox. However, the code itself expects an endpoint URL built at runtime, not a separate serverless backend.
@@ -367,7 +367,7 @@ The endpoint is sourced from the frontend build environment variable named `VITE
 Before enabling the form, operators must ensure the endpoint supports the shape of the JSON payload. Simply pasting an arbitrary URL into the configuration is not enough; the remote side must handle the request and return an acceptable response.
 
 **Section sources**
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
 
 ## Using the Form Instead of Direct GitHub Contributions
 Contributors should choose the form when they prefer not to make a direct GitHub edit. The form provides:
@@ -385,8 +385,8 @@ However, the form is not equivalent to pushing changes to the repository:
 Use the form when you trust the private-review process and do not want to contribute code or files directly. Use GitHub workflows when you are comfortable making repository changes yourself.
 
 **Section sources**
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
-- [leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
 
 ## Examples of Well-Formed Stones
 The following are conceptual examples, written in plain prose, showing stones that match the spirit described on the page—thoughts, observations, questions, or small encounters:

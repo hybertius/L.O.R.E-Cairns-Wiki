@@ -52,20 +52,20 @@ graph TB
 ```
 
 **Diagram sources**
-- [package.json:1-20](file://site/package.json#L1-L20)
-- [sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
-- [config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
-- [tsconfig.json:1-14](file://site/tsconfig.json#L1-L14)
-- [env.d.ts:1-9](file://site/env.d.ts#L1-L9)
-- [index.ts:1-4](file://site/.vitepress/theme/index.ts#L1-L4)
+- [package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)
+- [sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
+- [config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
+- [tsconfig.json:1-14](https://github.com/hybertius/lore-cairns/blob/main/site/tsconfig.json#L1-L14)
+- [env.d.ts:1-9](https://github.com/hybertius/lore-cairns/blob/main/site/env.d.ts#L1-L9)
+- [index.ts:1-4](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/index.ts#L1-L4)
 
 The generator archive directory is ignored by Git so its contents are not committed; only the source Markdown and build scripts are tracked.
 
 **Section sources**
-- [.gitignore:1-8](file://site/.gitignore#L1-L8)
-- [package.json:1-20](file://site/package.json#L1-L20)
-- [index.md:1-33](file://site/docs/index.md#L1-L33)
-- [leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
+- [.gitignore:1-8](https://github.com/hybertius/lore-cairns/blob/main/site/.gitignore#L1-L8)
+- [package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)
+- [index.md:1-33](https://hybertius.github.io/lore-cairns/index.html)
+- [leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
 
 ## Core Components
 - **Archive synchronization script:** Mirrors source Markdown into `site/docs/archive` with structural preservation, index normalization, hash substitution, and exclusion of sensitive or generated paths.
@@ -76,12 +76,12 @@ The generator archive directory is ignored by Git so its contents are not commit
 - **npm scripts:** Coordinate the archive sync step before development, type checking, preview, or production builds.
 
 **Section sources**
-- [sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
-- [config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
-- [tsconfig.json:1-14](file://site/tsconfig.json#L1-L14)
-- [env.d.ts:1-9](file://site/env.d.ts#L1-L9)
-- [index.ts:1-4](file://site/.vitepress/theme/index.ts#L1-L4)
-- [package.json:1-20](file://site/package.json#L1-L20)
+- [sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
+- [config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
+- [tsconfig.json:1-14](https://github.com/hybertius/lore-cairns/blob/main/site/tsconfig.json#L1-L14)
+- [env.d.ts:1-9](https://github.com/hybertius/lore-cairns/blob/main/site/env.d.ts#L1-L9)
+- [index.ts:1-4](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/index.ts#L1-L4)
+- [package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)
 
 ## Architecture Overview
 The build architecture separates data preparation from static site compilation:
@@ -104,10 +104,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [package.json:1-20](file://site/package.json#L1-L20)
-- [sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
-- [config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
-- [.gitignore:1-8](file://site/.gitignore#L1-L8)
+- [package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)
+- [sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
+- [config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
+- [.gitignore:1-8](https://github.com/hybertius/lore-cairns/blob/main/site/.gitignore#L1-L8)
 
 ## Detailed Component Analysis
 
@@ -149,7 +149,7 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
+- [sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
 
 Key implementation characteristics:
 - Uses asynchronous filesystem operations, so failures propagate immediately rather than silently accumulating.
@@ -163,7 +163,7 @@ Common normalization effects:
 - Literal `%23` sequences inside Markdown bodies are converted into hyphens during sync, matching how a browser might interpret them if treated as percent-encoding.
 
 **Section sources**
-- [sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
+- [sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
 
 ### VitePress Configuration
 The site configuration defines how VitePress interprets and presents the archive.
@@ -186,9 +186,9 @@ Important details:
 - `cleanUrls: false` means URLs retain `.html` suffixes, which matters for navigating automatically generated archive links.
 
 **Section sources**
-- [config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
-- [index.md:1-33](file://site/docs/index.md#L1-L33)
-- [leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
+- [config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
+- [index.md:1-33](https://hybertius.github.io/lore-cairns/index.html)
+- [leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
 
 ### Theme Configuration
 The VitePress theme entry extends the default VitePress theme and adds a custom stylesheet. A component referenced from the site’s documentation imports a Vue component from `../.vitepress/theme`, indicating additional theme-level UI exists alongside the minimal theme export shown here.
@@ -202,8 +202,8 @@ graph LR
 ```
 
 **Diagram sources**
-- [index.ts:1-4](file://site/.vitepress/theme/index.ts#L1-L4)
-- [leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
+- [index.ts:1-4](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/index.ts#L1-L4)
+- [leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
 
 ### TypeScript Tooling Setup
 TypeScript is configured to support modern module syntax and bundler resolution. Relevant settings include:
@@ -224,8 +224,8 @@ TypeScript is configured to support modern module syntax and bundler resolution.
 This setup ensures site configuration and theme files receive IDE diagnostics and CI-safe validation, even though the actual site rendering remains handled by VitePress and Vite internally.
 
 **Section sources**
-- [tsconfig.json:1-14](file://site/tsconfig.json#L1-L14)
-- [env.d.ts:1-9](file://site/env.d.ts#L1-L9)
+- [tsconfig.json:1-14](https://github.com/hybertius/lore-cairns/blob/main/site/tsconfig.json#L1-L14)
+- [env.d.ts:1-9](https://github.com/hybertius/lore-cairns/blob/main/site/env.d.ts#L1-L9)
 
 ### Node.js Runtime Requirements
 From the package configuration, the site depends on:
@@ -242,8 +242,8 @@ From the package configuration, the site depends on:
 The synchronous script uses only standard Node.js APIs available in the current LTS ecosystem, so no extra Node.js polyfills are required beyond what Vite and the listed packages provide.
 
 **Section sources**
-- [package.json:1-20](file://site/package.json#L1-L20)
-- [sync-archive.mjs:1-10](file://site/scripts/sync-archive.mjs#L1-L10)
+- [package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)
+- [sync-archive.mjs:1-10](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L10)
 
 ## Dependency Analysis
 The site has three primary dependency layers:
@@ -264,10 +264,10 @@ graph TB
 ```
 
 **Diagram sources**
-- [package.json:1-20](file://site/package.json#L1-L20)
-- [sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
-- [config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
-- [index.ts:1-4](file://site/.vitepress/theme/index.ts#L1-L4)
+- [package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)
+- [sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
+- [config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
+- [index.ts:1-4](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/index.ts#L1-L4)
 
 Coupling observations:
 - The sync script has no external third-party dependency and relies only on Node core modules.
@@ -276,8 +276,8 @@ Coupling observations:
 - Documentation files under `site/docs` compose both static pages (`index.md`, `leave-a-stone.md`) and dynamically synced content (`docs/archive`).
 
 **Section sources**
-- [package.json:1-20](file://site/package.json#L1-L20)
-- [tsconfig.json:1-14](file://site/tsconfig.json#L1-L14)
+- [package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)
+- [tsconfig.json:1-14](https://github.com/hybertius/lore-cairns/blob/main/site/tsconfig.json#L1-L14)
 
 ## Performance Considerations
 - **Archive synchronization speed:** The script processes each entry sequentially with async file reads and writes. Large repositories increase IO-bound work linearly with the number of Markdown files and directories.
@@ -307,7 +307,7 @@ Optimization opportunities:
 | Content contains literal `%23` and appears altered | The script replaces `%23` with `-` in file bodies. | If intentional, restore original encoding outside the build pipeline; otherwise treat it as expected normalization. |
 
 **Section sources**
-- [sync-archive.mjs:12-42](file://site/scripts/sync-archive.mjs#L12-L42)
+- [sync-archive.mjs:12-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L12-L42)
 
 ### File Permission Issues
 
@@ -324,8 +324,8 @@ Typical symptoms include permission-denied errors from `rm`, `mkdir`, or `writeF
 - Using a terminal session with sufficient permissions on Windows, macOS, and Linux.
 
 **Section sources**
-- [.gitignore:1-8](file://site/.gitignore#L1-L8)
-- [sync-archive.mjs:12-26](file://site/scripts/sync-archive.mjs#L12-L26)
+- [.gitignore:1-8](https://github.com/hybertius/lore-cairns/blob/main/site/.gitignore#L1-L8)
+- [sync-archive.mjs:12-26](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L12-L26)
 
 ### Git Workspace Edge Cases
 
@@ -338,7 +338,7 @@ Typical symptoms include permission-denied errors from `rm`, `mkdir`, or `writeF
 | Special characters in paths | Hashes are normalized; percent-encoded hashes in content are also normalized. | Prefer simple ASCII names for predictable routing. |
 
 **Section sources**
-- [sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
+- [sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
 
 ### npm Script Confusion
 
@@ -355,8 +355,8 @@ Important notes:
 - The archive is intentionally not committed; it is derived output.
 
 **Section sources**
-- [package.json:1-20](file://site/package.json#L1-L20)
-- [tsconfig.json:1-14](file://site/tsconfig.json#L1-L14)
+- [package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)
+- [tsconfig.json:1-14](https://github.com/hybertius/lore-cairns/blob/main/site/tsconfig.json#L1-L14)
 
 ## Conclusion
 The L.O.R.E. — The Cairns site engine treats the repository’s Markdown archive as source truth and uses a small, robust Node.js synchronization step to prepare that archive for VitePress. VitePress then renders navigation, local search, outlines, and a themed landing experience around that content, publishing it under a GitHub Pages base path.

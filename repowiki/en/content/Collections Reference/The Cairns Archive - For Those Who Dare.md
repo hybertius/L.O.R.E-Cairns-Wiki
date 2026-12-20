@@ -40,17 +40,17 @@ For Those Those Who Dare is explicitly framed as an optional detour rather than 
 The main welcome route describes Shucks And Cairns as an abstract reflection with “levels” that act as lenses, not instructions. A Day for Prototypes is described as a long conversation archive that readers should dip into rather than follow from start to finish. Together, these entries belong in a part of the archive where interpretation matters more than completion.
 
 **Section sources**
-- [Start Here.md:20-37](file://Start Here.md#L20-L37)
-- [Start Here.md:47-57](file://Start Here.md#L47-L57)
-- [INDEX.md:1-7](file://INDEX.md#L1-L7)
+- [Start Here.md:20-37](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
+- [Start Here.md:47-57](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
+- [INDEX.md:1-7](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ## Project Structure
 At the root of the repository, The Cairns Archive - For Those Who Dare is organized as a small collection containing exactly two primary documents:
 
 | File | Purpose | Recommended entry mode |
 |---|---|---|
-| [Shucks And Cairns - A comparison.md](file://The Cairns Archive - For Those Who Dare/Shucks And Cairns - A comparison.md) | Clarifies vocabulary and structure using a lens-based layout; compares foundational ideas and their possible interpretations. | Read selectively; treat each level as a perspective rather than a sequence. |
-| [A Day for Prototypes.md](file://The Cairns Archive - For Those Who Dare/A Day for Prototypes.md) | Records one collaborative design exercise, including how research, feedback, assistance, ownership, and prototype evaluation interact. | Dip into sections that match current curiosity or questions. |
+| [Shucks And Cairns - A comparison.md](https://hybertius.github.io/lore-cairns/archive/The%20Cairns%20Archive%20-%20For%20Those%20Who%20Dare/Shucks%20And%20Cairns%20-%20A%20comparison.html) | Clarifies vocabulary and structure using a lens-based layout; compares foundational ideas and their possible interpretations. | Read selectively; treat each level as a perspective rather than a sequence. |
+| [A Day for Prototypes.md](https://hybertius.github.io/lore-cairns/archive/The%20Cairns%20Archive%20-%20For%20Those%20Who%20Dare/A%20Day%20for%20Prototypes.html) | Records one collaborative design exercise, including how research, feedback, assistance, ownership, and prototype evaluation interact. | Dip into sections that match current curiosity or questions. |
 
 The repository archive contains the welcome route, index, collections, and visitor notes; these components lead readers into the Cairns Archive and its documents.
 
@@ -75,13 +75,13 @@ graph TB
 ```
 
 **Diagram sources **
-- [Start Here.md:39-57](file://Start Here.md#L39-L57)
-- [INDEX.md:130-141](file://INDEX.md#L130-L141)
+- [Start Here.md:39-57](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
+- [INDEX.md:130-141](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 The site layer renders the same Markdown archive as a VitePress project. It copies source files into `docs/archive`, builds them into static pages, and exposes the same navigation shape that readers see online. That means this section’s purpose is primarily textual and relational, not implemented as runtime code.
 
 **Section sources**
-- [site/README.md:1-22](file://site/README.md#L1-L22)
+- [site/README.md:1-22](https://github.com/hybertius/lore-cairns/blob/main/site/README.md#L1-L22)
 
 ## Core Components
 There are two core components, both written as Markdown documents:
@@ -95,8 +95,8 @@ There are two core components, both written as Markdown documents:
 Both components share a style that favors recognition over instruction. They ask readers to pay attention to distinctions — such as “not the Stone” versus “the stones,” or assistance versus ownership — rather than demanding a single correct reading.
 
 **Section sources**
-- [Shucks And Cairns - A comparison.md:1-141](file://The Cairns Archive - For Those Who Dare/Shucks And Cairns - A comparison.md#L1-L141)
-- [A Day for Prototypes.md:1-30](file://The Cairns Archive - For Those Who Dare/A Day for Prototypes.md#L1-L30)
+- [Shucks And Cairns - A comparison.md:1-141](https://hybertius.github.io/lore-cairns/archive/The%20Cairns%20Archive%20-%20For%20Those%20Who%20Dare/Shucks%20And%20Cairns%20-%20A%20comparison.html)
+- [A Day for Prototypes.md:1-30](https://hybertius.github.io/lore-cairns/archive/The%20Cairns%20Archive%20-%20For%20Those%20Who%20Dare/A%20Day%20for%20Prototypes.html)
 
 ## Architecture Overview
 Conceptually, For Those Who Dare works as an interpretive overlay on top of the rest of the archive.
@@ -124,8 +124,8 @@ flowchart TD
 This diagram is conceptual rather than a map of file imports. It shows that the two documents are available to anyone already navigating the broader archive, and that they serve clarification and process-oriented reading rather than being prerequisites for entering other sections.
 
 **Diagram sources **
-- [Start Here.md:20-57](file://Start Here.md#L20-L57)
-- [INDEX.md:130-141](file://INDEX.md#L130-L141)
+- [Start Here.md:20-57](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
+- [INDEX.md:130-141](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 [No section-level sources are required here because this overview synthesizes previously analyzed positioning and structure]
 
@@ -159,7 +159,7 @@ flowchart TD
 ```
 
 **Diagram sources **
-- [Shucks And Cairns - A comparison.md:1-30](file://The Cairns Archive - For Those Who Dare/Shucks And Cairns - A comparison.md#L1-L30)
+- [Shucks And Cairns - A comparison.md:1-30](https://hybertius.github.io/lore-cairns/archive/The%20Cairns%20Archive%20-%20For%20Those%20Who%20Dare/Shucks%20And%20Cairns%20-%20A%20comparison.html)
 
 Key practical takeaways:
 
@@ -169,7 +169,7 @@ Key practical takeaways:
 - Allow yourself to skip ahead; comparative writing is often most useful after a reader has experienced other notes and needs a place to reorganize understanding.
 
 **Section sources**
-- [Shucks And Cairns - A comparison.md:1-141](file://The Cairns Archive - For Those Who Dare/Shucks And Cairns - A comparison.md#L1-L141)
+- [Shucks And Cairns - A comparison.md:1-141](https://hybertius.github.io/lore-cairns/archive/The%20Cairns%20Archive%20-%20For%20Those%20Who%20Dare/Shucks%20And%20Cairns%20-%20A%20comparison.html)
 
 ### Prototype-Oriented Thinking in “A Day for Prototypes”
 “A Day for Prototypes” is a conversation record from one collaborative exercise. It explores several important themes that recur elsewhere in the archive:
@@ -203,7 +203,7 @@ sequenceDiagram
 ```
 
 **Diagram sources **
-- [A Day for Prototypes.md:1-80](file://The Cairns Archive - For Those Who Dare/A Day for Prototypes.md#L1-L80)
+- [A Day for Prototypes.md:1-80](https://hybertius.github.io/lore-cairns/archive/The%20Cairns%20Archive%20-%20For%20Those%20Who%20Dare/A%20Day%20for%20Prototypes.html)
 
 This flow is intentionally non-idealized. The document acknowledges misunderstandings, reframes suggestions, and draws attention to emerging collaboration patterns. It also introduces terms tied to the wider archive, showing how naming and shared language evolve during real work.
 
@@ -216,7 +216,7 @@ When reading this document:
 - Notice how the archive treats its own recording practices as part of the material worth reflecting upon.
 
 **Section sources**
-- [A Day for Prototypes.md:1-80](file://The Cairns Archive - For Those Who Dare/A Day for Prototypes.md#L1-L80)
+- [A Day for Prototypes.md:1-80](https://hybertius.github.io/lore-cairns/archive/The%20Cairns%20Archive%20-%20For%20Those%20Who%20Dare/A%20Day%20for%20Prototypes.html)
 
 ### Relationship Between the Two Documents
 Although neither file imports the other, they form complementary ways of reading archive mechanics:
@@ -231,8 +231,8 @@ Although neither file imports the other, they form complementary ways of reading
 Together, they provide two angles: one clarifying the terrain’s labels, and one documenting how those labels and ideas can emerge during real collaborative work.
 
 **Section sources**
-- [Shucks And Cairns - A comparison.md:1-30](file://The Cairns Archive - For Those Who Dare/Shucks And Cairns - A comparison.md#L1-L30)
-- [A Day for Prototypes.md:1-30](file://The Cairns Archive - For Those Who Dare/A Day for Prototypes.md#L1-L30)
+- [Shucks And Cairns - A comparison.md:1-30](https://hybertius.github.io/lore-cairns/archive/The%20Cairns%20Archive%20-%20For%20Those%20Who%20Dare/Shucks%20And%20Cairns%20-%20A%20comparison.html)
+- [A Day for Prototypes.md:1-30](https://hybertius.github.io/lore-cairns/archive/The%20Cairns%20Archive%20-%20For%20Those%20Who%20Dare/A%20Day%20for%20Prototypes.html)
 
 ## Dependency Analysis
 This section does not involve software dependencies. However, there is an important navigational and interpretive dependency:
@@ -263,12 +263,12 @@ graph LR
 ```
 
 **Diagram sources **
-- [Start Here.md:20-57](file://Start Here.md#L20-L57)
-- [INDEX.md:130-141](file://INDEX.md#L130-L141)
+- [Start Here.md:20-57](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
+- [INDEX.md:130-141](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 **Section sources**
-- [START.md:20-57](file://Start Here.md#L20-L57)
-- [INDEX.md:130-141](file://INDEX.md#L130-L141)
+- [START.md:20-57](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
+- [INDEX.md:130-141](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ## Performance Considerations
 Because these documents are Markdown readings rather than executable modules, performance concerns apply to human comprehension rather than system execution. Practical guidance includes:
@@ -296,8 +296,8 @@ Common reading difficulties and remedies:
 If a section becomes overwhelming, remember that the archive itself frames uncertainty and wandering as acceptable. Not finishing anything is consistent with its design.
 
 **Section sources**
-- [Start Here.md:8-19](file://Start Here.md#L8-L19)
-- [README.md:1-24](file://README.md#L1-L24)
+- [Start Here.md:8-19](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
+- [README.md:1-24](https://hybertius.github.io/lore-cairns/archive/README.html)
 
 ## Conclusion
 The Cairns Archive - For Those Who Dare is a space for readers who want to look closer at how the archive thinks about itself. “Shucks And Cairns” sharpens vocabulary and structural awareness through comparative lenses. “A Day for Prototypes” preserves a working conversation where scope, research, feedback, assistance, and ownership were negotiated.

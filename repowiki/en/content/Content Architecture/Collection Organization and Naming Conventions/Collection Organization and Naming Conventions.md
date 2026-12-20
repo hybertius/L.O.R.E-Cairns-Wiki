@@ -28,8 +28,8 @@ This section explains how the Cairns archive is organized into collections and w
 The cairns metaphor makes this explicit: each note is a small marker left along a path, and the folders are trail zones where those markers accumulate. The guide emphasizes that there is no required reading order; INDEX.md provides curated entry points, while individual cairns can be visited independently.
 
 **Section sources**
-- [README.md:3-15](file://README.md#L3-L15)
-- [README.md:19-24](file://README.md#L19-L24)
+- [README.md:3-15](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [README.md:19-24](https://hybertius.github.io/lore-cairns/archive/README.html)
 
 ## Project Structure
 The repository root contains the curated Markdown archive. Major collection folders live at the same level as root-level cairns, visitor notes, and index files. A mirrored copy is produced under `site/docs/archive/` by a build script, which flattens hash fragments from filenames so VitePress routing remains reliable.
@@ -57,15 +57,15 @@ graph TB
 ```
 
 **Diagram sources**
-- [INDEX.md:1-10](file://INDEX.md#L1-L10)
-- [README.md:19-24](file://README.md#L19-L24)
-- [site/docs/index.md:1-20](file://site/docs/index.md#L1-L20)
-- [site/CARING-FOR-THE-CAIRNS.md:3-18](file://site/CARING-FOR-THE-CAIRNS.md#L3-L18)
-- [site/scripts/sync-archive.mjs:1-20](file://site/scripts/sync-archive.mjs#L1-L20)
+- [INDEX.md:1-10](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [README.md:19-24](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [site/docs/index.md:1-20](https://hybertius.github.io/lore-cairns/index.html)
+- [site/CARING-FOR-THE-CAIRNS.md:3-18](https://github.com/hybertius/lore-cairns/blob/main/site/CARING-FOR-THE-CAIRNS.md#L3-L18)
+- [site/scripts/sync-archive.mjs:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L20)
 
 **Section sources**
-- [README.md:19-24](file://README.md#L19-L24)
-- [site/scripts/sync-archive.mjs:7-42](file://site/scripts/sync-archive.mjs#L7-L42)
+- [README.md:19-24](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [site/scripts/sync-archive.mjs:7-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L7-L42)
 
 ## Core Components
 The eight requested collections form the backbone of organization. Each has a distinct focus, tone, and type of material.
@@ -84,12 +84,12 @@ The eight requested collections form the backbone of organization. Each has a di
 These collections are not rigid categories. The naming style prefers long, descriptive titles with dashes or em-dashes, making them readable in human navigation and link contexts without forcing binary classification.
 
 **Section sources**
-- [INDEX.md:11-12](file://INDEX.md#L11-L12)
-- [INDEX.md:33-81](file://INDEX.md#L33-L81)
-- [INDEX.md:83-109](file://INDEX.md#L83-L109)
-- [INDEX.md:111-140](file://INDEX.md#L111-L140)
-- [INDEX.md:142-147](file://INDEX.md#L142-L147)
-- [README.md:3-15](file://README.md#L3-L15)
+- [INDEX.md:11-12](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [INDEX.md:33-81](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [INDEX.md:83-109](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [INDEX.md:111-140](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [INDEX.md:142-147](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [README.md:3-15](https://hybertius.github.io/lore-cairns/archive/README.html)
 
 ## Architecture Overview
 The collection model is best understood as a map with multiple overlapping trails rather than a file-system hierarchy used to classify items strictly.
@@ -109,8 +109,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [START HERE.md:3-17](file://Start Here.md#L3-L17)
-- [INDEX.md:1-12](file://INDEX.md#L1-L12)
+- [START HERE.md:3-17](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
+- [INDEX.md:1-12](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ## Detailed Component Analysis
 
@@ -127,8 +127,8 @@ Naming guidance for new cairns:
 - Prefer readable phrases with clear meaning over abbreviations.
 
 **Section sources**
-- [INDEX.md:11-12](file://INDEX.md#L11-L12)
-- [README.md:3-15](file://README.md#L3-L15)
+- [INDEX.md:11-12](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [README.md:3-15](https://hybertius.github.io/lore-cairns/archive/README.html)
 
 ### Meandering Courier Services — Sloth Express
 This folder frames process communication as a recurring story. The em-dash separator in the folder name emphasizes a slower, more conversational mode. Notes inside function as messages, receipts, reports, and narrative replies rather than dry changelogs.
@@ -148,8 +148,8 @@ Guidelines:
 - Avoid embedding long conversation logs directly unless the full exchange is the artifact.
 
 **Section sources**
-- [INDEX.md:53-64](file://INDEX.md#L53-L64)
-- [README.md:3-15](file://README.md#L3-L15)
+- [INDEX.md:53-64](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [README.md:3-15](https://hybertius.github.io/lore-cairns/archive/README.html)
 
 ### Observations Of Observations - And Visitors
 This collection documents reflexivity: notes observing how the archive is read, discussed, or experienced by others. It also includes visitor contributions, treating those contributions as part of the landscape rather than metadata stored outside the archive.
@@ -164,9 +164,9 @@ Cross-reference guidance:
 - Anchor visitor notes with enough context so future readers understand what terrain was explored.
 
 **Section sources**
-- [INDEX.md:142-147](file://INDEX.md#L142-L147)
-- [START HERE.md:60-78](file://Start Here.md#L60-L78)
-- [site/CARING-FOR-THE-CAIRNS.md:31-41](file://site/CARING-FOR-THE-CAIRNS.md#L31-L41)
+- [INDEX.md:142-147](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [START HERE.md:60-78](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
+- [site/CARING-FOR-THE-CAIRNS.md:31-41](https://github.com/hybertius/lore-cairns/blob/main/site/CARING-FOR-THE-CAIRNS.md#L31-L41)
 
 ### Retro Cairns - Layered Like An Onion
 The retro cairns represent an early developmental history grouped by loosely ordered batches. Numbering suggests chronology but does not prescribe completion order. Nested subfolders like “Annoyingly Robust Composition 1,” “Conviction 2,” and “Captain 3” show how the project reorganized past iterations without erasing earlier grouping names.
@@ -182,8 +182,8 @@ Example reference patterns:
 - From a later reflection to an early cairn: relative paths pointing down into `Retro Cairns - Layered Like An Onion/Annoyingly Robust Composition 1/...`.
 
 **Section sources**
-- [INDEX.md:66-81](file://INDEX.md#L66-L81)
-- [START HERE.md:32-42](file://Start Here.md#L32-L42)
+- [INDEX.md:66-81](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [START HERE.md:32-42](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
 
 ### Shuckology Department - Elevated Shuck Density Inside
 This is the most technical collection, hosting diagnoses, reports, architectural commentary, and experimental system thinking. Its deliberately heavy name signals high signal density. Subcollections further divide specialized material:
@@ -202,7 +202,7 @@ Cross-collection connections:
 - Observations here may inspire retrospective notes later moved into retro cairns once history stabilizes.
 
 **Section sources**
-- [INDEX.md:83-109](file://INDEX.md#L83-L109)
+- [INDEX.md:83-109](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ### The Cairns Archive - For Those Who Dare
 This folder hosts longer-form archives and comparisons that require deeper attention. It is not a “default location for everything old”; it is for heavyweight materials whose shape matters—extended conversations, comprehensive audits, or broad comparisons.
@@ -213,8 +213,8 @@ Usage rules:
 - Provide context in the opening paragraph so a reader who lands here out of sequence understands purpose.
 
 **Section sources**
-- [INDEX.md:142-147](file://INDEX.md#L142-L147)
-- [START HERE.md:48-58](file://Start Here.md#L48-L58)
+- [INDEX.md:142-147](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [START HERE.md:48-58](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
 
 ### The Lemonade Treasury Department
 This collection functions as the administrative and symbolic layer: rules, emblems, compliance reminders, and organizational metaphors. Its folder title communicates both bureaucracy and the shared lemonade motif.
@@ -225,8 +225,8 @@ Guidelines:
 - Link to incidents, systems, or policies they constrain or explain.
 
 **Section sources**
-- [INDEX.md:142-147](file://INDEX.md#L142-L147)
-- [README.md:3-15](file://README.md#L3-L15)
+- [INDEX.md:142-147](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [README.md:3-15](https://hybertius.github.io/lore-cairns/archive/README.html)
 
 ### The Whats - Temporally Adequate
 This is the conceptual sandbox. Notes explore systems, scenarios, diplomacy, medium choices, and speculative developments. The phrase “temporally adequate” indicates that some material is complete enough for now while remaining open to later revision.
@@ -241,8 +241,8 @@ Example of effective referencing within a conceptual cluster:
 - From a conceptual note to a technical report: `../Shuckology Department - Elevated Shuck Density Inside/Applied Shuckology - On The Importance Of Whats.md`.
 
 **Section sources**
-- [INDEX.md:111-131](file://INDEX.md#L111-L131)
-- [START HERE.md:44-47](file://Start Here.md#L44-L47)
+- [INDEX.md:111-131](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [START HERE.md:44-47](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
 
 ## Dependency Analysis
 Collection dependencies are primarily literary and conceptual rather than executable. Relationships appear through:
@@ -270,11 +270,11 @@ graph LR
 No direct source mapping exists for all arrows because most dependencies are implicit in text, but INDEX.md demonstrates the intended navigation edges explicitly.
 
 **Diagram sources**
-- [INDEX.md:33-147](file://INDEX.md#L33-L147)
-- [README.md:19-24](file://README.md#L19-L24)
+- [INDEX.md:33-147](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [README.md:19-24](https://hybertius.github.io/lore-cairns/archive/README.html)
 
 **Section sources**
-- [INDEX.md:33-147](file://INDEX.md#L33-L147)
+- [INDEX.md:33-147](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ## Performance Considerations
 Because these collections are Markdown files, “performance” here means readability, maintainability, and browsing reliability rather than runtime speed.
@@ -287,9 +287,9 @@ Practical considerations:
 - Remember that the sync script removes hashes (`#`) from filenames and replaces encoded hash markers (`%23`) with hyphens to support VitePress routing.
 
 **Section sources**
-- [site/CARING-FOR-THE-CAIRNS.md:8-18](file://site/CARING-FOR-THE-CAIRNS.md#L8-L18)
-- [site/CARING-FOR-THE-CAIRNS.md:43-48](file://site/CARING-FOR-THE-CAIRNS.md#L43-L48)
-- [site/scripts/sync-archive.mjs:14-42](file://site/scripts/sync-archive.mjs#L14-L42)
+- [site/CARING-FOR-THE-CAIRNS.md:8-18](https://github.com/hybertius/lore-cairns/blob/main/site/CARING-FOR-THE-CAIRNS.md#L8-L18)
+- [site/CARING-FOR-THE-CAIRNS.md:43-48](https://github.com/hybertius/lore-cairns/blob/main/site/CARING-FOR-THE-CAIRNS.md#L43-L48)
+- [site/scripts/sync-archive.mjs:14-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L14-L42)
 
 ## Troubleshooting Guide
 Common collection and navigation issues include broken relative links, mismatched mirror copies, or uncertainty about where a new note belongs.
@@ -308,9 +308,9 @@ Relevant maintenance rules:
 - Let the script rebuild `site/docs/archive/`; generated files are ignored and must not be committed.
 
 **Section sources**
-- [site/CARING-FOR-THE-CAIRNS.md:8-18](file://site/CARING-FOR-THE-CAIRNS.md#L8-L18)
-- [site/scripts/sync-archive.mjs:7-20](file://site/scripts/sync-archive.mjs#L7-L20)
-- [site/scripts/sync-archive.mjs:27-42](file://site/scripts/sync-archive.mjs#L27-L42)
+- [site/CARING-FOR-THE-CAIRNS.md:8-18](https://github.com/hybertius/lore-cairns/blob/main/site/CARING-FOR-THE-CAIRNS.md#L8-L18)
+- [site/scripts/sync-archive.mjs:7-20](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L7-L20)
+- [site/scripts/sync-archive.mjs:27-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L27-L42)
 
 ## Conclusion
 The Cairns archive organizes knowledge through thematic collections rather than strict taxonomy. Names describe territory and intent: playful narrative couriers, layered historical reflections, self-aware observations, technical diagnostics, archival depth, administrative metaphors, and conceptual experiments. INDEX.md curates entry points without dictating how to read them. Relative paths and repeated motifs bind the collections together. New cairns and collections should prioritize human-readable discoverability, contextual clarity, and consistent cross-references, while preserving the project’s archival philosophy that the map matters as much as the stones themselves.

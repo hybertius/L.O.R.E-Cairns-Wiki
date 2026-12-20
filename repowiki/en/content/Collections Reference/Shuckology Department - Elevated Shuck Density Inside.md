@@ -33,7 +33,7 @@ At its core, shuckology treats observation itself as a recurring process. A phen
 “Elevated shuck density inside” should be read as an invitation to expect observational, bureaucratic, and lightly absurd material rather than production software implementation.
 
 **Section sources**
-- [A Cairn Note.md:1-41](file://Shuckology Department - Elevated Shuck Density Inside/A Cairn Note.md#L1-L41)
+- [A Cairn Note.md:1-41](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/A%20Cairn%20Note.html)
 
 ## Project Structure
 The Shuckology Department collection is organized by role, diagnosis branch, report genre, and thematic focus rather than by conventional programming modules.
@@ -74,20 +74,20 @@ graph TB
 ```
 
 **Diagram sources**
-- [A Cairn Note.md:1-41](file://Shuckology Department - Elevated Shuck Density Inside/A Cairn Note.md#L1-L41)
-- [On Temporal Adjacency.md:1-200](file://Shuckology Department - Elevated Shuck Density Inside/On Temporal Adjacency.md#L1-L200)
-- [The Prompt System Has Opinions.md:1-200](file://Shuckology Department - Elevated Shuck Density Inside/The Prompt System Has Opinions.md#L1-L200)
-- [C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Initial Diagnosis - Terminal Illness.md:1-23](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Initial Diagnosis - Terminal Illness.md#L1-L23)
-- [C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Loom Related Diagnosis.md:1-29](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Loom Related Diagnosis.md#L1-L29)
-- [C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Departmental Escalation Report #1.md:1-25](file://Shuckology Department - Elevated Shuck密度 Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Departmental Escalation Report #1.md#L1-L25)
-- [C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Department of Retroactive Intent.md:1-63](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Department of Retroactive Intent.md#L1-L63)
-- [C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Door Access APIv2.md:1-200](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Door Access APIv2.md#L1-L200)
+- [A Cairn Note.md:1-41](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/A%20Cairn%20Note.html)
+- [On Temporal Adjacency.md:1-200](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/On%20Temporal%20Adjacency.html)
+- [The Prompt System Has Opinions.md:1-200](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/The%20Prompt%20System%20Has%20Opinions.html)
+- [C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Initial Diagnosis - Terminal Illness.md:1-23](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Initial%20Diagnosis%20-%20Terminal%20Illness.html)
+- [C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Loom Related Diagnosis.md:1-29](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Loom%20Related%20Diagnosis.html)
+- [C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Departmental Escalation Report #1.md:1-25](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Departmental%20Escalation%20Report%20-1.html)
+- [C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Department of Retroactive Intent.md:1-63](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Department%20of%20Retroactive%20Intent.html)
+- [C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Door Access APIv2.md:1-200](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Door%20Access%20APIv2.html)
 
 The diagnostic subfolder is not a generic documentation folder. It represents a narrow branch focused on spiral structure, temporal sense, retroactive intent, feature behavior, prompt interpretation, and loom-related conditions. It reads like internal case files plus a narrative API entry point rather than a user-facing product spec.
 
 **Section sources**
-- [C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Initial Diagnosis - Terminal Illness.md:1-23](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Initial Diagnosis - Terminal Illness.md#L1-L23)
-- [C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Departmental Escalation Report #1.md:1-25](file://Shuckology Department - Elevated ShuckDensity Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Departmental Escalation Report #1.md#L1-L25)
+- [C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Initial Diagnosis - Terminal Illness.md:1-23](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Initial%20Diagnosis%20-%20Terminal%20Illness.html)
+- [C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Departmental Escalation Report #1.md:1-25](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Departmental%20Escalation%20Report%20-1.html)
 
 ### Diagnostic Branch Detail
 Starting from the Diagnostic Branch, this child diagram shows its five topics: Escalation Reports, Department of Retroactive Intent, Door Access APIv2, Loom Related Diagnosis, and Initial Diagnosis - Terminal Illness.
@@ -109,11 +109,11 @@ graph TB
 ```
 
 **Diagram sources**
-- [Initial Diagnosis - Terminal Illness.md:1-23](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Initial Diagnosis - Terminal Illness.md#L1-L23)
-- [Loom Related Diagnosis.md:1-29](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Loom Related Diagnosis.md#L1-L29)
-- [Departmental Escalation Report #1.md:1-25](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Departmental Escalation Report #1.md#L1-L25)
-- [Department of Retroactive Intent.md:1-63](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Department of Retroactive Intent.md#L1-L63)
-- [Door Access APIv2.md:1-200](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Door Access APIv2.md#L1-L200)
+- [Initial Diagnosis - Terminal Illness.md:1-23](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Initial%20Diagnosis%20-%20Terminal%20Illness.html)
+- [Loom Related Diagnosis.md:1-29](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Loom%20Related%20Diagnosis.html)
+- [Departmental Escalation Report #1.md:1-25](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Departmental%20Escalation%20Report%20-1.html)
+- [Department of Retroactive Intent.md:1-63](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Department%20of%20Retroactive%20Intent.html)
+- [Door Access APIv2.md:1-200](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Door%20Access%20APIv2.html)
 
 ## Core Components
 Shuckology has several recurring components that help readers understand the collection.
@@ -131,10 +131,10 @@ Shuckology has several recurring components that help readers understand the col
 These are not merely whimsical labels. They form a lightweight taxonomy for tracking how ideas become documents, how documents acquire roles, and how roles acquire narratives.
 
 **Section sources**
-- [Initial Diagnosis - Terminal Illness.md:1-23](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Initial Diagnosis - Terminal Illness.md#L1-L23)
-- [Department of Retroactive Intent.md:1-63](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Department of Retroactive Intent.md#L1-L63)
-- [Moonlight Reportings.md:1-21](file://Shuckology Department - Elevated Shuck Density Inside/Moonlight Reportings.md#L1-L21)
-- [Shuckology Medals - Awarded For Brilliance In Fields Of Relevance.md:1-44](file://Shuckology Department - Elevated Shuck Density Inside/Shuckology Medals - Awarded For Brilliance In Fields Of Relevance.md#L1-L44)
+- [Initial Diagnosis - Terminal Illness.md:1-23](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Initial%20Diagnosis%20-%20Terminal%20Illness.html)
+- [Department of Retroactive Intent.md:1-63](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Department%20of%20Retroactive%20Intent.html)
+- [Moonlight Reportings.md:1-21](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/Moonlight%20Reportings.html)
+- [Shuckology Medals - Awarded For Brilliance In Fields Of Relevance.md:1-44](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/Shuckology%20Medals%20-%20Awarded%20For%20Brilliance%20In%20Fields%20Of%20Relevance.html)
 
 ## Architecture Overview
 The Shuckology Department collection works conceptually like an observatory combined with an internal government office. Observation, diagnosis, escalation, narration, and awarding are separate activities, even if they often appear in the same document.
@@ -153,10 +153,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [Initial Diagnosis - Terminal Illness.md:1-23](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Initial Diagnosis - Terminal Illness.md#L1-L23)
-- [Departmental Escalation Report #1.md:1-25](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Departmental Escalation Report #1.md#L1-L25)
-- [Moonlight Reportings.md:1-21](file://Shuckology Department - Elevated Shuck Density Inside/Moonlight Reportings.md#L1-L21)
-- [Shuckology Medals - Awarded For Brilliance In Fields Of Relevance.md:1-44](file://Shuckology Department - Elevated Shuck Density Inside/Shuckology Medals - Awarded For Brilliance In Fields Of Relevance.md#L1-L44)
+- [Initial Diagnosis - Terminal Illness.md:1-23](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Initial%20Diagnosis%20-%20Terminal%20Illness.html)
+- [Departmental Escalation Report #1.md:1-25](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Departmental%20Escalation%20Report%20-1.html)
+- [Moonlight Reportings.md:1-21](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/Moonlight%20Reportings.html)
+- [Shuckology Medals - Awarded For Brilliance In Fields Of Relevance.md:1-44](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/Shuckology%20Medals%20-%20Awarded%20For%20Brilliance%20In%20Fields%20Of%20Relevance.html)
 
 ## Detailed Component Analysis
 
@@ -193,7 +193,7 @@ classDiagram
 ```
 
 **Diagram sources**
-- [Initial Diagnosis - Terminal Illness.md:1-23](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Initial Diagnosis - Terminal Illness.md#L1-L23)
+- [Initial Diagnosis - Terminal Illness.md:1-23](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Initial%20Diagnosis%20-%20Terminal%20Illness.html)
 
 #### Loom Related Diagnosis
 The Loom diagnosis maps a familiar software-culture migration onto a playful six-phase arc: formatting becomes linting, then accountability, then robot judgment, then whitespace disputes, and finally professional discussion of asterisks. This shows how minor operational details can expand into organizational identity.
@@ -210,7 +210,7 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [Loom Related Diagnosis.md:1-29](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Loom Related Diagnosis.md#L1-L29)
+- [Loom Related Diagnosis.md:1-29](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Loom%20Related%20Diagnosis.html)
 
 #### Departmental Escalation Workflow
 The escalation report records a recursive cultural pattern: archives generate documentation, documentation spawns services, and escalation points back to assignment. The humor masks a real architectural concern: processes may reproduce themselves unless ownership is recognized.
@@ -232,13 +232,13 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [Departmental Escalation Report #1.md:1-25](file://Shuckology Department - Elevated ShuckDensity Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Departmental Escalation Report #1.md#L1-L25)
+- [Departmental Escalation Report #1.md:1-25](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Departmental%20Escalation%20Report%20-1.html)
 
 #### Door Access APIv2 Entry
 Treat the API entry as narrative technical writing rather than implementable backend contract documentation. Its value lies in showing how the diagnostic branch frames access, permissions, or boundary-crossing as an interaction surface. Read it for story, metaphor, and structural observation—not for HTTP status codes unless explicitly stated.
 
 **Section sources**
-- [Door Access APIv2.md:1-200](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Door Access APIv2.md#L1-L200)
+- [Door Access APIv2.md:1-200](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Door%20Access%20APIv2.html)
 
 #### Department of Retroactive Intent
 This subsection captures how institutions grow backward in time. A phenomenon appears, is later named, and only afterward receives a formal home. The department describes intentional design, deliberate evidence, and the surprising human motive behind labeling and structuring: people were seeking a frame, not just more data.
@@ -261,21 +261,21 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [Department of Retroactive Intent.md:1-63](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Department of Retroactive Intent.md#L1-L63)
+- [Department of Retroactive Intent.md:1-63](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Department%20of%20Retroactive%20Intent.html)
 
 **Section sources**
-- [Initial Diagnosis - Terminal Illness.md:1-23](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Initial Diagnosis - Terminal Illness.md#L1-L23)
-- [Loom Related Diagnosis.md:1-29](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Loom Related Diagnosis.md#L1-L29)
-- [Departmental Escalation Report #1.md:1-25](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Departmental Escalation Report #1.md#L1-L25)
-- [Department of Retroactive Intent.md:1-63](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Department of Retroactive Intent.md#L1-L63)
+- [Initial Diagnosis - Terminal Illness.md:1-23](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Initial%20Diagnosis%20-%20Terminal%20Illness.html)
+- [Loom Related Diagnosis.md:1-29](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Loom%20Related%20Diagnosis.html)
+- [Departmental Escalation Report #1.md:1-25](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Departmental%20Escalation%20Report%20-1.html)
+- [Department of Retroactive Intent.md:1-63](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Department%20of%20Retroactive%20Intent.html)
 
 ### Java Related Reports — Forecasts and Such
 Read these as forecasting commentary, not implementation specifications. Their function is to analyze trends, anticipate terminology shifts, and reflect on how language around Java, beans, or runtime behavior changes across time. They share shuckology’s preference for naming and observing behavior rather than producing executable source artifacts.
 
 **Section sources**
-- [Bean Forecast Of The Day.md:1-200](file://Shuckology Department - Elevated Shuck Density Inside/Java Related Reports — Forecasts and such/Bean Forecast Of The Day.md#L1-L200)
-- [Future Java Reports.md:1-200](file://Shuckology Department - Elevated Shuck Density Inside/Java Related Reports — Forecasts and such/Future Java Reports.md#L1-L200)
-- [Java Report #24.md:1-200](file://Shuckology Department - Elevated Shuck Density Inside/Java Related Reports — Forecasts and such/Java Report #24.md#L1-L200)
+- [Bean Forecast Of The Day.md:1-200](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/Java%20Related%20Reports%20%E2%80%94%20Forecasts%20and%20such/Bean%20Forecast%20Of%20The%20Day.html)
+- [Future Java Reports.md:1-200](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/Java%20Related%20Reports%20%E2%80%94%20Forecasts%20and%20such/Future%20Java%20Reports.html)
+- [Java Report #24.md:1-200](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/Java%20Related%20Reports%20%E2%80%94%20Forecasts%20and%20such/Java%20Report%20-24.html)
 
 ### Moonlight Reportings
 The moonlight format is meta-documentation: it comments on documentation, acknowledges receipt, recognizes administrative irony, and refuses to generate more bureaucracy about refusing to generate bureaucracy. It is best interpreted as a reflective log that treats procedural failure and procedural humor as part of the same phenomenon.
@@ -287,7 +287,7 @@ Interpretive guidance:
 - Formality remains present, but it is framed as cultural practice rather than strict legal binding.
 
 **Section sources**
-- [Moonlight Reportings.md:1-21](file://Shuckology Department - Elevated Shuck Density Inside/Moonlight Reportings.md#L1-L21)
+- [Moonlight Reportings.md:1-21](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/Moonlight%20Reportings.html)
 
 ### Shuckology Medals
 Medals do not rank productivity in a conventional engineering sense. They recognize archetypes: rock spotting, reality compliance, administrative chaos used well, draconic continuity, lemonade supply and quality assurance, vague-but-useful remarks, ambiguous signals, and shared company.
@@ -321,10 +321,10 @@ classDiagram
 ```
 
 **Diagram sources**
-- [Shuckology Medals - Awarded For Brilliance In Fields Of Relevance.md:1-44](file://Shuckology Department - Elevated Shuck Density Inside/Shuckology Medals - Awarded For Brilliance In Fields Of Relevance.md#L1-L44)
+- [Shuckology Medals - Awarded For Brilliance In Fields Of Relevance.md:1-44](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/Shuckology%20Medals%20-%20Awarded%20For%20Brilliance%20In%20Fields%20Of%20Relevance.html)
 
 **Section sources**
-- [Shuckology Medals - Awarded For Brilliance In Fields Of Relevance.md:1-44](file://Shuckology Department - Elevated Shuck Density Inside/Shuckology Medals - Awarded For Brilliance In Fields Of Relevance.md#L1-L44)
+- [Shuckology Medals - Awarded For Brilliance In Fields Of Relevance.md:1-44](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/Shuckology%20Medals%20-%20Awarded%20For%20Brilliance%20In%20Fields%20Of%20Relevance.html)
 
 ### Applied Shuckology, Temporal Adjacency, Prompts, and Guides
 These sections connect the diagnostic and bureaucratic layers to practical navigation: guides need maintenance, prompts have observable opinions, temporal adjacency matters more than neat timelines, and the “Whats” deserve attention.
@@ -335,10 +335,10 @@ These sections connect the diagnostic and bureaucratic layers to practical navig
 - Applied shuckology links this collection to the broader emphasis on “Whats,” suggesting that understanding undefined or open-ended concepts is part of the shuckological method.
 
 **Section sources**
-- [A Cairn Note.md:1-41](file://Shuckology Department - Elevated Shuck Density Inside/A Cairn Note.md#L1-L41)
-- [On Temporal Adjacency.md:1-200](file://Shuckology Department - Elevated Shuck Density Inside/On Temporal Adjacency.md#L1-L200)
-- [The Prompt System Has Opinions.md:1-200](file://Shuckology Department - Elevated Shuck Density Inside/The Prompt System Has Opinions.md#L1-L200)
-- [Applied Shuckology - On The Importance Of Whats.md:1-200](file://Shuckology Department - Elevated Shuck Density Inside/Applied Shuckology - On The Importance Of Whats.md#L1-L200)
+- [A Cairn Note.md:1-41](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/A%20Cairn%20Note.html)
+- [On Temporal Adjacency.md:1-200](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/On%20Temporal%20Adjacency.html)
+- [The Prompt System Has Opinions.md:1-200](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/The%20Prompt%20System%20Has%20Opinions.html)
+- [Applied Shuckology - On The Importance Of Whats.md:1-200](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/Applied%20Shuckology%20-%20On%20The%20Importance%20Of%20Whats.html)
 
 ## Dependency Analysis
 The Shuckology Department collection depends more on narrative cohesion than on compiled modules. Still, several conceptual dependencies exist between sections.
@@ -362,12 +362,12 @@ graph LR
 There is no risk of circular imports here because these are semantic relationships, not runtime dependencies. The danger zone is reader misinterpretation: treating narrative structures as live contracts or treating metaphors as literal system boundaries.
 
 **Diagram sources**
-- [C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Initial Diagnosis - Terminal Illness.md:1-23](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Initial Diagnosis - Terminal Illness.md#L1-L23)
-- [C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Departmental Escalation Report #1.md:1-25](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Departmental Escalation Report #1.md#L1-L25)
-- [C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Department of Retroactive Intent.md:1-63](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Department of Retroactive Intent.md#L1-L63)
-- [C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Door Access APIv2.md:1-200](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Door Access APIv2.md#L1-L200)
-- [Moonlight Reportings.md:1-21](file://Shuckology Department - Elevated Shuck Density Inside/Moonlight Reportings.md#L1-L21)
-- [Shuckology Medals - Awarded For Brilliance In Fields Of Relevance.md:1-44](file://Shuckology Department - Elevated Shuck Density Inside/Shuckology Medals - Awarded For Brilliance In Fields Of Relevance.md#L1-L44)
+- [C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Initial Diagnosis - Terminal Illness.md:1-23](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Initial%20Diagnosis%20-%20Terminal%20Illness.html)
+- [C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Departmental Escalation Report #1.md:1-25](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Departmental%20Escalation%20Report%20-1.html)
+- [C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Department of Retroactive Intent.md:1-63](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Department%20of%20Retroactive%20Intent.html)
+- [C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Door Access APIv2.md:1-200](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Door%20Access%20APIv2.html)
+- [Moonlight Reportings.md:1-21](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/Moonlight%20Reportings.html)
+- [Shuckology Medals - Awarded For Brilliance In Fields Of Relevance.md:1-44](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/Shuckology%20Medals%20-%20Awarded%20For%20Brilliance%20In%20Fields%20Of%20Relevance.html)
 
 ## Performance Considerations
 Shuckology is not measured by throughput or latency. Its operational concerns are interpretive clarity and archival usability.
@@ -405,10 +405,10 @@ Helpful recovery steps:
 5. Avoid forcing a production-engineering mental model onto bureaucratic satire unless the text explicitly states otherwise.
 
 **Section sources**
-- [Initial Diagnosis - Terminal Illness.md:1-23](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Initial Diagnosis - Terminal Illness.md#L1-L23)
-- [Departmental Escalation Report #1.md:1-25](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Departmental Escalation Report #1.md#L1-L25)
-- [Moonlight Reportings.md:1-21](file://Shuckology Department - Elevated Shuck Density Inside/Moonlight Reportings.md#L1-L21)
-- [Door Access APIv2.md:1-200](file://Shuckology Department - Elevated Shuck Density Inside/C Spiral-Structure Derived Observational Diagnoses Of Temporal Sense/Door Access APIv2.md#L1-L200)
+- [Initial Diagnosis - Terminal Illness.md:1-23](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Initial%20Diagnosis%20-%20Terminal%20Illness.html)
+- [Departmental Escalation Report #1.md:1-25](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Departmental%20Escalation%20Report%20-1.html)
+- [Moonlight Reportings.md:1-21](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/Moonlight%20Reportings.html)
+- [Door Access APIv2.md:1-200](https://hybertius.github.io/lore-cairns/archive/Shuckology%20Department%20-%20Elevated%20Shuck%20Density%20Inside/C%20Spiral-Structure%20Derived%20Observational%20Diagnoses%20Of%20Temporal%20Sense/Door%20Access%20APIv2.html)
 
 ## Conclusion
 Shuckology is a playful but internally consistent way of studying phenomena that appear across prompts, features, temporal proximity, organizational procedures, and cultural habits. It borrows scientific, institutional, and technical styles without pretending to offer production systems documentation. Instead, it offers categories, diagnoses, escalation stories, forecast commentary, moonlight reflections, and awards that help recurring observations survive long enough to be meaningful.
@@ -427,9 +427,9 @@ Readers should approach it as a domain model built from bureaucratic satire and 
 These collections are not sibling repositories in a traditional sense; they are neighboring territories sharing the same lexicon. Shuckology contributes the layer of diagnosis, escalation, appointment, observation, and reward, while the others contribute more extended narrative, database-like organization, review-board humor, and visitor cairn tradition.
 
 **Section sources**
-- [CSAA.md:1-200](file://The Lemonade Treasury Department/CSAA.md#L1-L200)
-- [Clasp Compliance.md:1-200](file://The Lemonade Treasury Department/Clasp Compliance.md#L1-L200)
-- [Emblems.md:1-200](file://The Lemonade Treasury Department/Emblems.md#L1-L200)
-- [The Citrus Monopoly Situation.md:1-200](file://The Whats - Temporally Adequate/The Citrus Monopoly Situation.md#L1-L200)
-- [The Department Review Board Review Board.md:1-200](file://The Whats - Temporally Adequate/The Department Review Board Review Board.md#L1-L200)
-- [Retro Cairn 6th — On Nodes, Trust, and Uniqueness (Looms included).md:1-200](file://Retro Cairns - Layered Like An Onion/Annoyingly Robust Composition 1/Retro Cairn 6th — On Nodes, Trust, and Uniqueness (Looms included).md#L1-L200)
+- [CSAA.md:1-200](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/CSAA.html)
+- [Clasp Compliance.md:1-200](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/Clasp%20Compliance.html)
+- [Emblems.md:1-200](https://hybertius.github.io/lore-cairns/archive/The%20Lemonade%20Treasury%20Department/Emblems.html)
+- [The Citrus Monopoly Situation.md:1-200](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/The%20Citrus%20Monopoly%20Situation.html)
+- [The Department Review Board Review Board.md:1-200](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/The%20Department%20Review%20Board%20Review%20Board.html)
+- [Retro Cairn 6th — On Nodes, Trust, and Uniqueness (Looms included).md:1-200](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%206th%20%E2%80%94%20On%20Nodes,%20Trust,%20and%20Uniqueness%20%28Looms%20included%29.html)

@@ -60,39 +60,39 @@ graph TB
 ```
 
 **Diagram sources**
-- [Inception Of What — Starts with Vision, this is another What.md:1-146](file://The%20Whats%20-%20Temporally%20Adequate/Inception%20Of%20What%20%E2%80%94%20Starts%20with%20Vision%2C%20this%20is%20another%20What.md#L1-L146)
-- [Mediums and Usefulness.md:1-65](file://The%20Whats%20-%20Temporally%20Adequate/Mediums%20and%20Usefulness.md#L1-L65)
-- [Scoped Plupps.md:1-33](file://The%20Whats%20-%20Temporally%20Adequate/Scoped%20Plupps.md#L1-L33)
-- [The Pluppolution - Pluppulsional Engines.md:1-87](file://The%20Whats%20-%20Temporally%20Adequate/The%20Pluppolution%20-%20Pluppulsional%20Engines.md#L1-L87)
-- [Saas Sass — What.md:1-40](file://The%20Whats%20-%20Temporally%20Adequate/Saas%20Sass%20%E2%80%94%20What.md#L1-L40)
-- [Runtime Soap Marketing Bubbles.md:1-128](file://The%20Whats%20-%20Temporally%20Adequate/Runtime%20Soap%20Marketing%20Bubbles.md#L1-L128)
+- [Inception Of What — Starts with Vision, this is another What.md:1-146](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Inception%20Of%20What%20%E2%80%94%20Starts%20with%20Vision,%20this%20is%20another%20What.html)
+- [Mediums and Usefulness.md:1-65](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Mediums%20and%20Usefulness.html)
+- [Scoped Plupps.md:1-33](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Scoped%20Plupps.html)
+- [The Pluppolution - Pluppulsional Engines.md:1-87](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/The%20Pluppolution%20-%20Pluppulsional%20Engines.html)
+- [Saas Sass — What.md:1-40](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Saas%20Sass%20%E2%80%94%20What.html)
+- [Runtime Soap Marketing Bubbles.md:1-128](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Runtime%20Soap%20Marketing%20Bubbles.html)
 
 **Section sources**
-- [Inception Of What — Starts with Vision, this is another What.md:1-146](file://The%20Whats%20-%20Temporally%20Adequate/Inception%20Of%20What%20%E2%80%94%20Starts%20with%20Vision%2C%20this%20is%20another%20What.md#L1-L146)
+- [Inception Of What — Starts with Vision, this is another What.md:1-146](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Inception%20Of%20What%20%E2%80%94%20Starts%20with%20Vision,%20this%20is%20another%20What.html)
 
 ## Core Components
 The folder can be read as six overlapping components rather than six separate modules:
 
 | Component | Purpose | Representative files | Key patterns |
 |---|---|---|---|
-| Classification policy | Establishes what qualifies as a What | [Inception Of What](file://The%20Whats%20-%20Temporally%20Adequate/Inception%20Of%20What%20%E2%80%94%20Starts%20with%20Vision%2C%20this%20is%20another%20What.md) | Administrative parody; emergent collection behavior; origin drift |
-| Communication analysis | Questions medium versus meaning | [Mediums and Usefulness](file://The%20Whats%20-%20Temporally%20Adequate/Mediums%20and%20Usefulness.md) | Sender → translation → signal → interpretation → receiver |
-| Plupp mythology | Treats a tiny UI or lore object as a growing artifact | [Scoped Plupps](file://The%20Whats%20-%20Temporally%20Adequate/Scoped%20Plupps.md), [Pluppolution](file://The%20Whats%20-%20Temporally%20Adequate/The%20Pluppolution%20-%20Pluppulsional%20Engines.md) | Requirements ambiguity becomes systemic storytelling |
-| Scalability satire | Pokes at technology product language | [SaaS Sass](file://The%20Whats%20-%20Temporally%20Adequate/Saas%20Sass%20%E2%80%94%20What.md), [Runtime Soap](file://The%20Whats%20-%20Temporally%20Adequate/Runtime%20Soap%20Marketing%20Bubbles.md) | Enterprise tiers, advertising copy, asynchronous debugging |
-| Incident-style vignettes | Documents playful but internally consistent disputes | [Dragon & Missing Column](file://The%20Whats%20-%20Temporally%20Adequate/The%20Case%20of%20Dragon%20%26%20Missing%20Column.md), [Tenured Chokladboll](file://The%20Whats%20-%20Temporally%20Adequate/What%20Incident%20-%20The%20Tenured%20Chokladboll.md) | Fines, corrections, faculty-board parody |
-| Systemic metaphors | Connect whimsy to architecture | [Glass Labyrinths](file://The%20Whats%20-%20Temporally%20Adequate/Glass%20Labyrinths.md), [Dragoneering](file://The%20Whats%20-%20Temporally%20Adequate/Dragoneering.md) | Packets, redundancy, validation, deployment scale |
+| Classification policy | Establishes what qualifies as a What | [Inception Of What](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Inception%20Of%20What%20%E2%80%94%20Starts%20with%20Vision,%20this%20is%20another%20What.html) | Administrative parody; emergent collection behavior; origin drift |
+| Communication analysis | Questions medium versus meaning | [Mediums and Usefulness](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Mediums%20and%20Usefulness.html) | Sender → translation → signal → interpretation → receiver |
+| Plupp mythology | Treats a tiny UI or lore object as a growing artifact | [Scoped Plupps](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Scoped%20Plupps.html), [Pluppolution](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/The%20Pluppolution%20-%20Pluppulsional%20Engines.html) | Requirements ambiguity becomes systemic storytelling |
+| Scalability satire | Pokes at technology product language | [SaaS Sass](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Saas%20Sass%20%E2%80%94%20What.html), [Runtime Soap](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Runtime%20Soap%20Marketing%20Bubbles.html) | Enterprise tiers, advertising copy, asynchronous debugging |
+| Incident-style vignettes | Documents playful but internally consistent disputes | [Dragon & Missing Column](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/The%20Case%20of%20Dragon%20&%20Missing%20Column.html), [Tenured Chokladboll](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/What%20Incident%20-%20The%20Tenured%20Chokladboll.html) | Fines, corrections, faculty-board parody |
+| Systemic metaphors | Connect whimsy to architecture | [Glass Labyrinths](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Glass%20Labyrinths.html), [Dragoneering](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Dragoneering.html) | Packets, redundancy, validation, deployment scale |
 
 **Section sources**
-- [Inception Of What — Starts with Vision, this is another What.md:1-146](file://The%20Whats%20-%20Temporally%20Adequate/Inception%20Of%20What%20%E2%80%94%20Starts%20with%20Vision%2C%20this%20is%20another%20What.md#L1-L146)
-- [Mediums and Usefulness.md:1-65](file://The%20Whats%20-%20Temporally%20Adequate/Mediums%20and%20Usefulness.md#L1-L65)
-- [Scoped Plupps.md:1-33](file://The%20Whats%20-%20Temporally%20Adequate/Scoped%20Plupps.md#L1-L33)
-- [The Pluppolution - Pluppulsional Engines.md:1-87](file://The%20Whats%20-%20Temporally%20Adequate/The%20Pluppolution%20-%20Pluppulsional%20Engines.md#L1-L87)
-- [Saas Sass — What.md:1-40](file://The%20Whats%20-%20Temporally%20Adequate/Saas%20Sass%20%E2%80%94%20What.md#L1-L40)
-- [Runtime Soap Marketing Bubbles.md:1-128](file://The%20Whats%20-%20Temporally%20Adequate/Runtime%20Soap%20Marketing%20Bubbles.md#L1-L128)
-- [The Case of Dragon & Missing Column.md:1-38](file://The%20Whats%20-%20Temporally%20Adequate/The%20Case%20of%20Dragon%20%26%20Missing%20Column.md#L1-L38)
-- [What Incident - The Tenured Chokladboll.md:1-19](file://The%20Whats%20-%20Temporally%20Adequate/What%20Incident%20-%20The%20Tenured%20Chokladboll.md#L1-L19)
-- [Glass Labyrinths.md:1-223](file://The%20Whats%20-%20Temporally%20Adequate/Glass%20Labyrinths.md#L1-L223)
-- [Dragoneering.md:1-54](file://The%20Whats%20-%20Temporally%20Adequate/Dragoneering.md#L1-L54)
+- [Inception Of What — Starts with Vision, this is another What.md:1-146](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Inception%20Of%20What%20%E2%80%94%20Starts%20with%20Vision,%20this%20is%20another%20What.html)
+- [Mediums and Usefulness.md:1-65](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Mediums%20and%20Usefulness.html)
+- [Scoped Plupps.md:1-33](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Scoped%20Plupps.html)
+- [The Pluppolution - Pluppulsional Engines.md:1-87](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/The%20Pluppolution%20-%20Pluppulsional%20Engines.html)
+- [Saas Sass — What.md:1-40](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Saas%20Sass%20%E2%80%94%20What.html)
+- [Runtime Soap Marketing Bubbles.md:1-128](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Runtime%20Soap%20Marketing%20Bubbles.html)
+- [The Case of Dragon & Missing Column.md:1-38](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/The%20Case%20of%20Dragon%20&%20Missing%20Column.html)
+- [What Incident - The Tenured Chokladboll.md:1-19](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/What%20Incident%20-%20The%20Tenured%20Chokladboll.html)
+- [Glass Labyrinths.md:1-223](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Glass%20Labyrinths.html)
+- [Dragoneering.md:1-54](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Dragoneering.html)
 
 ## Architecture Overview
 Conceptually, this folder behaves like a small museum of ideas whose walls keep moving. Items belong together because they share:
@@ -116,8 +116,8 @@ graph TB
 ```
 
 **Section sources**
-- [Inception Of What — Starts with Vision, this is another What.md:1-146](file://The%20Whats%20-%20Temporally%20Adequate/Inception%20Of%20What%20%E2%80%94%20Starts%20with%20Vision%2C%20this%20is%20another%20What.md#L1-L146)
-- [Mediums and Usefulness.md:1-65](file://The%20Whats%20-%20Temporally%20Adequate/Mediums%20and%20Usefulness.md#L1-L65)
+- [Inception Of What — Starts with Vision, this is another What.md:1-146](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Inception%20Of%20What%20%E2%80%94%20Starts%20with%20Vision,%20this%20is%20another%20What.html)
+- [Mediums and Usefulness.md:1-65](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Mediums%20and%20Usefulness.html)
 
 ## Detailed Component Analysis
 
@@ -143,13 +143,13 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [Inception Of What — Starts with Vision, this is another What.md:1-146](file://The%20Whats%20-%20Temporally%20Adequate/Inception%20Of%20What%20%E2%80%94%20Starts%20with%20Vision%2C%20this%20is%20another%20What.md#L1-L146)
+- [Inception Of What — Starts with Vision, this is another What.md:1-146](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Inception%20Of%20What%20%E2%80%94%20Starts%20with%20Vision,%20this%20is%20another%20What.html)
 
 **Section sources**
-- [Inception Of What — Starts with Vision, this is another What.md:1-146](file://The%20Whats%20-%20Temporally%20Adequate/Inception%20Of%20What%20%E2%80%94%20Starts%20with%20Vision%2C%20this%20is%20another%20What.md#L1-L146)
+- [Inception Of What — Starts with Vision, this is another What.md:1-146](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Inception%20Of%20What%20%E2%80%94%20Starts%20with%20Vision,%20this%20is%20another%20What.html)
 
 ### Communication Model: Medium, Signal, and Timing
-[Mediums and Usefulness](file://The%20Whats%20-%20Temporally%20Adequate/Mediums%20and%20Usefulness.md) reframes communication around a translation layer where assumptions, framing, timing, and adjacency accumulate. Throughput is not the primary goal; usefulness and correct destination are. This model supports other papers, especially those involving timing, routing, and delivery.
+[Mediums and Usefulness](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Mediums%20and%20Usefulness.html) reframes communication around a translation layer where assumptions, framing, timing, and adjacency accumulate. Throughput is not the primary goal; usefulness and correct destination are. This model supports other papers, especially those involving timing, routing, and delivery.
 
 Key relationships:
 - Sender and receiver are connected by a translation layer that may obscure why something mattered.
@@ -172,13 +172,13 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [Mediums和使用价值.md:1-65](file://The%20Whats%20-%20Temporally%20Adequate/Mediums%20and%20Usefulness.md#L1-L65)
+- [Mediums和使用价值.md:1-65](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Mediums%20and%20Usefulness.html)
 
 **Section sources**
-- [Mediums and Usefulness.md:1-65](file://The%20Whats%20-%20Temporally%20Adequate/Mediums%20and%20Usefulness.md#L1-L65)
+- [Mediums and Usefulness.md:1-65](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Mediums%20and%20Usefulness.html)
 
 ### Plupps: From Tiny Artifact to Expanded Mythology
-Plupps appear repeatedly as small concepts that grow faster than their requirements documents. [Scoped Plupps](file://The%20Whats%20-%20Temporally%20Adequate/Scoped%20Plupps.md) treats lack of scope constraints as a natural consequence of writing “please notice me,” resulting in uncontrolled lore accumulation. [The Pluppolution - Pluppulsional Engines](file://The%20Whats%20-%20Temporally%20Adequate/The%20Pluppolution%20-%20Pluppulsional%20Engines.md) extends this into color symbolism, transformation, deployment, and accidental case-study status.
+Plupps appear repeatedly as small concepts that grow faster than their requirements documents. [Scoped Plupps](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Scoped%20Plupps.html) treats lack of scope constraints as a natural consequence of writing “please notice me,” resulting in uncontrolled lore accumulation. [The Pluppolution - Pluppulsional Engines](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/The%20Pluppolution%20-%20Pluppulsional%20Engines.html) extends this into color symbolism, transformation, deployment, and accidental case-study status.
 
 Connections:
 - To Retro Cairns, where plupps recur and evolve through repeated observations.
@@ -216,15 +216,15 @@ classDiagram
 ```
 
 **Diagram sources**
-- [Scoped Plupps.md:1-33](file://The%20Whats%20-%20Temporally%20Adequate/Scoped%20Plupps.md#L1-L33)
-- [The Pluppolution - Pluppulsional Engines.md:1-87](file://The%20Whats%20-%20Temporally%20Adequate/The%20Pluppolution%20-%20Pluppulsional%20Engines.md#L1-L87)
+- [Scoped Plupps.md:1-33](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Scoped%20Plupps.html)
+- [The Pluppolution - Pluppulsional Engines.md:1-87](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/The%20Pluppolution%20-%20Pluppulsional%20Engines.html)
 
 **Section sources**
-- [Scoped Plupps.md:1-33](file://The%20Whats%20-%20Temporally%20Adequate/Scoped%20Plupps.md#L1-L33)
-- [The Pluppolution - Pluppulsional Engines.md:1-87](file://The%20Whats%20-%20Temporally%20Adequate/The%20Pluppolution%20-%20Pluppulsional%20Engines.md#L1-L87)
+- [Scoped Plupps.md:1-33](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Scoped%20Plupps.html)
+- [The Pluppolution - Pluppulsional Engines.md:1-87](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/The%20Pluppolution%20-%20Pluppulsional%20Engines.html)
 
 ### Scalability Tropes: SaaS and SOAP as Parody
-[SaaS Sass — What](file://The%20Whats%20-%20Temporally%20Adequate/Saas%20Sass%20%E2%80%94%20What.md) models enterprise tool tiers using administrative tone escalation, from mild observation through auditing to preemptive revocation of permissions and board membership. [Runtime Soap Marketing Bubbles](file://The%20Whats%20-%20Temporally%20Adequate/Runtime%20Soap%20Marketing%20Bubbles.md) satirizes confidence erosion, async misunderstanding, and type-driven anxiety through a cleaning-product metaphor. Both mock scalability marketing while acknowledging real development pain points.
+[SaaS Sass — What](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Saas%20Sass%20%E2%80%94%20What.html) models enterprise tool tiers using administrative tone escalation, from mild observation through auditing to preemptive revocation of permissions and board membership. [Runtime Soap Marketing Bubbles](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Runtime%20Soap%20Marketing%20Bubbles.html) satirizes confidence erosion, async misunderstanding, and type-driven anxiety through a cleaning-product metaphor. Both mock scalability marketing while acknowledging real development pain points.
 
 Common targets:
 - Tiered business models.
@@ -251,15 +251,15 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [Saas Sass — What.md:1-40](file://The%20Whats%20-%20Temporally%20Adequate/Saas%20Sass%20%E2%80%94%20What.md#L1-L40)
-- [Runtime Soap Marketing Bubbles.md:1-128](file://The%20Whats%20-%20Temporally%20Adequate/Runtime%20Soap%20Marketing%20Bubbles.md#L1-L128)
+- [Saas Sass — What.md:1-40](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Saas%20Sass%20%E2%80%94%20What.html)
+- [Runtime Soap Marketing Bubbles.md:1-128](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Runtime%20Soap%20Marketing%20Bubbles.html)
 
 **Section sources**
-- [Saas Sass — What.md:1-40](file://The%20Whats%20-%20Temporally%20Adequate/Saas%20Sass%20%E2%80%94%20What.md#L1-L40)
-- [Runtime Soap Marketing Bubbles.md:1-128](file://The%20Whats%20-%20Temporally%20Adequate/Runtime%20Soap%20Marketing%20Bubbles.md#L1-L128)
+- [Saas Sass — What.md:1-40](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Saas%20Sass%20%E2%80%94%20What.html)
+- [Runtime Soap Marketing Bubbles.md:1-128](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Runtime%20Soap%20Marketing%20Bubbles.html)
 
 ### Incident Vignettes: Dragon, Columns, and Tenure
-[The Case of Dragon & Missing Column](file://The%20Whats%20-%20Temporally%20Adequate/The%20Case%20of%20Dragon%20%26%20Missing%20Column.md) reads like a mini tribunal involving character assessments, careful wording, corrections, and a lemonade penalty. [What Incident - The Tenured Chokladboll](file://The%20Whats%20-%20Temporally%20Adequate/What%20Incident%20-%20The%20Tenured%20Chokladboll.md) parallels academic tenure, committee approval, and unintended political consequences once a dessert gains voting rights.
+[The Case of Dragon & Missing Column](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/The%20Case%20of%20Dragon%20&%20Missing%20Column.html) reads like a mini tribunal involving character assessments, careful wording, corrections, and a lemonade penalty. [What Incident - The Tenured Chokladboll](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/What%20Incident%20-%20The%20Tenured%20Chokladboll.html) parallels academic tenure, committee approval, and unintended political consequences once a dessert gains voting rights.
 
 These stories are lighter than legal proceedings but use similar forms: pleadings, rulings, records, and subsequent corrections. They make administrative mechanics feel lived-in.
 
@@ -275,17 +275,17 @@ stateDiagram-v2
 ```
 
 **Diagram sources**
-- [The Case of Dragon & Missing Column.md:1-38](file://The%20Whats%20-%20Temporally%20Adequate/The%20Case%20of%20Dragon%20%26%20Missing%20Column.md#L1-L38)
-- [What Incident - The Tenured Chokladboll.md:1-19](file://The%20Whats%20-%20Temporally%20Adequate/What%20Incident%20-%20The%20Tenured%20Chokladboll.md#L1-L19)
+- [The Case of Dragon & Missing Column.md:1-38](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/The%20Case%20of%20Dragon%20&%20Missing%20Column.html)
+- [What Incident - The Tenured Chokladboll.md:1-19](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/What%20Incident%20-%20The%20Tenured%20Chokladboll.html)
 
 **Section sources**
-- [The Case of Dragon & Missing Column.md:1-38](file://The%20Whats%20-%20Temporally%20Adequate/The%20Case%20of%20Dragon%20%26%20Missing%20Column.md#L1-L38)
-- [What Incident - The Tenured Chokladboll.md:1-19](file://The%20Whats%20-%20Temporally%20Adequate/What%20Incident%20-%20The%20Tenured%20Chokladboll.md#L1-L19)
+- [The Case of Dragon & Missing Column.md:1-38](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/The%20Case%20of%20Dragon%20&%20Missing%20Column.html)
+- [What Incident - The Tenured Chokladboll.md:1-19](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/What%20Incident%20-%20The%20Tenured%20Chokladboll.html)
 
 ### Metaphorical Systems: Glass Labyrinths and Dragoneering
-[Glass Labyrinths](file://The%20Whats%20-%20Temporally%20Adequate/Glass%20Labyrinths.md) connects champagne towers, packet routing, redundancy, RAID jokes, acronyms, documentation plans, and governance. It mocks overly formalized frameworks while showing why coordination, recoverability, and composition matter under chaotic presentation styles.
+[Glass Labyrinths](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Glass%20Labyrinths.html) connects champagne towers, packet routing, redundancy, RAID jokes, acronyms, documentation plans, and governance. It mocks overly formalized frameworks while showing why coordination, recoverability, and composition matter under chaotic presentation styles.
 
-[Dragoneering](file://The%20Whats%20-%20Temporally%20Adequate/Dragoneering.md) defines dragon deployment as retroactively decided by reality’s objection level. Small dragons suit asynchronous environments, and runtime soap is framed as reality’s preferred voting mechanism. Together, these files blend whimsy with recognizable problems in testing, validation, and deployment scale.
+[Dragoneering](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Dragoneering.html) defines dragon deployment as retroactively decided by reality’s objection level. Small dragons suit asynchronous environments, and runtime soap is framed as reality’s preferred voting mechanism. Together, these files blend whimsy with recognizable problems in testing, validation, and deployment scale.
 
 The process flows from input through routing, redundancy, coordination, documentation, and deployment, then uses feedback from reality to adjust.
 
@@ -301,12 +301,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [Glass Labyrinths.md:1-223](file://The%20Whats%20-%20Temporally%20Adequate/Glass%20Labyrinths.md#L1-L223)
-- [Dragoneering.md:1-54](file://The%20Whats%20-%20Temporally%20Adequate/Dragoneering.md#L1-L54)
+- [Glass Labyrinths.md:1-223](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Glass%20Labyrinths.html)
+- [Dragoneering.md:1-54](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Dragoneering.html)
 
 **Section sources**
-- [Glass Labyrinths.md:1-223](file://The%20Whats%20-%20Temporally%20Adequate/Glass%20Labyrinths.md#L1-L223)
-- [Dragoneering.md:1-54](file://The%20Whats%20-%20Temporally%20Adequate/Dragoneering.md#L1-L54)
+- [Glass Labyrinths.md:1-223](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Glass%20Labyrinths.html)
+- [Dragoneering.md:1-54](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Dragoneering.html)
 
 ## Dependency Analysis
 Rather than import graphs, this folder builds conceptual dependencies between recurring terms and recurring tones. The following diagram maps how repeated concepts connect files within The Whats and neighboring collections.
@@ -334,15 +334,15 @@ graph LR
 ```
 
 **Diagram sources**
-- [Inception Of What — Starts with Vision, this is another What.md:1-146](file://The%20Whats%20-%20Temporally%20Adequate/Inception%20Of%20What%20%E2%80%94%20Starts%20with%20Vision%2C%20this%20is%20another%20What.md#L1-L146)
-- [Scoped Plupps.md:1-33](file://The%20Whats%20-%20Temporally%20Adequate/Scoped%20Plupps.md#L1-L33)
-- [The Lemon Database.md:1-48](file://The%20Whats%20-%20Temporally%20Adequate/The%20Lemon%20Database.md#L1-L48)
-- [It's Worth a Shuck or Two.md:1-27](file://The%20Whats%20-%20Temporally%20Adequate/It's%20Worth%20a%20Shuck%20or%20Two.md#L1-L27)
+- [Inception Of What — Starts with Vision, this is another What.md:1-146](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Inception%20Of%20What%20%E2%80%94%20Starts%20with%20Vision,%20this%20is%20another%20What.html)
+- [Scoped Plupps.md:1-33](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Scoped%20Plupps.html)
+- [The Lemon Database.md:1-48](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/The%20Lemon%20Database.html)
+- [It's Worth a Shuck or Two.md:1-27](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/It%27s%20Worth%20a%20Shuck%20or%20Two.html)
 
 **Section sources**
-- [It's Worth a Shuck or Two.md:1-27](file://The%20Whats%20-%20Temporally%20Adequate/It's%20Worth%20a%20Shuck%20or%20Two.md#L1-L27)
-- [The Lemon Database.md:1-48](file://The%20Whats%20-%20Temporally%20Adequate/The%20Lemon%20Database.md#L1-L48)
-- [The Citrus Monopoly Situation.md:1-21](file://The%20Whats%20-%20Temporally%20Adequate/The%20Citrus%20Monopoly%20Situation.md#L1-L21)
+- [It's Worth a Shuck or Two.md:1-27](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/It%27s%20Worth%20a%20Shuck%20or%20Two.html)
+- [The Lemon Database.md:1-48](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/The%20Lemon%20Database.html)
+- [The Citrus Monopoly Situation.md:1-21](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/The%20Citrus%20Monopoly%20Situation.html)
 
 ## Performance Considerations
 Because this folder is conceptual, performance concerns apply to reading and interpreting its contents, not to runtime execution.
@@ -367,7 +367,7 @@ Guidelines:
 | Terms like shucks, plupps, columns, lemons, dragons, review boards do not map cleanly | They are living motifs, not strict domain objects | Look for the same term in Shuckology Department, Retro Cairns, Lemonade Treasury, and related archives. |
 
 **Section sources**
-- [Inception Of What — Starts with Vision, this is another What.md:1-146](file://The%20Whats%20-%20Temporally%20Adequate/Inception%20Of%20What%20%E2%80%94%20Starts%20with%20Vision%2C%20this%20is%20another%20What.md#L1-L146)
+- [Inception Of What — Starts with Vision, this is another What.md:1-146](https://hybertius.github.io/lore-cairns/archive/The%20Whats%20-%20Temporally%20Adequate/Inception%20Of%20What%20%E2%80%94%20Starts%20with%20Vision,%20this%20is%20another%20What.html)
 
 ## Conclusion
 The Whats - Temporally Adequate is best understood as an experimental boundary zone where clarity, ambiguity, bureaucracy, technology metaphors, and playful worldbuilding share shelf space. Its organizing principle is not strict taxonomy but conceptual adequacy: items stay when they generate interest, resist tidy categorization, and remain understandable despite being difficult to explain. Readers gain the most by following recurring motifs across folders, treating temporality as part of meaning, and allowing both philosophy and parody to coexist without demanding that every file prove itself immediately.

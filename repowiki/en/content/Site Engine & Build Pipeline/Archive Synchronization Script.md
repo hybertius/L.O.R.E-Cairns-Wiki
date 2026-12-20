@@ -53,7 +53,7 @@ graph TB
 [No sources needed since this diagram shows conceptual layout rather than mapping to specific code structure lines]
 
 **Section sources**
-- [sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
+- [sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
 
 ## Core Components
 The script is compact but performs several important responsibilities:
@@ -69,7 +69,7 @@ The script is compact but performs several important responsibilities:
 | File copying | Reads source files as UTF-8 text, applies normalization, and writes destination files. |
 
 **Section sources**
-- [sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
+- [sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
 
 ## Architecture Overview
 At runtime, the script executes in this order:
@@ -111,10 +111,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [sync-archive.mjs:4-7](file://site/scripts/sync-archive.mjs#L4-L7)
-- [sync-archive.mjs:9-10](file://site/scripts/sync-archive.mjs#L9-L10)
-- [sync-archive.mjs:12-38](file://site/scripts/sync-archive.mjs#L12-L38)
-- [sync-archive.mjs:40-42](file://site/scripts/sync-archive.mjs#L40-L42)
+- [sync-archive.mjs:4-7](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L4-L7)
+- [sync-archive.mjs:9-10](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L9-L10)
+- [sync-archive.mjs:12-38](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L12-L38)
+- [sync-archive.mjs:40-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L40-L42)
 
 ## Detailed Component Analysis
 
@@ -142,10 +142,10 @@ flowchart LR
 ```
 
 **Diagram sources**
-- [sync-archive.mjs:4-7](file://site/scripts/sync-archive.mjs#L4-L7)
+- [sync-archive.mjs:4-7](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L4-L7)
 
 **Section sources**
-- [sync-archive.mjs:1-7](file://site/scripts/sync-archive.mjs#L1-L7)
+- [sync-archive.mjs:1-7](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L7)
 
 ### Archive Cleanup and Initialization
 On startup, the script removes the archive directory recursively using `rm` with force semantics. It then immediately re-creates the same archive path with `mkdir`.
@@ -162,7 +162,7 @@ Error considerations:
 - If creation fails, directory traversal may still start but file writes will fail when attempting to create destination paths.
 
 **Section sources**
-- [sync-archive.mjs:9-10](file://site/scripts/sync-archive.mjs#L9-L10)
+- [sync-archive.mjs:9-10](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L9-L10)
 
 ### File Traversal Algorithm
 The core traversal is implemented in the async function that walks the repository tree:
@@ -194,10 +194,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [sync-archive.mjs:12-38](file://site/scripts/sync-archive.mjs#L12-L38)
+- [sync-archive.mjs:12-38](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L12-L38)
 
 **Section sources**
-- [sync-archive.mjs:12-38](file://site/scripts/sync-archive.mjs#L12-L38)
+- [sync-archive.mjs:12-38](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L12-L38)
 
 ### Exclusion Rules
 The following entry names are explicitly skipped anywhere they appear during traversal:
@@ -213,7 +213,7 @@ These checks happen early in the loop, avoiding unnecessary recursion and file r
 Note: This implementation compares entry names literally. Therefore, platform casing differences do not automatically make `.git`, `Site`, or `NODE_MODULES` safe. Consumers should ensure consistent naming or extend filters if necessary.
 
 **Section sources**
-- [sync-archive.mjs:13-18](file://site/scripts/sync-archive.mjs#L13-L18)
+- [sync-archive.mjs:13-18](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L13-L18)
 
 ### Filename Normalization
 Filenames undergo two transformations:
@@ -251,10 +251,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [sync-archive.mjs:32-34](file://site/scripts/sync-archive.mjs#L32-L34)
+- [sync-archive.mjs:32-34](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L32-L34)
 
 **Section sources**
-- [sync-archive.mjs:31-34](file://site/scripts/sync-archive.mjs#L31-L34)
+- [sync-archive.mjs:31-34](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L31-L34)
 
 ### File Extension Filtering
 Only files whose lowercase names end with `.md` are copied. This means:
@@ -271,7 +271,7 @@ Only files whose lowercase names end with `.md` are copied. This means:
 The check combines a regular-file test with case-insensitive extension matching.
 
 **Section sources**
-- [sync-archive.mjs:25-30](file://site/scripts/sync-archive.mjs#L25-L30)
+- [sync-archive.mjs:25-30](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L25-L30)
 
 ### Content Normalization
 After reading each Markdown file, the script replaces encoded hash sequences with hyphens:
@@ -283,7 +283,7 @@ This complements the filename path transformation. It helps avoid VitePress trea
 Because `readFile` opens the source as UTF-8, this operation works directly on string content. However, this also implies that non-UTF-8 files can cause encoding errors.
 
 **Section sources**
-- [sync-archive.mjs:36-37](file://site/scripts/sync-archive.mjs#L36-L37)
+- [sync-archive.mjs:36-37](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L36-L37)
 
 ### Cross-Platform Path Resolution
 The script delegates cross-platform concerns to Node.js path utilities:
@@ -303,8 +303,8 @@ Expected behavior across platforms:
 | Rooted paths on Windows | Node.js handles drive letters and absolute roots transparently. |
 
 **Section sources**
-- [sync-archive.mjs:1-2](file://site/scripts/sync-archive.mjs#L1-L2)
-- [sync-archive.mjs:4-7](file://site/scripts/sync-archive.mjs#L4-L7)
+- [sync-archive.mjs:1-2](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L2)
+- [sync-archive.mjs:4-7](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L4-L7)
 
 ### Filesystem Operations Summary
 | Operation | API | Purpose |
@@ -318,9 +318,9 @@ Expected behavior across platforms:
 All I/O is asynchronous and awaited. Errors are not caught locally, so exceptions propagate through the Promise chain returned by `await`.
 
 **Section sources**
-- [sync-archive.mjs:1](file://site/scripts/sync-archive.mjs#L1)
-- [sync-archive.mjs:9-10](file://site/scripts/sync-archive.mjs#L9-L10)
-- [sync-archive.mjs:12-38](file://site/scripts/sync-archive.mjs#L12-L38)
+- [sync-archive.mjs:1](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1)
+- [sync-archive.mjs:9-10](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L9-L10)
+- [sync-archive.mjs:12-38](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L12-L38)
 
 ### Error Handling Strategy
 Current behavior:
@@ -346,7 +346,7 @@ Recommended future hardening would include:
 - Controlled concurrency for large repositories.
 
 **Section sources**
-- [sync-archive.mjs:9-38](file://site/scripts/sync-archive.mjs#L9-L38)
+- [sync-archive.mjs:9-38](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L9-L38)
 
 ## Dependency Analysis
 The script uses only built-in Node.js modules:
@@ -367,10 +367,10 @@ graph TD
 ```
 
 **Diagram sources**
-- [sync-archive.mjs:1-2](file://site/scripts/sync-archive.mjs#L1-L2)
+- [sync-archive.mjs:1-2](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L2)
 
 **Section sources**
-- [sync-archive.mjs:1-3](file://site/scripts/sync-archive.mjs#L1-L3)
+- [sync-archive.mjs:1-3](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L3)
 
 ## Performance Considerations
 - **Linear traversal cost**: Every entry encountered is inspected. The dominant cost is I/O, not computation.
@@ -409,7 +409,7 @@ Optimization opportunities include:
 - Check whether deployment pipelines are locking or publishing the directory simultaneously.
 
 **Section sources**
-- [sync-archive.mjs:9-10](file://site/scripts/sync-archive.mjs#L9-L10)
+- [sync-archive.mjs:9-10](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L9-L10)
 
 ### Non-UTF-8 Markdown Causes Encoding Errors
 **Symptoms**:
@@ -427,7 +427,7 @@ Optimization opportunities include:
 - Rename or filter non-Markdown files if they were incorrectly given a `.md` suffix.
 
 **Section sources**
-- [sync-archive.mjs:36-37](file://site/scripts/sync-archive.mjs#L36-L37)
+- [sync-archive.mjs:36-37](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L36-L37)
 
 ### Unexpected Hash or Fragment Behavior in Published URLs
 **Symptoms**:
@@ -445,7 +445,7 @@ Optimization opportunities include:
 - Review affected source paths and regenerate the archive.
 
 **Section sources**
-- [sync-archive.mjs:32-37](file://site/scripts/sync-archive.mjs#L32-L37)
+- [sync-archive.mjs:32-37](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L32-L37)
 
 ### INDEX.md Not Producing index.md
 **Symptoms**:
@@ -460,7 +460,7 @@ Optimization opportunities include:
 - Regenerate the archive after renaming or moving the file.
 
 **Section sources**
-- [sync-archive.mjs:32-34](file://site/scripts/sync-archive.mjs#L32-L34)
+- [sync-archive.mjs:32-34](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L32-L34)
 
 ### Duplicate Dashes After Normalization
 **Symptoms**:
@@ -475,7 +475,7 @@ Optimization opportunities include:
 - Consider extending normalization to collapse repeated dashes in a future version.
 
 **Section sources**
-- [sync-archive.mjs:32-34](file://site/scripts/sync-archive.mjs#L32-L34)
+- [sync-archive.mjs:32-34](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L32-L34)
 
 ### Large File Memory Pressure
 **Symptoms**:
@@ -491,7 +491,7 @@ Optimization opportunities include:
 - Implement streaming or concurrency controls in a future update.
 
 **Section sources**
-- [sync-archive.mjs:36-38](file://site/scripts/sync-archive.mjs#L36-L38)
+- [sync-archive.mjs:36-38](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L36-L38)
 
 ### Git Workspace Edge Cases
 **Symptoms**:
@@ -509,7 +509,7 @@ Optimization opportunities include:
 - Inspect actual file casing, especially on mixed-case filesystems.
 
 **Section sources**
-- [sync-archive.mjs:13-18](file://site/scripts/sync-archive.mjs#L13-L18)
+- [sync-archive.mjs:13-18](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L13-L18)
 
 ## Conclusion
 The `sync-archive.mjs` script provides a simple, deterministic method for regenerating a Markdown archive under `site/docs/archive`. It preserves directory structure, excludes version control and dependency directories, filters for Markdown files, and normalizes both filenames and content for safer presentation by VitePress. Its strength is clarity and minimalism; its trade-off is a lack of robust error isolation, incrementality, streaming support, and strict validation.

@@ -55,40 +55,40 @@ graph TB
 ```
 
 **Diagram sources**
-- [site/scripts/sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
-- [site/.vitepress/config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
-- [site/tsconfig.json:1-14](file://site/tsconfig.json#L1-L14)
-- [.github/workflows/deploy-site.yml:1-59](file://.github/workflows/deploy-site.yml#L1-L59)
-- [.github/copilot-instructions.md:1-31](file://.github/copilot-instructions.md#L1-L31)
+- [site/scripts/sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
+- [site/.vitepress/config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
+- [site/tsconfig.json:1-14](https://github.com/hybertius/lore-cairns/blob/main/site/tsconfig.json#L1-L14)
+- [.github/workflows/deploy-site.yml:1-59](https://github.com/hybertius/lore-cairns/blob/main/.github/workflows/deploy-site.yml#L1-L59)
+- [.github/copilot-instructions.md:1-31](https://github.com/hybertius/lore-cairns/blob/main/.github/copilot-instructions.md#L1-L31)
 
 ## Core Components
 The toolchain has four core pieces:
 
-1. **Package definition and scripts** in [`site/package.json`](file://site/package.json):
+1. **Package definition and scripts** in [`site/package.json`](https://github.com/hybertius/lore-cairns/blob/main/site/package.json):
    - `dev`: runs archive synchronization and starts the VitePress development server.
    - `build`: synchronizes the archive, performs Vue and TypeScript type checking without emitting JavaScript, and builds the production site.
    - `preview`: serves the built site locally for final inspection.
    - `typecheck`: performs standalone type checking with `vue-tsc`.
 
-2. **Synchronization script** [`scripts/sync-archive.mjs`](file://site/scripts/sync-archive.mjs):
+2. **Synchronization script** [`scripts/sync-archive.mjs`](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs):
    - Removes and recreates `site/docs/archive`.
    - Recursively walks the repository root.
    - Copies Markdown files while skipping `node_modules`, `.git`, and `site`.
    - Normalizes paths and sanitizes `%23` sequences so VitePress can handle them reliably.
 
-3. **TypeScript and Vue compiler configuration** [`tsconfig.json`](file://site/tsconfig.json):
+3. **TypeScript and Vue compiler configuration** [`tsconfig.json`](https://github.com/hybertius/lore-cairns/blob/main/site/tsconfig.json):
    - Targets ES2022 and uses the Bundler module resolution strategy suitable for modern build tools.
    - Enables strict checks, disables emission, and includes VitePress client types, Node types, and Vue types.
    - Allows importing TypeScript extensions from VitePress configuration and enforces verbatim module syntax.
 
-4. **VitePress configuration** [`site/.vitepress/config.ts`](file://site/.vitepress/config.ts):
+4. **VitePress configuration** [`site/.vitepress/config.ts`](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts):
    - Sets the site name, description, source directory, base path, clean URLs flag, navigation links, search provider, outline label, and footer text.
 
 **Section sources**
-- [site/package.json:1-20](file://site/package.json#L1-L20)
-- [site/scripts/sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
-- [site/tsconfig.json:1-14](file://site/tsconfig.json#L1-L14)
-- [site/.vitepress/config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
+- [site/package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)
+- [site/scripts/sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
+- [site/tsconfig.json:1-14](https://github.com/hybertius/lore-cairns/blob/main/site/tsconfig.json#L1-L14)
+- [site/.vitepress/config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
 
 ## Architecture Overview
 The complete processing model integrates content synchronization, type checking, documentation building, and CI-based publishing.
@@ -124,9 +124,9 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [site/package.json:5-20](file://site/package.json#L5-L20)
-- [site/scripts/sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
-- [.github/workflows/deploy-site.yml:1-59](file://.github/workflows/deploy-site.yml#L1-L59)
+- [site/package.json:5-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L5-L20)
+- [site/scripts/sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
+- [.github/workflows/deploy-site.yml:1-59](https://github.com/hybertius/lore-cairns/blob/main/.github/workflows/deploy-site.yml#L1-L59)
 
 ## Detailed Component Analysis
 
@@ -160,11 +160,11 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [site/package.json:5-13](file://site/package.json#L5-L13)
+- [site/package.json:5-13](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L5-L13)
 
 **Section sources**
-- [site/package.json:5-13](file://site/package.json#L5-L13)
-- [.github/copilot-instructions.md:19-31](file://.github/copilot-instructions.md#L19-L31)
+- [site/package.json:5-13](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L5-L13)
+- [.github/copilot-instructions.md:19-31](https://github.com/hybertius/lore-cairns/blob/main/.github/copilot-instructions.md#L19-L31)
 
 ### Archive Synchronization Algorithm
 `snap-archive.mjs` follows this logic:
@@ -200,7 +200,7 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [site/scripts/sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
+- [site/scripts/sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
 
 Key behaviors to notice:
 
@@ -211,7 +211,7 @@ Key behaviors to notice:
 - Excluded directories prevent accidentally copying the generated site and package manager artifacts.
 
 **Section sources**
-- [site/scripts/sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
+- [site/scripts/sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
 
 ### VitePress Site Configuration
 The VitePress configuration defines:
@@ -228,7 +228,7 @@ The VitePress configuration defines:
 These settings determine how generated archive pages appear after VitePress processes them and how users navigate between curated pages and the synchronized cairns.
 
 **Section sources**
-- [site/.vitepress/config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
+- [site/.vitepress/config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
 
 ### TypeScript and Vue Compiler Integration
 The TypeScript configuration targets a modern runtime module system while remaining aligned with VitePress expectations:
@@ -249,7 +249,7 @@ The TypeScript configuration targets a modern runtime module system while remain
 Because `noEmit` is enabled, the build does not produce TypeScript outputs directly. Type checking acts as a quality gate before VitePress generates the static site.
 
 **Section sources**
-- [site/tsconfig.json:1-14](file://site/tsconfig.json#L1-L14)
+- [site/tsconfig.json:1-14](https://github.com/hybertius/lore-cairns/blob/main/site/tsconfig.json#L1-L14)
 
 ## Dependency Analysis
 The project declares its toolchain through npm metadata. All documented build packages are listed as development dependencies.
@@ -276,12 +276,12 @@ graph LR
 ```
 
 **Diagram sources**
-- [site/package.json:1-20](file://site/package.json#L1-L20)
-- [site/package-lock.json:1-20](file://site/package-lock.json#L1-L20)
+- [site/package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)
+- [site/package-lock.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package-lock.json#L1-L20)
 
 **Section sources**
-- [site/package.json:5-20](file://site/package.json#L5-L20)
-- [site/package-lock.json:1-20](file://site/package-lock.json#L1-L20)
+- [site/package.json:5-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L5-L20)
+- [site/package-lock.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package-lock.json#L1-L20)
 
 ## Development Workflow
 This section explains how to work with new cairns and iterate locally.
@@ -328,13 +328,13 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [site/package.json:5-13](file://site/package.json#L5-L13)
-- [site/.vitepress/config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
+- [site/package.json:5-13](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L5-L13)
+- [site/.vitepress/config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
 
 **Section sources**
-- [site/package.json:5-13](file://site/package.json#L5-L13)
-- [site/.vitepress/config.ts:4-25](file://site/.vitepress/config.ts#L4-L25)
-- [.github/copilot-instructions.md:6-27](file://.github/copilot-instructions.md#L6-L27)
+- [site/package.json:5-13](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L5-L13)
+- [site/.vitepress/config.ts:4-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L4-L25)
+- [.github/copilot-instructions.md:6-27](https://github.com/hybertius/lore-cairns/blob/main/.github/copilot-instructions.md#L6-L27)
 
 ## Environment Setup
 ### Node.js
@@ -350,9 +350,9 @@ Contributor instructions note that PowerShell may require `npm.cmd` if the plain
 Site submission behavior is controlled by an external endpoint value exposed to the browser. `.env.local` exists for local experimentation but must not contain credentials or private inbox information. Never place secrets in `VITE_*` variables, repository files, or public documentation.
 
 **Section sources**
-- [site/package-lock.json:1-20](file://site/package-lock.json#L1-L20)
-- [.github/workflows/deploy-site.yml:17-46](file://.github/workflows/deploy-site.yml#L17-L46)
-- [.github/copilot-instructions.md:19-31](file://.github/copilot-instructions.md#L19-L31)
+- [site/package-lock.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package-lock.json#L1-L20)
+- [.github/workflows/deploy-site.yml:17-46](https://github.com/hybertius/lore-cairns/blob/main/.github/workflows/deploy-site.yml#L17-L46)
+- [.github/copilot-instructions.md:19-31](https://github.com/hybertius/lore-cairns/blob/main/.github/copilot-instructions.md#L19-L31)
 
 ## Performance Considerations
 - The synchronization script removes and recreates the archive directory before every operation, guaranteeing accuracy at the cost of repeated filesystem work.
@@ -378,9 +378,9 @@ Site submission behavior is controlled by an external endpoint value exposed to 
 4. If Vite is involved indirectly, verify that the declared override for Vite resolves consistently with the rest of the dependency graph.
 
 **Section sources**
-- [site/package.json:5-20](file://site/package.json#L5-L20)
-- [site/package-lock.json:1-20](file://site/package-lock.json#L1-L20)
-- [.github/workflows/deploy-site.yml:22-34](file://.github/workflows/deploy-site.yml#L22-L34)
+- [site/package.json:5-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L5-L20)
+- [site/package-lock.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package-lock.json#L1-L20)
+- [.github/workflows/deploy-site.yml:22-34](https://github.com/hybertius/lore-cairns/blob/main/.github/workflows/deploy-site.yml#L22-L34)
 
 ### Stale or Missing Archived Cairns
 **Symptoms:** A newly added root Markdown file is not visible under the archive, or an old removed file persists.
@@ -399,8 +399,8 @@ Site submission behavior is controlled by an external endpoint value exposed to 
 5. Update the repository-root navigation map when the cairn needs to be discoverable.
 
 **Section sources**
-- [site/scripts/sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
-- [.github/copilot-instructions.md:6-17](file://.github/copilot-instructions.md#L6-L17)
+- [site/scripts/sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
+- [.github/copilot-instructions.md:6-17](https://github.com/hybertius/lore-cairns/blob/main/.github/copilot-instructions.md#L6-L17)
 
 ### TypeScript Compilation Errors
 **Symptoms:** `vue-tsc` reports errors even though the site renders correctly in the browser.
@@ -418,8 +418,8 @@ Site submission behavior is controlled by an external endpoint value exposed to 
 4. Avoid assumptions about untyped third-party exports unless you control their types or intentionally enable less strict behavior.
 
 **Section sources**
-- [site/tsconfig.json:1-14](file://site/tsconfig.json#L1-L14)
-- [site/package.json:9-19](file://site/package.json#L9-L19)
+- [site/tsconfig.json:1-14](https://github.com/hybertius/lore-cairns/blob/main/site/tsconfig.json#L1-L14)
+- [site/package.json:9-19](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L9-L19)
 
 ### Vue Template Type Checking Failures
 **Symptoms:** Errors related to Vue templates, props, bindings, or imported components during type checking.
@@ -436,8 +436,8 @@ Site submission behavior is controlled by an external endpoint value exposed to 
 4. If a third-party library lacks accurate types, decide explicitly whether to suppress library-wide checks (already enabled via `skipLibCheck`) or provide targeted fixes.
 
 **Section sources**
-- [site/tsconfig.json:3-14](file://site/tsconfig.json#L3-L14)
-- [site/package.json:9-19](file://site/package.json#L9-L19)
+- [site/tsconfig.json:3-14](https://github.com/hybertius/lore-cairns/blob/main/site/tsconfig.json#L3-L14)
+- [site/package.json:9-19](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L9-L19)
 
 ### Preview Shows Old Routes or Broken Links
 **Symptoms:** Navigation links do not resolve as expected after synchronization or route changes.
@@ -454,8 +454,8 @@ Site submission behavior is controlled by an external endpoint value exposed to 
 4. Remember that archive paths are derived from the repository-root structure after normalization.
 
 **Section sources**
-- [site/.vitepress/config.ts:4-25](file://site/.vitepress/config.ts#L4-L25)
-- [site/scripts/sync-archive.mjs:6-42](file://site/scripts/sync-archive.mjs#L6-L42)
+- [site/.vitepress/config.ts:4-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L4-L25)
+- [site/scripts/sync-archive.mjs:6-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L6-L42)
 
 ## CI/CD and GitHub Workflows
 GitHub Actions performs automated site deployment on pushes to `main` and supports manual trigger execution.
@@ -475,7 +475,7 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [.github/workflows/deploy-site.yml:1-59](file://.github/workflows/deploy-site.yml#L1-L59)
+- [.github/workflows/deploy-site.yml:1-59](https://github.com/hybertius/lore-cairns/blob/main/.github/workflows/deploy-site.yml#L1-L59)
 
 ### Key CI Behavior
 - **Trigger branches**: `main`.
@@ -488,8 +488,8 @@ flowchart TD
 - **Environment scope**: The deployment job attaches to the `github-pages` environment and uses a deployment ID token.
 
 **Section sources**
-- [.github/workflows/deploy-site.yml:1-59](file://.github/workflows/deploy-site.yml#L1-L59)
-- [.github/copilot-instructions.md:24-31](file://.github/copilot-instructions.md#L24-L31)
+- [.github/workflows/deploy-site.yml:1-59](https://github.com/hybertius/lore-cairns/blob/main/.github/workflows/deploy-site.yml#L1-L59)
+- [.github/copilot-instructions.md:24-31](https://github.com/hybertius/lore-cairns/blob/main/.github/copilot-instructions.md#L24-L31)
 
 ## Conclusion
 The L.O.R.E. Cairns toolchain combines a straightforward content model with predictable build and type-checking steps. Root Markdown is authoritative; `site/docs/archive` is generated; VitePress formats and publishes the site; TypeScript and Vue type checking enforce correctness before production builds. Maintainers should follow the documented scripts, preserve the configured base path and URL behavior, and rely on `npm run build` as the primary validation command for both local previews and CI-driven deployments.

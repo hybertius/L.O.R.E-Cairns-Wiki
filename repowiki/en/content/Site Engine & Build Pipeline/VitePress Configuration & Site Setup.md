@@ -62,21 +62,21 @@ graph TB
 ```
 
 **Diagram sources**
-- [site/.vitepress/config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
-- [site/.vitepress/theme/index.ts:1-4](file://site/.vitepress/theme/index.ts#L1-L4)
-- [site/.vitepress/theme/custom.css:1-124](file://site/.vitepress/theme/custom.css#L1-L124)
-- [site/.vitepress/theme/StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
-- [site/docs/index.md:1-33](file://site/docs/index.md#L1-L33)
-- [site/docs/leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
-- [site/scripts/sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
-- [site/package.json:1-20](file://site/package.json#L1-L20)
+- [site/.vitepress/config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
+- [site/.vitepress/theme/index.ts:1-4](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/index.ts#L1-L4)
+- [site/.vitepress/theme/custom.css:1-124](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/custom.css#L1-L124)
+- [site/.vitepress/theme/StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [site/docs/index.md:1-33](https://hybertius.github.io/lore-cairns/index.html)
+- [site/docs/leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
+- [site/scripts/sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
+- [site/package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)
 
 **Section sources**
-- [site/.vitepress/config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
-- [site/.vitepress/theme/index.ts:1-4](file://site/.vitepress/theme/index.ts#L1-L4)
-- [site/.vitepress/theme/custom.css:1-124](file://site/.vitepress/theme/custom.css#L1-L124)
-- [site/scripts/sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
-- [site/package.json:1-20](file://site/package.json#L1-L20)
+- [site/.vitepress/config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
+- [site/.vitepress/theme/index.ts:1-4](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/index.ts#L1-L4)
+- [site/.vitepress/theme/custom.css:1-124](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/custom.css#L1-L124)
+- [site/scripts/sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
+- [site/package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)
 
 ## Core Components
 The current VitePress configuration defines a focused set of behaviors:
@@ -108,10 +108,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [site/.vitepress/config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
+- [site/.vitepress/config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
 
 **Section sources**
-- [site/.vitepress/config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
+- [site/.vitepress/config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
 
 ## Architecture Overview
 At build time, the project first copies repository markdown into the VitePress archive output directory, then runs VitePress. At runtime, VitePress serves HTML pages built from the contents of `site/docs`, including both static pages such as the home page and `leave-a-stone.md`, and generated archive pages.
@@ -134,13 +134,13 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [site/package.json:4-10](file://site/package.json#L4-L10)
-- [site/scripts/sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
-- [site/.vitepress/config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
+- [site/package.json:4-10](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L4-L10)
+- [site/scripts/sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
+- [site/.vitepress/config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
 
 **Section sources**
-- [site/package.json:4-10](file://site/package.json#L4-L10)
-- [site/scripts/sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
+- [site/package.json:4-10](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L4-L10)
+- [site/scripts/sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
 
 ## Detailed Component Analysis
 
@@ -169,7 +169,7 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [site/.vitepress/config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
+- [site/.vitepress/config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
 
 Practical guidance:
 - Change the global site name or default description directly in this configuration object.
@@ -178,7 +178,7 @@ Practical guidance:
 - Use standard VitePress navigation structures under `themeConfig.nav` to add more top-level items.
 
 **Section sources**
-- [site/.vitepress/config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
+- [site/.vitepress/config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
 
 ### Navigation Structure
 The current navigation has exactly three visible entries:
@@ -204,8 +204,8 @@ Adding new navigation items:
 For grouped navigation, VitePress supports objects with nested arrays and dropdowns; those patterns can be added under `themeConfig.nav` while keeping the same configuration shape.
 
 **Section sources**
-- [site/.vitepress/config.ts:4-22](file://site/.vitepress/config.ts#L4-L22)
-- [site/docs/index.md:1-33](file://site/docs/index.md#L1-L33)
+- [site/.vitepress/config.ts:4-22](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L4-L22)
+- [site/docs/index.md:1-33](https://hybertius.github.io/lore-cairns/index.html)
 
 ### Local Search Plugin
 Local search is enabled by setting `themeConfig.search.provider` to `local`. No extra plugins are imported or configured in this repository’s VitePress configuration. VitePress’s built-in local search generates searchable content from Markdown titles, headings, paragraph text, and frontmatter where supported.
@@ -219,7 +219,7 @@ Implications:
 To extend or customize local search later, keep the existing `provider: local` line and add any accepted VitePress local search options around it. Adding advanced search providers outside VitePress defaults would require modifying `vite.config` or VitePress plugin setups rather than `themeConfig.search`.
 
 **Section sources**
-- [site/.vitepress/config.ts:13-17](file://site/.vitepress/config.ts#L13-L17)
+- [site/.vitepress/config.ts:13-17](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L13-L17)
 
 ### Custom Footer Messaging
 The footer string is a simple human-facing notice under `themeConfig.footer.message`. It does not change routing, branding, or build artifacts beyond rendering the provided text in the page footer.
@@ -230,7 +230,7 @@ Customization advice:
 - The current footer complements the site’s open-ended archive model by explicitly inviting readers to continue exploring.
 
 **Section sources**
-- [site/.vitepress/config.ts:20-23](file://site/.vitepress/config.ts#L20-L23)
+- [site/.vitepress/config.ts:20-23](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L20-L23)
 
 ### GitHub Pages Deployment Base Path
 The configuration sets `base: "/lore-cairns/"`. In VitePress, the base path is prepended to public assets, generated routes, and navigation links resolved relative to the site root. Combined with `cleanUrls: false`, this means generated routes retain `.html` paths beneath the configured base.
@@ -250,10 +250,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [site/.vitepress/config.ts:5-6](file://site/.vitepress/config.ts#L5-L6)
+- [site/.vitepress/config.ts:5-6](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L5-L6)
 
 **Section sources**
-- [site/.vitepress/config.ts:5-6](file://site/.vitepress/config.ts#L5-L6)
+- [site/.vitepress/config.ts:5-6](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L5-L6)
 
 ### Theme Integration Pattern
 Theme integration is minimal and deliberate:
@@ -284,8 +284,8 @@ classDiagram
 ```
 
 **Diagram sources**
-- [site/.vitepress/theme/index.ts:1-4](file://site/.vitepress/theme/index.ts#L1-L4)
-- [site/.vitepress/theme/custom.css:1-124](file://site/.vitepress/theme/custom.css#L1-L124)
+- [site/.vitepress/theme/index.ts:1-4](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/index.ts#L1-L4)
+- [site/.vitepress/theme/custom.css:1-124](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/custom.css#L1-L124)
 
 Customization advice:
 - To modify colors, typography, spacing, or responsive behavior, edit `custom.css`.
@@ -293,8 +293,8 @@ Customization advice:
 - Avoid duplicating global styles unless necessary; keep shared design tokens in CSS variables where possible.
 
 **Section sources**
-- [site/.vitepress/theme/index.ts:1-4](file://site/.vitepress/theme/index.ts#L1-L4)
-- [site/.vitepress/theme/custom.css:1-124](file://site/.vitepress/theme/custom.css#L1-L124)
+- [site/.vitepress/theme/index.ts:1-4](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/index.ts#L1-L4)
+- [site/.vitepress/theme/custom.css:1-124](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/custom.css#L1-L124)
 
 ### StoneForm.vue Component Registration and Usage
 The stone submission experience is implemented as a Vue Single File Component located at `site/.vitepress/theme/StoneForm.vue`. Its responsibilities include:
@@ -320,7 +320,7 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [site/.vitepress/theme/StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [site/.vitepress/theme/StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
 
 Component registration pattern:
 - The component is not auto-registered globally by this project’s theme entry.
@@ -342,8 +342,8 @@ Security note:
 - Frontend validation guards against sending when consent checkboxes are incomplete or when a request is already in progress.
 
 **Section sources**
-- [site/.vitepress/theme/StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
-- [site/docs/leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
+- [site/.vitepress/theme/StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [site/docs/leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
 
 ### Head Meta and Styling Injection
 There is no explicit `head` configuration array in the current VitePress configuration, so no custom `<meta>` tags, analytics snippets, or custom fonts are injected through `config.head`.
@@ -358,9 +358,9 @@ If future head injection is needed:
 - Prefer CSS variables and lightweight styling under `custom.css` where possible to avoid runtime dependency overhead.
 
 **Section sources**
-- [site/.vitepress/config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
-- [site/.vitepress/theme/index.ts:1-4](file://site/.vitepress/theme/index.ts#L1-L4)
-- [site/.vitepress/theme/custom.css:1-124](file://site/.vitepress/theme/custom.css#L1-L124)
+- [site/.vitepress/config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
+- [site/.vitepress/theme/index.ts:1-4](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/index.ts#L1-L4)
+- [site/.vitepress/theme/custom.css:1-124](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/custom.css#L1-L124)
 
 ### Archive-Driven Content Model
 Most narrative content originates as plain Markdown files at the repository root. The build process mirrors selected Markdown files into `site/docs/archive`, preserving directory structure while transforming some filename details.
@@ -387,7 +387,7 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [site/scripts/sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
+- [site/scripts/sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
 
 Compatibility notes:
 - New Markdown files added at the repository root will appear in the archive after running `npm run dev` or `npm run build`, assuming they do not match excluded patterns.
@@ -395,8 +395,8 @@ Compatibility notes:
 - Navigation should reference `docs/archive` paths until the content model changes deliberately.
 
 **Section sources**
-- [site/scripts/sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
-- [site/package.json:4-10](file://site/package.json#L4-L10)
+- [site/scripts/sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
+- [site/package.json:4-10](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L4-L10)
 
 ## Dependency Analysis
 The active dependencies relevant to this configuration are straightforward:
@@ -426,12 +426,12 @@ graph LR
 ```
 
 **Diagram sources**
-- [site/package.json:11-20](file://site/package.json#L11-L20)
+- [site/package.json:11-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L11-L20)
 
 Because the configuration itself does not declare extra VitePress plugins, dependencies stay focused on VitePress, Vite, and TypeScript tooling. Theme extensions, component code, and the archive sync script rely on these core packages rather than introducing unrelated frameworks.
 
 **Section sources**
-- [site/package.json:1-20](file://site/package.json#L1-L20)
+- [site/package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)
 
 ## Performance Considerations
 The current site favors simplicity over optimization complexity:
@@ -464,8 +464,8 @@ Resolution steps:
 4. Check that archive links end in `.html` while `cleanUrls` remains false.
 
 Relevant configuration:
-- [site/.vitepress/config.ts:5-6](file://site/.vitepress/config.ts#L5-L6)
-- [site/.vitepress/config.ts:8-11](file://site/.vitepress/config.ts#L8-L11)
+- [site/.vitepress/config.ts:5-6](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L5-L6)
+- [site/.vitepress/config.ts:8-11](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L8-L11)
 
 ### Navigation Links Still Work Locally But Fail on GitHub Pages
 Likely cause:
@@ -479,8 +479,8 @@ Resolution steps:
 4. Check that home page hero actions point to the same routes shown in navigation.
 
 References:
-- [site/docs/index.md:1-33](file://site/docs/index.md#L1-L33)
-- [site/scripts/sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
+- [site/docs/index.md:1-33](https://hybertius.github.io/lore-cairns/index.html)
+- [site/scripts/sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
 
 ### Local Search Is Missing or Not Finding Content
 Likely cause:
@@ -493,8 +493,8 @@ Resolution steps:
 3. Keep page titles and headings meaningful because the local search index indexes document content rather than filesystem paths.
 
 Reference:
-- [site/.vitepress/config.ts:13-17](file://site/.vitepress/config.ts#L13-L17)
-- [site/package.json:4-10](file://site/package.json#L4-L10)
+- [site/.vitepress/config.ts:13-17](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L13-L17)
+- [site/package.json:4-10](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L4-L10)
 
 ### Stone Form Does Not Appear or Submit
 Likely causes:
@@ -510,8 +510,8 @@ Resolution steps:
 4. Inspect browser console for failure messages returned by the submission endpoint.
 
 Reference:
-- [site/docs/leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
-- [site/.vitepress/theme/StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [site/docs/leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
+- [site/.vitepress/theme/StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
 
 ### Custom Colors or Layout Changes Do Not Render
 Likely cause:
@@ -525,18 +525,18 @@ Resolution steps:
 4. Avoid overriding important VitePress tokens unintentionally; prefer extending defined variables.
 
 References:
-- [site/.vitepress/theme/index.ts:1-4](file://site/.vitepress/theme/index.ts#L1-L4)
-- [site/.vitepress/theme/custom.css:1-124](file://site/.vitepress/theme/custom.css#L1-L124)
+- [site/.vitepress/theme/index.ts:1-4](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/index.ts#L1-L4)
+- [site/.vitepress/theme/custom.css:1-124](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/custom.css#L1-L124)
 
 **Section sources**
-- [site/.vitepress/config.ts:5-17](file://site/.vitepress/config.ts#L5-L17)
-- [site/docs/index.md:1-33](file://site/docs/index.md#L1-L33)
-- [site/docs/leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
-- [site/.vitepress/theme/index.ts:1-4](file://site/.vitepress/theme/index.ts#L1-L4)
-- [site/.vitepress/theme/custom.css:1-124](file://site/.vitepress/theme/custom.css#L1-L124)
-- [site/.vitepress/theme/StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
-- [site/package.json:4-10](file://site/package.json#L4-L10)
-- [site/scripts/sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
+- [site/.vitepress/config.ts:5-17](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L5-L17)
+- [site/docs/index.md:1-33](https://hybertius.github.io/lore-cairns/index.html)
+- [site/docs/leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
+- [site/.vitepress/theme/index.ts:1-4](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/index.ts#L1-L4)
+- [site/.vitepress/theme/custom.css:1-124](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/custom.css#L1-L124)
+- [site/.vitepress/theme/StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [site/package.json:4-10](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L4-L10)
+- [site/scripts/sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
 
 ## Conclusion
 The VitePress site is intentionally compact. A small configuration file establishes title, description, archive-driven source location, GitHub Pages base path, navigation, search, outline, and footer. A minimal theme extension adds consistent light and dark styling, while the archive sync script keeps the generated archive aligned with the Markdown files at the repository root. The stone submission feature is isolated into a Vue component rendered only where needed and guarded by an optional backend endpoint.
@@ -580,9 +580,9 @@ For maintainers, the safest way to evolve the site is to update:
 3. Register components or override default layouts only if required.
 
 **Section sources**
-- [site/.vitepress/config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
-- [site/docs/index.md:1-33](file://site/docs/index.md#L1-L33)
-- [site/.vitepress/theme/custom.css:1-124](file://site/.vitepress/theme/custom.css#L1-L124)
-- [site/.vitepress/theme/index.ts:1-4](file://site/.vitepress/theme/index.ts#L1-L4)
-- [site/package.json:4-10](file://site/package.json#L4-L10)
-- [site/scripts/sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
+- [site/.vitepress/config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
+- [site/docs/index.md:1-33](https://hybertius.github.io/lore-cairns/index.html)
+- [site/.vitepress/theme/custom.css:1-124](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/custom.css#L1-L124)
+- [site/.vitepress/theme/index.ts:1-4](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/index.ts#L1-L4)
+- [site/package.json:4-10](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L4-L10)
+- [site/scripts/sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)

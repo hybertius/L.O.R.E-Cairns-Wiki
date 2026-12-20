@@ -47,15 +47,15 @@ graph TB
 ```
 
 **Diagram sources**
-- [sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
-- [INDEX.md:1-148](file://INDEX.md#L1-L148)
-- [leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
-- [StoneForm.vue:1-177](file://site/.vitepress/theme/StoneForm.vue#L1-L177)
-- [config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
-- [index.md:1-33](file://site/docs/index.md#L1-L33)
+- [sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
+- [INDEX.md:1-148](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
+- [StoneForm.vue:1-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L1-L177)
+- [config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
+- [index.md:1-33](https://hybertius.github.io/lore-cairns/index.html)
 
 **Section sources**
-- [README.md:1-24](file://README.md#L1-L24)
+- [README.md:1-24](https://hybertius.github.io/lore-cairns/archive/README.html)
 
 ## Project Structure for Contributors
 Contributors need to distinguish three spaces:
@@ -71,8 +71,8 @@ The guidance explicitly says authors should add or edit a cairn by changing its 
 The archive includes both top-level cairns and deep thematic collections. The root `README.md` explains that this edition is static, visitor submissions are privately reviewed, and existing folder structure should be retained so references remain navigable.
 
 **Section sources**
-- [CARING-FOR-THE-CAIRNS.md:6-16](file://site/CARING-FOR-THE-CAIRNS.md#L6-L16)
-- [README.md:7-18](file://README.md#L7-L18)
+- [CARING-FOR-THE-CAIRNS.md:6-16](https://github.com/hybertius/lore-cairns/blob/main/site/CARING-FOR-THE-CAIRNS.md#L6-L16)
+- [README.md:7-18](https://hybertius.github.io/lore-cairns/archive/README.html)
 
 ## Thematic Collections and Folder Naming
 Existing collections show how folders express theme, tone, ownership, and relationship rather than rigid taxonomy.
@@ -108,8 +108,8 @@ Create a new collection only when:
 The project’s index acts as a published map. When adding thematic content, review the existing groupings before proposing a new section.
 
 **Section sources**
-- [INDEX.md:37-135](file://INDEX.md#L37-L135)
-- [README.md:16-22](file://README.md#L16-L22)
+- [INDEX.md:37-135](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [README.md:16-22](https://hybertius.github.io/lore-cairns/archive/README.html)
 
 ## Bairn Markdown Conventions
 There are no strict schema requirements documented in this repository, but several conventions emerge naturally from existing cairns.
@@ -150,9 +150,9 @@ The current contributor process does not require YAML front matter for individua
 | Front matter | Not required for standard cairns |
 
 **Section sources**
-- [Retro Cairns - Layered Like An Onion/Annoyingly Robust Composition 1/Retro Cairn 1st - Setting An Example.md:1-L200](file://Retro Cairns - Layered Like An Onion/Annoyingly Robust Composition 1/Retro Cairn 1st - Setting An Example.md#L1-L200)
-- [Meandering Courier Services — Sloth Express/Sloth Express Note 1A.md:1-23](file://Meandering Courier Services — Sloth Express/Sloth Express Note 1A.md#L1-L23)
-- [Start Here.md:1-40](file://Start Here.md#L1-L40)
+- [Retro Cairns - Layered Like An Onion/Annoyingly Robust Composition 1/Retro Cairn 1st - Setting An Example.md:1-L200](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%201st%20-%20Setting%20An%20Example.html)
+- [Meandering Courier Services — Sloth Express/Sloth Express Note 1A.md:1-23](https://hybertius.github.io/lore-cairns/archive/Meandering%20Courier%20Services%20%E2%80%94%20Sloth%20Express/Sloth%20Express%20Note%201A.html)
+- [Start Here.md:1-40](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
 
 ## Relative Linking Strategy
 Because cairns live in nested folders, links must be relative so they work whether someone opens the repository in an IDE, browses raw Markdown, or views the rendered site.
@@ -193,11 +193,11 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [sync-archive.mjs:10-42](file://site/scripts/sync-archive.mjs#L10-L42)
+- [sync-archive.mjs:10-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L10-L42)
 
 **Section sources**
-- [SYNC-ARCHIVE.MJS:10-42](file://site/scripts/sync-archive.mjs#L10-L42)
-- [START HERE.MD:12-29](file://Start Here.md#L12-L29)
+- [SYNC-ARCHIVE.MJS:10-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L10-L42)
+- [START HERE.MD:12-29](https://hybertius.github.io/lore-cairns/archive/Start%20Here.html)
 
 ## Visitor Contributions: Leave a Stone Workflow
 The “Leave a Stone” page invites people to submit a thought, observation, question, or small encounter. It does not require prior familiarity with the archive, nor does it expect polished prose.
@@ -221,8 +221,8 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [StoneForm.vue:6-177](file://site/.vitepress/theme/StoneForm.vue#L6-L177)
-- [leave-a-stone.md:1-13](file://site/docs/leave-a-stone.md#L1-L13)
+- [StoneForm.vue:6-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L6-L177)
+- [leave-a-stone.md:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
 
 The form captures:
 
@@ -237,8 +237,8 @@ The form captures:
 The form only becomes active when the configured submission endpoint exists. If not, visitors see a status message indicating that the private inbox is being prepared.
 
 **Section sources**
-- [STONEFORM.VUE:6-177](file://site/.vitepress/theme/StoneForm.vue#L6-L177)
-- [LEAVE-A-STONE.MD:1-13](file://site/docs/leave-a-stone.md#L1-L13)
+- [STONEFORM.VUE:6-177](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L6-L177)
+- [LEAVE-A-STONE.MD:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
 
 ## Private Review, Permission, and Publication
 Submission is not publication. This distinction is central to the project’s stewardship model.
@@ -276,13 +276,13 @@ stateDiagram-v2
 ```
 
 **Diagram sources**
-- [StoneForm.vue:33-124](file://site/.vitepress/theme/StoneForm.vue#L33-L124)
-- [CARING-FOR-THE-CAIRNS.md:17-26](file://site/CARING-FOR-THE-CAIRNS.md#L17-L26)
+- [StoneForm.vue:33-124](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L33-L124)
+- [CARING-FOR-THE-CAIRNS.md:17-26](https://github.com/hybertius/lore-cairns/blob/main/site/CARING-FOR-THE-CAIRNS.md#L17-L26)
 
 **Section sources**
-- [README.md:13-15](file://README.md#L13-L15)
-- [CARING-FOR-THE-CAIRNS.md:17-26](file://site/CARING-FOR-THE-CAIRNS.md#L17-L26)
-- [STONEFORM.VUE:33-124](file://site/.vitepress/theme/StoneForm.vue#L33-L124)
+- [README.md:13-15](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [CARING-FOR-THE-CAIRNS.md:17-26](https://github.com/hybertius/lore-cairns/blob/main/site/CARING-FOR-THE-CAIRNS.md#L17-L26)
+- [STONEFORM.VUE:33-124](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L33-L124)
 
 ## When to Create or Reuse a Collection
 Use the following decision path:
@@ -319,8 +319,8 @@ Signals favoring reuse:
 - Navigation would become fragmented
 
 **Section sources**
-- [INDEX.md:1-20](file://INDEX.md#L1-L20)
-- [INDEX.md:37-135](file://INDEX.md#L37-L135)
+- [INDEX.md:1-20](https://hybertius.github.io/lore-cairns/archive/index.html)
+- [INDEX.md:37-135](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ## Cross-Linking Related Cairns
 Good cross-linking preserves continuity without requiring the reader to traverse the whole archive.
@@ -352,10 +352,10 @@ graph LR
 ```
 
 **Diagram sources**
-- [INDEX.md:20-148](file://INDEX.md#L20-L148)
+- [INDEX.md:20-148](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 **Section sources**
-- [INDEX.md:1-148](file://INDEX.md#L1-L148)
+- [INDEX.md:1-148](https://hybertius.github.io/lore-cairns/archive/index.html)
 
 ## Writing in the Cairns' Tone
 The archive values reflection, ambiguity, playfulness, observation, and collaboration over technical rigidity. Effective cairns tend to:
@@ -372,9 +372,9 @@ A strong cairn often begins with something observed—a conversation, environmen
 For a visitor submitting a stone, the main expectation is honesty and clarity rather than perfection. The site tells contributors that a small thought or encounter is enough.
 
 **Section sources**
-- [SITE/DOCS/INDEX.MD:14-33](file://site/docs/index.md#L14-L33)
-- [SITE/DOCS/LEAVE-A-STONE.MD:1-13](file://site/docs/leave-a-stone.md#L1-L13)
-- [RETRO CAIRN 1ST SETTING AN EXAMPLE.MD:1-L200](file://Retro Cairns - Layered Like An Onion/Annoyingly Robust Composition 1/Retro Cairn 1st - Setting An Example.md#L1-L200)
+- [SITE/DOCS/INDEX.MD:14-33](https://hybertius.github.io/lore-cairns/index.html)
+- [SITE/DOCS/LEAVE-A-STONE.MD:1-13](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
+- [RETRO CAIRN 1ST SETTING AN EXAMPLE.MD:1-L200](https://hybertius.github.io/lore-cairns/archive/Retro%20Cairns%20-%20Layered%20Like%20An%20Onion/Annoyingly%20Robust%20Composition%201/Retro%20Cairn%201st%20-%20Setting%20An%20Example.html)
 
 ## Review and Publishing Pipeline
 Maintainers should treat the root archive as the single source of truth. The build process runs a sync script that copies Markdown from the repository root into `site/docs/archive/`.
@@ -391,9 +391,9 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [README.md:10-18](file://README.md#L10-L18)
-- [PACKAGE.JSON](file://site/package.json#L4-L11)
-- [SYNC-ARCHIVE.MJS:10-42](file://site/scripts/sync-archive.mjs#L10-L42)
+- [README.md:10-18](https://hybertius.github.io/lore-cairns/archive/README.html)
+- [PACKAGE.JSON](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L4-L11)
+- [SYNC-ARCHIVE.MJS:10-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L10-L42)
 
 Before publishing changes:
 
@@ -407,8 +407,8 @@ Before publishing changes:
 The maintainer guide advises using GitHub Actions logs when things fail, treating Formspree acceptance as delivery evidence rather than proof of email receipt, and keeping credentials out of public repositories.
 
 **Section sources**
-- [CARING-FOR-THE-CAIRNS.md:17-54](file://site/CARING-FOR-THE-CAIRNS.md#L17-L54)
-- [PACKAGE.JSON:4-11](file://site/package.json#L4-L11)
+- [CARING-FOR-THE-CAIRNS.md:17-54](https://github.com/hybertius/lore-cairns/blob/main/site/CARING-FOR-THE-CAIRNS.md#L17-L54)
+- [PACKAGE.JSON:4-11](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L4-L11)
 
 ## Troubleshooting Contributions
 
@@ -431,8 +431,8 @@ Important reminders:
 - Protect privacy even when diagnosing failures.
 
 **Section sources**
-- [CARING-FOR-THE-CAIRNS.md:17-54](file://site/CARING-FOR-THE-CAIRNS.md#L17-L54)
-- [STONEFORM.VUE:14-31](file://site/.vitepress/theme/StoneForm.vue#L14-L31)
+- [CARING-FOR-THE-CAIRNS.md:17-54](https://github.com/hybertius/lore-cairns/blob/main/site/CARING-FOR-THE-CAIRNS.md#L17-L54)
+- [STONEFORM.VUE:14-31](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/theme/StoneForm.vue#L14-L31)
 
 ## Conclusion
 Contributing to L.O.R.E. — The Cairns is less about rigid templates and more about leaving thoughtful markers that others can follow, question, or return to. Authors should create cairns that belong, give them stable descriptive names, organize their reflections in clear but flexible sections, link relatively, and keep the project’s reflective journey at the center. Visitor contributions enter through private review, not automation, and publication remains a deliberate act of stewardship. The result is a living archive that preserves conversation while inviting future readers to wander.

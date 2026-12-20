@@ -65,10 +65,10 @@ graph TB
 ```
 
 **Diagram sources**
-- [sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
-- [config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
-- [.gitignore:1-8](file://site/.gitignore#L1-L8)
-- [package.json:1-20](file://site/package.json#L1-L20)
+- [sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
+- [config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
+- [.gitignore:1-8](https://github.com/hybertius/lore-cairns/blob/main/site/.gitignore#L1-L8)
+- [package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)
 
 ### What Is Generated vs Authoritative
 
@@ -81,7 +81,7 @@ graph TB
 | `site/.vitepress/cache` and `site/.vitepress/dist` | VitePress internals | No (ignored) | Build artifacts and search/index caches |
 
 **Section sources**
-- [.gitignore:1-8](file://site/.gitignore#L1-L8)
+- [.gitignore:1-8](https://github.com/hybertius/lore-cairns/blob/main/site/.gitignore#L1-L8)
 
 ## Core Components
 
@@ -98,10 +98,10 @@ Additional supporting concerns come from:
 - `.gitignore`: Keeps generated cache and build output out of version control.
 
 **Section sources**
-- [sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
-- [config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
-- [package.json:1-20](file://site/package.json#L1-L20)
-- [.gitignore:1-8](file://site/.gitignore#L1-L8)
+- [sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
+- [config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
+- [package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)
+- [.gitignore:1-8](https://github.com/hybertius/lore-cairns/blob/main/site/.gitignore#L1-L8)
 
 ## Architecture Overview
 
@@ -141,8 +141,8 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
-- [package.json:6-13](file://site/package.json#L6-L13)
+- [sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
+- [package.json:6-13](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L6-L13)
 
 ## Detailed Component Analysis
 
@@ -199,10 +199,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [sync-archive.mjs:8-42](file://site/scripts/sync-archive.mjs#L8-L42)
+- [sync-archive.mjs:8-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L8-L42)
 
 **Section sources**
-- [sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
+- [sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
 
 ### VitePress Configuration
 
@@ -243,10 +243,10 @@ graph LR
 ```
 
 **Diagram sources**
-- [config.ts:4-25](file://site/.vitepress/config.ts#L4-L25)
+- [config.ts:4-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L4-L25)
 
 **Section sources**
-- [config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
+- [config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
 
 ### Build Lifecycle Scripts
 
@@ -275,11 +275,11 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [package.json:6-13](file://site/package.json#L6-L13)
-- [sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
+- [package.json:6-13](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L6-L13)
+- [sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
 
 **Section sources**
-- [package.json:1-20](file://site/package.json#L1-L20)
+- [package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)
 
 ### Git Ignore Strategy
 
@@ -298,7 +298,7 @@ The `.gitignore` file ensures that generated artifacts do not pollute version co
 This pattern supports static-site deployments where only source Markdown and configuration need to be committed, while caches and build artifacts are rebuilt per environment.
 
 **Section sources**
-- [.gitignore:1-8](file://site/.gitignore#L1-L8)
+- [.gitignore:1-8](https://github.com/hybertius/lore-cairns/blob/main/site/.gitignore#L1-L8)
 
 ## Dependency Analysis
 
@@ -320,10 +320,10 @@ graph TB
 ```
 
 **Diagram sources**
-- [package.json:1-20](file://site/package.json#L1-L20)
-- [sync-archive.mjs:1-42](file://site/scripts/sync-archive.mjs#L1-L42)
-- [config.ts:1-25](file://site/.vitepress/config.ts#L1-L25)
-- [.gitignore:1-8](file://site/.gitignore#L1-L8)
+- [package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)
+- [sync-archive.mjs:1-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L42)
+- [config.ts:1-25](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L25)
+- [.gitignore:1-8](https://github.com/hybertius/lore-cairns/blob/main/site/.gitignore#L1-L8)
 
 ### External Dependencies
 
@@ -337,9 +337,9 @@ graph TB
 There are no circular dependencies between script and configuration because the sync script writes files independently of VitePress configuration, and VitePress reads only the resulting archive tree.
 
 **Section sources**
-- [package.json:1-20](file://site/package.json#L1-L20)
-- [sync-archive.mjs:1-10](file://site/scripts/sync-archive.mjs#L1-L10)
-- [config.ts:1-5](file://site/.vitepress/config.ts#L1-L5)
+- [package.json:1-20](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L1-L20)
+- [sync-archive.mjs:1-10](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L1-L10)
+- [config.ts:1-5](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L1-L5)
 
 ## Performance Considerations
 
@@ -385,7 +385,7 @@ These optimizations would improve performance as the archive grows while preserv
 - Avoid editing archived files directly; edit source Markdown instead.
 
 **Section sources**
-- [sync-archive.mjs:12-17](file://site/scripts/sync-archive.mjs#L12-L17)
+- [sync-archive.mjs:12-17](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L12-L17)
 
 ### Filename Conflicts After Hash Replacement
 
@@ -411,7 +411,7 @@ These optimizations would improve performance as the archive grows while preserv
 - Treat `site/docs/archive/` as reproducible output, not a manual editor workspace.
 
 **Section sources**
-- [sync-archive.mjs:26-40](file://site/scripts/sync-archive.mjs#L26-L40)
+- [sync-archive.mjs:26-40](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L26-L40)
 
 ### Search Index Staleness
 
@@ -436,8 +436,8 @@ These optimizations would improve performance as the archive grows while preserv
 - Remember that cache is intentionally ignored by Git, so clearing it is safe.
 
 **Section sources**
-- [.gitignore:4-7](file://site/.gitignore#L4-L7)
-- [package.json:6-13](file://site/package.json#L6-L13)
+- [.gitignore:4-7](https://github.com/hybertius/lore-cairns/blob/main/site/.gitignore#L4-L7)
+- [package.json:6-13](https://github.com/hybertius/lore-cairns/blob/main/site/package.json#L6-L13)
 
 ### Non-Markdown Files Not Appearing
 
@@ -452,7 +452,7 @@ The sync script intentionally filters only files ending in `.md`. This keeps the
 - Do not expect the archive sync to export non-Markdown files automatically.
 
 **Section sources**
-- [sync-archive.mjs:19-31](file://site/scripts/sync-archive.mjs#L19-L31)
+- [sync-archive.mjs:19-31](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L19-L31)
 
 ### Unexpected Changes in the Archive Directory
 
@@ -473,8 +473,8 @@ The script deletes and recreates the archive output before copying Markdown. Thi
 - Add or rename collections at the repository root, then rebuild.
 
 **Section sources**
-- [sync-archive.mjs:12-17](file://site/scripts/sync-archive.mjs#L12-L17)
-- [sync-archive.mjs:42-42](file://site/scripts/sync-archive.mjs#L42-L42)
+- [sync-archive.mjs:12-17](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L12-L17)
+- [sync-archive.mjs:42-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L42-L42)
 
 ## Maintenance and Migration Notes
 
@@ -502,8 +502,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [sync-archive.mjs:34-42](file://site/scripts/sync-archive.mjs#L34-L42)
-- [config.ts:8-13](file://site/.vitepress/config.ts#L8-L13)
+- [sync-archive.mjs:34-42](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L34-L42)
+- [config.ts:8-13](https://github.com/hybertius/lore-cairns/blob/main/site/.vitepress/config.ts#L8-L13)
 
 ### Why Separation Between Source Archive and Generated Output Matters
 
@@ -531,7 +531,7 @@ Separating the authoritative root archive from `site/docs/archive/` supports the
 | Deeply nested collections | Preserve them; directory depth mirrors published structure |
 
 **Section sources**
-- [sync-archive.mjs:26-40](file://site/scripts/sync-archive.mjs#L26-L40)
+- [sync-archive.mjs:26-40](https://github.com/hybertius/lore-cairns/blob/main/site/scripts/sync-archive.mjs#L26-L40)
 
 ## Conclusion
 
