@@ -56,9 +56,38 @@ record of moving between ecosystems.
   home page points to the gallery. The reasons are recorded in Acta Diurna's
   `docs/reader-routes.md`.
 
+## Browser smoke checks
+
+- The standing cross-surface smoke pass lives in Acta Diurna's
+  `docs/browser-smoke-checks.md` — one canonical copy, not a duplicate here.
+  Only `repowiki/en/content` is built, so this root file is not published.
+- The checks that concern this wiki: getting-started loads; no `file://` links
+  remain visible to a visitor (some generated pages still carry them); the
+  Mermaid diagrams render with their text alternative beside them. Run against a
+  local `npm run build` + preview, never the published site.
+
+## How the docs are kept
+
+- Older docs keep their original sentences; a dated note goes beside a stale line
+  rather than over it.
+- When a front-door document (the README) goes stale, retire the whole file with
+  dignity instead of layering dated updates on top: move it into a dated archive,
+  add a "superseded by" header, and re-base a clean current one that cross-links
+  back. Only `repowiki/en/content` is built, so a root `docs/` archive stays in
+  the repository and is never published.
+  Example command: `git mv README.md "docs/Readme Iterations/README-YYYY-MM-DD.md"`
+
 ## Names and commits
 
-- Public content names Sloth, Bird and Qoder. Real names and email addresses
-  stay out of file contents and commit messages; the sites' own addresses are
-  the exception.
-- Commits made together end with "Built together by Sloth and Qoder."
+- Real names, email addresses and other sensitive information stay out of file
+  contents, commit messages and published content. Chosen public handles are
+  attribution, not exposure — a handle marks who is speaking, not a secret kept.
+  Checkable rule: if names or addresses appear which are not covered by existing
+  agreements, treat them as sensitive, then ask to clarify. If uncertainty arises
+  regarding the information being handled, treat it as sensitive until
+  clarification has been requested and has arrived.
+- When collaborating, include all contributors in the commit message in any order:
+  "By (contributor X) and (contributor Y)", extending beyond two in the same
+  manner. Shortened from e.g. "Built together by Sloth and Qoder" — an intentional
+  change: same meaning, less writing, and the brevity is an outcome. Previous
+  commits remain the same.
