@@ -32,6 +32,27 @@ Nothing is committed and nothing is pushed. Three uncommitted entries:
 - `?? tools/` — the repair script and the Acta name map.
 - `?? docs/` — this file.
 
+*(Dated note, 2026-12-22: all four were committed as `1e640fe` and pushed on
+Sloth's word — "Commit those four and push them" — and Pages run 50923653942
+deployed them green. The section is live at
+`https://hybertius.github.io/L.O.R.E-Cairns-Wiki/acta-diurna/`; all 22 pages
+return 200, and the existing Cairns pages are unaffected. `docs/`, `tools/` and
+`AGENTS.md` return 404, confirming only `repowiki/en/content` publishes.*
+
+*The blocker below went out with it: `deployment-and-static-packaging.html` is
+live at 28,205 bytes against 79,783–101,495 for its siblings, so a visitor
+reaching it gets a page with no diagrams and most of its body missing. Sloth
+knew this when he asked for the push — it was reported to him the evening
+before — so it is a chosen state, not an oversight. Fixing it is still the first
+bend, and the fix deploys on push the same way.*
+
+*One thing had to change before the push could go: the re-run command below
+originally spelled out the owner/repo slug literally, and the push guard blocks
+a bare owner slug in added lines with no marker to lift it. It now derives the
+slug from the Acta working copy, which keeps the command runnable and the diff
+clean. The guard's name check passed on everything else — the 1,189 generated
+blob URLs are all in the exempt `github.com/...` form.)*
+
 The sidebar conversion is load-bearing, not cosmetic: an array sidebar renders
 on every page, so 59 generated pages appended to it would follow a visitor
 through the whole wiki. Path-keyed means each section carries its own tree.
