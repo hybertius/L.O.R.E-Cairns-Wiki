@@ -50,15 +50,161 @@ export default {
       'engineering/vitepress-configuration-and-site-setup.md',
     'Troubleshooting.md': 'troubleshooting.md',
     'Visitor Interface Components.md':
-      'visitor-interface-components.md'
+      'visitor-interface-components.md',
+    'Acta Diurna/Project Overview & Design Intent.md': 'acta-diurna/index.md',
+    'Acta Diurna/Getting Started.md': 'acta-diurna/getting-started.md',
+    'Acta Diurna/Troubleshooting & Known Issues.md':
+      'acta-diurna/troubleshooting-and-known-issues.md',
+    'Acta Diurna/Application Screens & Navigation/Application Screens & Navigation.md':
+      'acta-diurna/screens/index.md',
+    'Acta Diurna/Application Screens & Navigation/Home Screen & Excerpt Carousel.md':
+      'acta-diurna/screens/home-screen-and-excerpt-carousel.md',
+    'Acta Diurna/Application Screens & Navigation/My Pile & Saved Stones.md':
+      'acta-diurna/screens/my-pile-and-saved-stones.md',
+    'Acta Diurna/Application Screens & Navigation/Write Screen & Draft Checkpoint.md':
+      'acta-diurna/screens/write-screen-and-draft-checkpoint.md',
+    'Acta Diurna/Application Screens & Navigation/Planning Flow & Activity Recommendation.md':
+      'acta-diurna/screens/planning-flow-and-activity-recommendation.md',
+    'Acta Diurna/Application Screens & Navigation/Tender Campfire Fire Log.md':
+      'acta-diurna/screens/tender-campfire-fire-log.md',
+    'Acta Diurna/Application Screens & Navigation/Routing, Navigation & Shared State.md':
+      'acta-diurna/screens/routing-navigation-and-shared-state.md',
+    'Acta Diurna/Storage, Persistence & Data Management/Storage, Persistence & Data Management.md':
+      'acta-diurna/storage/index.md',
+    'Acta Diurna/Storage, Persistence & Data Management/Storage Keys and Envelope Formats.md':
+      'acta-diurna/storage/storage-keys-and-envelope-formats.md',
+    'Acta Diurna/Storage, Persistence & Data Management/Backup Export and Restore.md':
+      'acta-diurna/storage/backup-export-and-restore.md',
+    'Acta Diurna/Storage, Persistence & Data Management/Lock-Backed Update Path and Concurrency Contract.md':
+      'acta-diurna/storage/lock-backed-update-path-and-concurrency-contract.md',
+    'Acta Diurna/Storage, Persistence & Data Management/Storage Failure Modes and Troubleshooting.md':
+      'acta-diurna/storage/storage-failure-modes-and-troubleshooting.md',
+    'Acta Diurna/Architecture & Technology Stack.md':
+      'acta-diurna/architecture-and-technology-stack.md',
+    'Acta Diurna/Domain Model & Data Shapes.md':
+      'acta-diurna/domain-model-and-data-shapes.md',
+    'Acta Diurna/Module API Reference.md': 'acta-diurna/module-api-reference.md',
+    'Acta Diurna/Internationalization & Locale Handling.md':
+      'acta-diurna/internationalization-and-locale-handling.md',
+    'Acta Diurna/Styles, Tokens & Responsive Layout.md':
+      'acta-diurna/styles-tokens-and-responsive-layout.md',
+    'Acta Diurna/Testing & Reliability Checks.md':
+      'acta-diurna/testing-and-reliability-checks.md',
+    'Acta Diurna/Deployment & Static Packaging.md':
+      'acta-diurna/deployment-and-static-packaging.md'
   },
   themeConfig: {
     nav: [
       { text: 'Start Here', link: '/' },
       { text: 'Collections', link: '/collections/' },
+      { text: 'Acta Diurna', link: '/acta-diurna/' },
       { text: 'Contributing', link: '/contributing/' }
     ],
-    sidebar: [
+    sidebar: {
+      '/acta-diurna/': [
+        {
+          text: 'Getting oriented',
+          items: [
+            { text: 'Project Overview & Design Intent', link: '/acta-diurna/' },
+            { text: 'Getting Started', link: '/acta-diurna/getting-started.html' },
+            {
+              text: 'Troubleshooting & Known Issues',
+              link: '/acta-diurna/troubleshooting-and-known-issues.html'
+            }
+          ]
+        },
+        {
+          text: 'Screens & navigation',
+          items: [
+            { text: 'Overview', link: '/acta-diurna/screens/' },
+            {
+              text: 'Home Screen & Excerpt Carousel',
+              link: '/acta-diurna/screens/home-screen-and-excerpt-carousel.html'
+            },
+            {
+              text: 'My Pile & Saved Stones',
+              link: '/acta-diurna/screens/my-pile-and-saved-stones.html'
+            },
+            {
+              text: 'Write Screen & Draft Checkpoint',
+              link: '/acta-diurna/screens/write-screen-and-draft-checkpoint.html'
+            },
+            {
+              text: 'Planning Flow & Activity Recommendation',
+              link: '/acta-diurna/screens/planning-flow-and-activity-recommendation.html'
+            },
+            {
+              text: 'Tender Campfire Fire Log',
+              link: '/acta-diurna/screens/tender-campfire-fire-log.html'
+            },
+            {
+              text: 'Routing, Navigation & Shared State',
+              link: '/acta-diurna/screens/routing-navigation-and-shared-state.html'
+            }
+          ]
+        },
+        {
+          text: 'Storage & persistence',
+          items: [
+            { text: 'Overview', link: '/acta-diurna/storage/' },
+            {
+              text: 'Storage Keys and Envelope Formats',
+              link: '/acta-diurna/storage/storage-keys-and-envelope-formats.html'
+            },
+            {
+              text: 'Backup Export and Restore',
+              link: '/acta-diurna/storage/backup-export-and-restore.html'
+            },
+            {
+              text: 'Lock-Backed Update Path and Concurrency Contract',
+              link: '/acta-diurna/storage/lock-backed-update-path-and-concurrency-contract.html'
+            },
+            {
+              text: 'Storage Failure Modes and Troubleshooting',
+              link: '/acta-diurna/storage/storage-failure-modes-and-troubleshooting.html'
+            }
+          ]
+        },
+        {
+          text: 'Shape & surface',
+          items: [
+            {
+              text: 'Architecture & Technology Stack',
+              link: '/acta-diurna/architecture-and-technology-stack.html'
+            },
+            {
+              text: 'Domain Model & Data Shapes',
+              link: '/acta-diurna/domain-model-and-data-shapes.html'
+            },
+            {
+              text: 'Module API Reference',
+              link: '/acta-diurna/module-api-reference.html'
+            },
+            {
+              text: 'Internationalization & Locale Handling',
+              link: '/acta-diurna/internationalization-and-locale-handling.html'
+            },
+            {
+              text: 'Styles, Tokens & Responsive Layout',
+              link: '/acta-diurna/styles-tokens-and-responsive-layout.html'
+            }
+          ]
+        },
+        {
+          text: 'Building & shipping',
+          items: [
+            {
+              text: 'Testing & Reliability Checks',
+              link: '/acta-diurna/testing-and-reliability-checks.html'
+            },
+            {
+              text: 'Deployment & Static Packaging',
+              link: '/acta-diurna/deployment-and-static-packaging.html'
+            }
+          ]
+        }
+      ],
+      '/': [
       {
         text: 'Getting oriented',
         items: [
@@ -162,7 +308,8 @@ export default {
           }
         ]
       }
-    ],
+      ]
+    },
     outline: {
       label: 'On this cairn'
     },

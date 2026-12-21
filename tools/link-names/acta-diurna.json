@@ -1,0 +1,33 @@
+{
+  "aliases": {
+    "src/styles/screes.css": "src/styles/screens.css",
+    "docs/user-flow.md": "Older Builds/Older Docs/user-flow.md"
+  },
+  "names": {
+    ".github/workflows/publish-static.yml": "Publish workflow",
+    ".gitignore": "Git ignore rules",
+    "AGENTS.md": "Agent notes",
+    "README.md": "README",
+    "Older Builds/Older Docs/user-flow.md": "User flow (older docs)",
+    "docs/A few paths through Acta Diurna.md": "A Few Paths Through Acta Diurna",
+    "docs/Acta-Diurna.md": "Acta Diurna — Cairns front",
+    "docs/Milestones.md": "Milestones",
+    "docs/known-quirks.md": "Known quirks",
+    "docs/reader-routes.md": "Reader routes",
+    "docs/screen-contracts.md": "Screen contracts",
+    "docs/state-2026-12-16.md": "State snapshot, 2026-12-16",
+    "src/index.html": "App entry page",
+    "src/scripts/app.js": "app.js",
+    "src/scripts/domain.js": "domain.js",
+    "src/scripts/locale.js": "locale.js",
+    "src/scripts/weekly-summary.js": "weekly-summary.js",
+    "src/styles/base.css": "base.css",
+    "src/styles/components.css": "components.css",
+    "src/styles/screens.css": "screens.css",
+    "src/styles/tokens.css": "tokens.css",
+    "tests/goneSource.test.mjs": "Absent-source suite",
+    "tests/reliability.test.mjs": "Reliability suite",
+    "tests/stoneDrift.test.mjs": "Kept-stone drift suite",
+    "tools/prepare-static.mjs": "Static packaging script"
+  }
+}
