@@ -65,6 +65,8 @@ record of moving between ecosystems.
   remain visible to a visitor (some generated pages still carry them); the
   Mermaid diagrams render with their text alternative beside them. Run against a
   local `npm run build` + preview, never the published site.
+  *(Dated note, 2026-12-22: "never" is now **Ask, not Never** — allowed when
+  Sloth asks or in a routine operation, otherwise after asking him first.)*
 
 ## How the docs are kept
 
