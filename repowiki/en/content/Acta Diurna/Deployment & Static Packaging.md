@@ -216,7 +216,7 @@ flowchart TD
 | Guard | Where enforced | Mechanism |
 |---|---|---|
 | Manual-only trigger | Workflow file | `on.workflow_dispatch` with no other event triggers. |
-| Branch restriction | Workflow file | Job-level `if: ${{ github.ref == 'refs/heads/master' }}`. |
+| Branch restriction | Workflow file | Job-level <code v-pre>if: ${{ github.ref == 'refs/heads/master' }}</code>. |
 | Artifact path | Workflow file | `upload-pages-artifact` fixed to `path: dist`. |
 | Pinned action revisions | Workflow file | Full commit SHA for `actions/checkout`, `actions/setup-node`, `actions/configure-pages`, `actions/upload-pages-artifact` and `actions/deploy-pages`. |
 | Read-only preparation permissions | Workflow file | `contents: read` at both top level and `prepare.permissions`, plus `pages: read`. |

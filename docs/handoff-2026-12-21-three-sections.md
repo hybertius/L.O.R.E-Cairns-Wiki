@@ -239,3 +239,49 @@ started early:
   contain a colon in `C:`. The sum silently becomes the path.
 - `rm -rf` on a directory that is the shell's own cwd fails with *Device or
   resource busy*. Step out first, or overwrite-copy instead.
+
+---
+
+## Dated note, 2026-12-22 — the blocker is fixed (locally, not pushed)
+
+Root cause was not mermaid and not a tag. On line 219 an **inline code span**
+held GitHub Actions syntax: `` `if: ${{ github.ref == 'refs/heads/master' }}` ``.
+VitePress leaves `{{ ... }}` unescaped inside inline `<code>` elements (unlike
+fenced code blocks, where syntax highlighting separates tokens into spans and
+breaks up `{{`). Vue's template compiler therefore compiled that `<code>` into:
+
+```js
+_createElementVNode("code", null, "if: $" + _toDisplayString(_ctx.github.ref == 'refs/heads/master'), 1)
+```
+
+In SSR `_ctx.github` is undefined, so reading `.ref` threw
+`Cannot read properties of undefined (reading 'ref')` — the exact property name
+in the trace — and aborted rendering mid-table. That is why the page came out at
+28,205 bytes with none of its body or source blocks after that point.
+
+Fix applied on line 219: write that one span as raw HTML `<code v-pre>…</code>`
+so Vue skips compiling inside it (output HTML is a plain `<code>` and the browser
+shows the literal `${{ … }}` verbatim).
+
+Verified: `npm run build` completes with no SSR errors; all 22 Acta pages render
+and the smallest is 78,175 bytes (the fixed page is 86,314, with all 7 mermaid
+blocks and 7 Related Trails blocks). Checked in a real browser against local
+`vitepress preview` only. **Not committed or pushed as of writing** — pushing to
+wiki deploys, so it waits for Sloth's word.
+
+**Rule for phase 2 (Gallery) and any future generated pages:** before building,
+scan inline code spans outside fences for `{{` (a lone `}}` is harmless) and
+rewrite any hit as `<code v-pre>…</code>`. Scan run on the 22 Acta pages found
+exactly this one span. Also note the general lesson that held here: a scan that
+strips inline backticks can hide the very bug inline code causes — Vue compiles
+`<code>` contents too.
+
+Follow-up on verification, same day: in a real browser against local preview the
+fixed page renders end to end (text reaches Conclusion, all 7 Related Trails
+blocks, the GitHub expression shown verbatim) and the Acta sidebar shows Acta
+groups only (path-keyed sidebar works). Two traps for future browser checks of
+this wiki: `vitepress-mermaid-renderer` lazy-renders offscreen diagrams with an
+IntersectionObserver — `data-mermaid-processed` is set immediately while SVGs
+only appear when scrolled to, so a check that never scrolls sees zero SVGs and
+is lying to you; and the lone console error on local preview is `favicon.ico`
+404. Gallery raw source scanned for inline-code `{{`: **0 spans**.
