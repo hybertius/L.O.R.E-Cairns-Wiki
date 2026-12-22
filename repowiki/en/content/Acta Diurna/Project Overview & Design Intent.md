@@ -436,6 +436,8 @@ The three test suites run against Node 24 without installation:
 
 The reliability suite exercises storage and lock constraints without a real browser; DOM exposure is minimal. Automated coverage does not replace browser checks for rendering, keyboard focus and native cross-tab events. The suite stopped at 96 cases after the checkpoints and backup pass; the README records 98 automated tests passing for local acceptance on 2026-12-16. Automated coverage does not replace browser checks for rendering, keyboard focus and native cross-tab events.
 
+*(Dated 2026-12-22: the three suites in the table above are five now — `tests/linkChain.test.mjs` and `tests/publicLogs.test.mjs` joined when the public log surface arrived. The current README counts the reliability suite at 87 cases as of 2026-12-20 and defers exact numbers to running the commands, so the 96-and-98 sentences above stay as the dated record of that week.)*
+
 **Related Trails**
 
 *(Section Sources)*

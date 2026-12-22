@@ -373,7 +373,7 @@ flowchart TD
 
 ## Static Packaging and Deployment Topology
 ### Static packaging pipeline (`tools/prepare-static.mjs`)
-The script accepts an optional destination path (default `dist`) and builds a whitelisted set of files: `src/index.html`, `src/scripts/{app,domain,locale,weekly-summary}.js`, `src/styles/{tokens,base,components,screens}.css`, and nine asset files under `assets/`. For each entry it:
+The script accepts an optional destination path (default `dist`) and builds a whitelisted set of 29 files: the core app entries `src/index.html`, `src/scripts/{app,domain,locale,weekly-summary}.js`, `src/styles/{tokens,base,components,screens}.css`; the public log surface `src/{public-logs,public-log-compose,public-logs-notice}.html`, `src/scripts/{link-chain,public-log-format,public-logs-view,public-log-compose}.js`, `src/public-logs.chain.json`, `src/public-logs.payloads.json`, `src/public-chain-keys.json`, `src/public-logs-config.json`; and nine asset files under `assets/`. For each entry it:
 
 1. Reads the source file.
 2. Rewrites `.js` content replacing `../assets/` with `assets/` so references resolve from the flattened root.
@@ -388,6 +388,7 @@ Finally it writes an empty `.nojekyll` marker and prints a confirmation line. No
   - Checks out with `actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1` with `persist-credentials: false`.
   - Sets up Node 24 via `actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce`.
   - Runs `node --test tests/reliability.test.mjs`.
+  - Runs `node --test tests/publicLogs.test.mjs` and `node tools/verify-public-chain.mjs --release`, so a release refuses placeholder configuration, a draft notice version, or a chain that does not verify.
   - Runs `node tools/prepare-static.mjs`.
   - Configures Pages via `actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b`.
   - Uploads the `dist` folder using `actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b`.

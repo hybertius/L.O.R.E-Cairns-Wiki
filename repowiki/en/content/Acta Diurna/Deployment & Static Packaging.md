@@ -64,19 +64,30 @@ graph TB
 - [Publish workflow → View the repository source](https://github.com/hybertius/Acta-Diurna/blob/master/.github/workflows/publish-static.yml#L1-L53)
 - [App entry page → View the repository source](https://github.com/hybertius/Acta-Diurna/blob/master/src/index.html#L1-L27)
 
-The file list below maps directly onto the hard-coded whitelist inside the packaging tool. Only nine source entries (`src/...`) and thirteen assets (`assets/...`) appear there, plus the generated `.nojekyll` marker.
+The file list below maps directly onto the hard-coded whitelist inside the packaging tool. Only twenty source entries (`src/...`) and nine assets (`assets/...`) appear there — 29 packaged files — plus the generated `.nojekyll` marker.
 
 | Category | Path in repository | Notes |
 |---|---|---|
 | Markup | `src/index.html` | Entry point; loads four style sheets and one module script. |
+| Markup | `src/public-logs.html` | Read-only public log viewer page. |
+| Markup | `src/public-log-compose.html` | Composer page with the consent gate. |
+| Markup | `src/public-logs-notice.html` | The notice page (version tracked in config). |
 | Script | `src/scripts/app.js` | Application bootstrap and UI wiring. |
 | Script | `src/scripts/domain.js` | Planning domain logic used by `app.js`. |
 | Script | `src/scripts/locale.js` | Locale catalogue and translation helpers. |
 | Script | `src/scripts/weekly-summary.js` | Weekly summary rendering helper. |
+| Script | `src/scripts/link-chain.js` | Link records and public-only chain verification. |
+| Script | `src/scripts/public-log-format.js` | Canonical payload rules and bundle verification. |
+| Script | `src/scripts/public-logs-view.js` | Viewer logic for `public-logs.html`. |
+| Script | `src/scripts/public-log-compose.js` | Composer logic: drafts, consent, packets and mailto. |
 | Style | `src/styles/tokens.css` | Design tokens shared across styles. |
 | Style | `src/styles/base.css` | Base resets and typography. |
 | Style | `src/styles/components.css` | Shared component rules. |
 | Style | `src/styles/screens.css` | Screen-level and viewport rules. |
+| Data | `src/public-logs.chain.json` | The log chain itself — a pure array of signed links. |
+| Data | `src/public-logs.payloads.json` | Payload map keyed by link digest, with entries and withdrawn. |
+| Data | `src/public-chain-keys.json` | Trusted public signing keys. |
+| Data | `src/public-logs-config.json` | Mailbox, GPG fields, notice version and consent labels. |
 | Image | `assets/1.png` | Cairns excerpt thumbnail. |
 | Image | `assets/2.png` | Cairns excerpt thumbnail. |
 | Image | `assets/empty-state-sloth.png` | Empty-state illustration. |
@@ -178,7 +189,7 @@ The test asserts behavior across three broad areas:
 
 The last item — the JS-disabled fallback — is validated by running assertions in a fresh sandboxed frame with script execution disabled, rather than by toggling a browser extension setting.
 
-The test also covers locale catalogue parity, language persistence and failure states, translated screens, draft/selection preservation and unchanged recommendation order. Local acceptance recorded in `README.md` confirms that all 98 tests pass with Node.js 24 before the manual Pages deployment step is ever reached.
+The test also covers locale catalogue parity, language persistence and failure states, translated screens, draft/selection preservation and unchanged recommendation order. Local acceptance recorded in `README.md` confirms that the suites pass on Node.js 24 before the manual Pages deployment step is ever reached; the README defers exact case counts to running the commands.
 
 **Related Trails**
 
@@ -503,8 +514,8 @@ Perform every item before approving a run. Record the outcome, not just the pass
 
 ## Conclusion
 
-Acta Diurna's deployment model trades automation for clarity. The static packaging tool is nineteen statements of purpose: resolve the root, choose a destination, read a fixed whitelist, rewrite one path prefix, recreate directories, write files, emit `.nojekyll`, and announce that nothing was deployed. Exactly nine source files, four CSS files and thirteen image assets participate, and the README explicitly lists what is intentionally excluded: `docs/`, `tests/`, credentials, debrief notes and browser-written data.
+Acta Diurna's deployment model trades automation for clarity. The static packaging tool is nineteen statements of purpose: resolve the root, choose a destination, read a fixed whitelist, rewrite one path prefix, recreate directories, write files, emit `.nojekyll`, and announce that nothing was deployed. Twenty source entries — eight scripts, four style sheets, four markup pages and four JSON data files — plus nine image assets participate, and the README explicitly lists what is intentionally excluded: `docs/`, `tests/`, credentials, debrief notes and browser-written data.
 
-The workflow mirrors that discipline. It is triggered manually, restricted to `master`, validates a 98-case readiness suite, builds a dependency-free package, uploads only `dist/`, pins every action to a full commit SHA, and restricts write capability to the deployment job alone. Pushing the workflow file or selecting GitHub Actions as the Pages source does not deploy anything — the operator must press Run workflow.
+The workflow mirrors that discipline. It is triggered manually, restricted to `master`, validates the reliability suite and the public-log suite behind a release gate that verifies the log chain and refuses placeholder configuration, builds a dependency-free package, uploads only `dist/`, pins every action to a full commit SHA, and restricts write capability to the deployment job alone. Pushing the workflow file or selecting GitHub Actions as the Pages source does not deploy anything — the operator must press Run workflow.
 
 The pre-deployment checklist closes the gaps the automation cannot cover: arrival, excerpt browsing, optional writing, checkpoint and reload, backup preview and restore, English and Swedish, the sample planning flow, source links and storage origins, both root and project-subpath loading, narrow-screen layout, and the JavaScript-disabled fallback. Together these provide a complete, reviewable deployment contract for a prototype whose data stays strictly local and whose only published artifact is a quiet static site.
